@@ -1,0 +1,15 @@
+- name: Coffee in New York
+  summary: Match a scene and a city in one search.
+  screen: coffee
+  thumbnail: coffee
+  alt: New York coffee photos with capture dates.
+- name: Near a street address
+  summary: Find shots taken within 300 meters of a point.
+  screen: nearby
+  thumbnail: skyline
+  alt: Nearby photos from a location in New York, ordered by distance.
+- name: More Like This
+  summary: Start from a photo you already have.
+  screen: similar
+  thumbnail: latte
+  alt: Other coffee shots found using a photo of a latte.

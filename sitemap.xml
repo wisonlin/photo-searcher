@@ -1,0 +1,10 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ site.canonical_root }}/</loc></url>
+  {% for doc in site.documents %}{% if doc.output != false %}<url><loc>{{ site.canonical_root }}{{ doc.url | xml_escape }}</loc></url>
+  {% endif %}{% endfor %}
+</urlset>

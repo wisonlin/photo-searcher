@@ -1,0 +1,13 @@
+<section id="guides" class="wrap guides">
+  <p class="eyebrow">PhotoSearcher guides</p>
+  <h2>{% if page.guide %}Keep exploring{% else %}What do you remember?{% endif %}</h2>
+  <div class="guide-list">
+    {% assign guides = site.guides | sort: "guide" %}
+    {% for item in guides %}{% unless page.url == item.url %}
+      <a href="{{ item.url | relative_url }}">
+        <img src="{{ '/assets/photos/' | append: item.thumbnail | append: '.webp' | relative_url }}" width="72" height="72" loading="lazy" alt="">
+        <span>{{ item.title | escape }}</span><span aria-hidden="true">↗</span>
+      </a>
+    {% endunless %}{% endfor %}
+  </div>
+</section>

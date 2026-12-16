@@ -1,63 +1,30 @@
 ---
 layout: page
-title: What's New
-include_in_header: true
+title: What’s new in PhotoSearcher
+description: Follow PhotoSearcher for iPhone updates, including smoother thumbnail loading, photo search by date and place, address lookup and the latest 500 photos free.
 ---
+## Version 2.8.2 · December 16, 2026
 
-# Changelog
+- Browse the new edge-to-edge photo grid. Tap the search field to see suggested places and time periods.
+- See dates and locations on matching photos. Scroll through results more smoothly as thumbnails load from iCloud.
+- The end of the list now shows when you’ve reached 80 matches. This release also fixes crashes while opening a result or searching a partially indexed library.
 
-All notable updates to **PhotoSearcher** for iPhone.
+## Version 2.8.1
 
-<br>
+- Combine the subject, year and location in one search. Try **bridge in San Francisco 2020**.
+- Search for a landmark or a smaller town with help from Apple Maps. Refine the selected area or switch between image and place matches for ambiguous words.
+- Use **Search by Address** to find pictures near a point, sorted by distance. Choose **View Address** to look up where a geotagged photo was taken.
 
-### `Latest`
-# **Version 2.8.1**
-Smarter on-device search by what, when, and where—now with year queries, map-based place lookup, dual-meaning matches, and address search.
+## Version 2.8
 
-#### What's New
-- **Search by year, date, and place together**: Ask naturally in English—like `"bridge in San Francisco 2020"` or `"coffee in New York yesterday"`—to combine capture dates, cities, and visual scenes.
-- **Find photos by landmarks and smaller places**: When a place name isn't in the offline city directory, PhotoSearcher looks up the place name with Apple Maps and filters your geotagged photos locally, with a `Place` button to refine the location or radius.
-- **Smart dual matches for ambiguous phrases**: When a word could describe either the scene or a place, PhotoSearcher keeps your visual search and lets you switch directly between **Image matches** and **Near [Place]** when matching geotagged photos exist.
-- **Search by Address**: Open **Search by Address** from the search bar to search an address or coordinates on a map and find photos taken nearby, sorted by distance.
-- **View Address in photo details**: Tap **View Address** on any geotagged photo to look up its capture address and view the original location on Apple Maps.
+- Describe a photo in English and add a day, time period or city. The app shows the date and place filters it applied.
+- Choose from time shortcuts and suggested cities in your library.
 
-<br>
+## Version 2.7
 
----
+- Browse photos across the cover and unfolded displays of iPhone Duo. The grid adapts as the available width changes.
 
-<br>
+## Version 2.6
 
-# **Version 2.8**
-On-device natural language search combining visual descriptions, dates, and cities.
-
-#### What's New
-- Combine a visual description, a date, and a city in a single English search, powered by an on-device language model and offline city directory.
-- Start faster with **Time** shortcuts (`Yesterday`, `Last weekend`, `Last month`) and **Places in your photos** suggested from your geotagged library.
-- See the exact date, city, and image search conditions at the top of results, plus capture date and approximate location on thumbnails and details.
-
-<br>
-
----
-
-<br>
-
-# **Version 2.7**
-Adaptive layouts built for iPhone Duo and larger displays.
-
-#### What's New
-- Native support for iPhone Duo cover and unfolded inner displays, including Split View.
-- Responsive multi-column photo grids across portrait, landscape, and unfolded window widths.
-
-<br>
-
----
-
-<br>
-
-# **Version 2.6**
-Built for large libraries with transparent indexing and flexible sharing.
-
-#### What's New
-- Search your latest 500 photos for free, or unlock full-library on-device indexing with a one-time Pro purchase (no subscription).
-- Clear **Search Index Status** view with automatic indexing toggle, manual update, and rebuild controls.
-- Long-press multi-select with shared selection checklist and batch export (JPEG/PNG, custom max long edge, and ordered filenames).
+- Search the latest 500 photos free or unlock full-library indexing with a one-time Pro purchase.
+- Check index progress, select multiple photos and export copies as JPEG or PNG.

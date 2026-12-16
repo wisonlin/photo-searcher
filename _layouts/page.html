@@ -1,22 +1,18 @@
 ---
-# Front matter comment to ensure Jekyll properly reads file.
+layout: default
 ---
-
-<!DOCTYPE html>
-<html lang="en-us">
-
-{% include head.html %}
-
-<body class="subPageBody">
-    <div class="headerBackground subPageHeaderBackground">
-        <div class="container subPageContainer">
-        {% include header.html %}
-            <article class="page markdown-body">
-                {{ content }}
-            </article>
-        </div>
-        {% include appstoreimages.html %}
-    </div>
-</body>
-
-</html>
+<article class="wrap article{% if page.guide %} with-screen{% endif %}">
+  <div class="copy">
+    <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
+    <h1>{{ page.title | escape }}</h1>
+    {{ content }}
+    {% include download.html %}
+  </div>
+  {% if page.screen %}
+    <figure class="aside">
+      <div class="phone"><img src="{{ '/assets/screens/' | append: page.screen | append: '.webp' | relative_url }}" width="768" height="1670" alt="{{ page.alt | escape }}"></div>
+      <figcaption>{{ page.caption | escape }}</figcaption>
+    </figure>
+  {% endif %}
+</article>
+{% if page.guide %}{% include guides.html %}{% endif %}

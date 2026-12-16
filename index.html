@@ -1,3 +1,56 @@
 ---
 layout: default
+title: Search iPhone Photos by Date, Place or Scene
+description: Find photos in your iPhone camera roll by describing a scene, adding a date or looking near an address. Try your latest 500 photos free with PhotoSearcher.
 ---
+<section class="hero wrap">
+  <div class="pitch">
+    <p class="eyebrow">On-device photo search for iPhone</p>
+    <h1>Find the photo<br><em>you remember.</em></h1>
+    <p class="lead">Describe a scene, add a date or name a place. PhotoSearcher looks through your own camera roll, right on your iPhone.</p>
+    {% include download.html %}
+  </div>
+  <div class="stage" aria-label="PhotoSearcher on iPhone">
+    <img class="print left" alt="" src="{{ '/assets/photos/sunset.webp' | relative_url }}" width="280" height="280">
+    <img class="print right" alt="" src="{{ '/assets/photos/pelican.webp' | relative_url }}" width="280" height="280">
+    <div class="phone"><img src="{{ '/assets/screens/bridge.webp' | relative_url }}" alt="A search for bridge in San Francisco 2020 matches Golden Gate and Bay Bridge photos with capture dates." width="768" height="1670" fetchpriority="high"></div>
+    <span class="query"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10" cy="10" r="7"></circle><path d="m15.5 15.5 5 5"></path></svg>bridge in San Francisco 2020</span>
+  </div>
+</section>
+<section class="examples" aria-labelledby="demo-title">
+  <div class="wrap demo">
+    <div class="choices">
+      <p class="eyebrow">See it in action</p>
+      <h2 id="demo-title">A few ways to find it.</h2>
+      <p>Try these examples from a sample library.</p>
+      <div class="choices-list">
+        {% for example in site.data.examples %}
+          <a class="choice" data-example href="{{ '/assets/screens/' | append: example.screen | append: '.webp' | relative_url }}" data-alt="{{ example.alt | escape }}"{% if forloop.first %} aria-current="true"{% endif %}>
+            <img src="{{ '/assets/photos/' | append: example.thumbnail | append: '.webp' | relative_url }}" alt="" loading="lazy" width="54" height="54">
+            <span><strong>{{ example.name }}</strong><small>{{ example.summary }}</small></span>
+          </a>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="phone"><img id="example" alt="{{ site.data.examples.first.alt | escape }}" width="768" height="1670" loading="lazy" src="{{ '/assets/screens/coffee.webp' | relative_url }}"></div>
+  </div>
+</section>
+{% include guides.html %}
+<section class="wrap closing">
+  <p class="eyebrow">Your photo library stays yours</p>
+  <h2>Search on your iPhone.</h2>
+  <p>Visual matching and photo indexing run on your device. For some places, PhotoSearcher asks Apple Maps to locate a name or address. <a href="{{ '/privacypolicy/' | relative_url }}">How privacy works</a></p>
+  {% include download.html %}
+</section>
+<script>
+  const preview = document.getElementById('example');
+  const examples = document.querySelectorAll('[data-example]');
+  examples.forEach(link => link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    examples.forEach(other => other.removeAttribute('aria-current'));
+    link.setAttribute('aria-current', 'true');
+    preview.alt = link.dataset.alt;
+    preview.src = link.href;
+  }));
+</script>

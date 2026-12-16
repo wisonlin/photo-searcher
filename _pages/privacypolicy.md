@@ -1,51 +1,36 @@
 ---
 layout: page
-title: Privacy Policy
-include_in_header: true
+title: Privacy policy
+description: Learn how PhotoSearcher handles Photos access, local search, optional Apple Maps requests, iCloud downloads, purchases and website links.
 ---
+Updated December 16, 2026
 
-**Last updated**  
-December 12, 2026
+PhotoSearcher lets you search the photos you authorize on your iPhone. You don’t need a PhotoSearcher account. We do not upload your library or search index to our servers.
 
-# Privacy Policy
+## Photo and camera access
 
-PhotoSearcher is built by **Mage Tech** around a simple principle: your photo library is personal, and searching it should stay on your iPhone.
+PhotoSearcher requests Photos access to index and display pictures, and to handle actions you choose, such as saving a copy or marking a favorite. You can also use your camera to look for similar pictures. iOS controls these permissions. You can review or revoke them in iPhone Settings.
 
-<br>
+If you use iCloud Photos, the system may download photos or previews from iCloud. When you choose to share or export a picture, the destination you select handles the copy you send.
 
-## 1. On-Device Photo Indexing and Search
+## On-device search
 
-- PhotoSearcher requests access to your Photos library solely to index and display photos you authorize on your iPhone.
-- Visual indexing, similarity matching, date filtering, and GPS distance filtering run locally on your device.
-- **Your photos and your local search index are never uploaded to Mage Tech servers.** We do not operate a cloud photo database, require an account, or track your photo library.
+The app builds its photo index, interprets English queries, matches images and filters by capture date and location on your device. Recent searches and searches you save are stored locally.
 
-<br>
+## Apple Maps
 
-## 2. On-Device Query Understanding
+Many city searches use a built-in list. Some location features use Apple Maps.
 
-- Natural language queries for dates, years, times of day, and bundled offline cities are parsed locally on your device using bundled on-device models and offline city coordinates.
+- For other places and landmarks, the app can send the place name to find the relevant area.
+- When you search by address, the app can send the address to locate it on the map.
+- If you choose **View Address**, the app sends that photo’s capture coordinates to look up an address.
 
-<br>
+PhotoSearcher compares photo locations with the selected area locally. [Apple’s privacy policy](https://www.apple.com/legal/privacy/) applies to Apple services.
 
-## 3. Optional Apple Maps Lookups
+## Purchases and website links
 
-Certain location features use Apple's MapKit service only when needed:
+Apple processes the optional one-time Pro purchase and restoration. PhotoSearcher does not receive your payment details. The website is hosted on [GitHub Pages](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Our App Store links identify this website as a campaign so Apple can provide aggregate results. The links contain no photo, search or location data.
 
-- **Landmarks and places outside the offline city directory**: If your search names a place not included in the bundled city list, PhotoSearcher sends only that place name text to Apple Maps to find matching geographic bounds. Your photos and their GPS coordinates remain on your device, where filtering happens locally.
-- **Search by Address**: When you enter an address in **Search by Address**, only the address text you type is sent to Apple Maps to locate the point on the map. Matching nearby photos is performed locally on your iPhone.
-- **View Address**: When you explicitly tap **View Address** on a geotagged photo, that single photo's GPS coordinates are sent to Apple Maps to retrieve a human-readable address.
+## Contact
 
-Apple Maps requests are subject to Apple's privacy policy.
-
-<br>
-
-## 4. In-App Purchases
-
-- PhotoSearcher offers an optional one-time **Pro** upgrade to unlock full-library indexing beyond the latest 500 photos.
-- All purchases and purchase restorations are processed by Apple through StoreKit. Mage Tech does not receive or store your payment details.
-
-<br>
-
-## 5. Contact
-
-If you have questions about this Privacy Policy or PhotoSearcher, please contact us at [magetechstudio@gmail.com](mailto:magetechstudio@gmail.com).
+Email [{{ site.email_address }}](mailto:{{ site.email_address }}) with privacy questions. Please leave out personal pictures or exact locations when asking for help.
