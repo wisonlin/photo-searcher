@@ -1,8 +1,14 @@
 ---
 layout: page
 title: What’s new in PhotoSearcher
-description: Follow PhotoSearcher for iPhone updates, including smoother thumbnail loading, photo search by date and place, address lookup and the latest 500 photos free.
+description: See what’s new in PhotoSearcher for iPhone, including smoother full-screen browsing, sharper previews and search by date, place or address.
 ---
+## Version 2.8.3 · December 17, 2026
+
+- Swipe more smoothly between photos in full screen.
+- Tap to hide or show the controls. The photo stays the same size.
+- See sharper previews as you browse large photo libraries.
+
 ## Version 2.8.2 · December 16, 2026
 
 - Browse the new edge-to-edge photo grid. Tap the search field to see suggested places and time periods.
