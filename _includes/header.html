@@ -3,6 +3,6 @@
   <nav aria-label="Main">
     <a href="{{ '/#guides' | relative_url }}">Guides</a>
     <a href="{{ '/support/' | relative_url }}">Support</a>
-    <a class="get" href="{{ site.appstore_link | escape }}">Get the app <span aria-hidden="true">↗</span></a>
+    <a class="get" href="{{ page.appstore_link | default: site.appstore_link | escape }}">Get the app <span aria-hidden="true">↗</span></a>
   </nav>
 </header>

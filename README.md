@@ -5,7 +5,7 @@ The [published English website](https://wisonlin.github.io/photo-searcher/) uses
 ## Editing
 
 - Keep essential text and the download link available without JavaScript. The sample selector opens the corresponding image if scripting is off.
-- Edit the Apple campaign link in `_config.yml` and the examples in `_data/examples.yml`.
+- Edit the default Apple campaign link in `_config.yml` and the examples in `_data/examples.yml`. A guide can set `appstore_link` in its front matter for both download buttons. Keep the app and provider IDs unchanged. Only the campaign token varies.
 - Add English search guides to `_guides` using the existing front matter. Jekyll builds the guide links and sitemap from the collection.
 - The screenshots come from a simulator running the actual app with a curated demo library. Capture dates and locations were set for reproducible searches. Keep personal photos and private search data out of the site.
 
