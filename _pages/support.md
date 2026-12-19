@@ -7,7 +7,9 @@ For help, email [{{ site.email_address }}](mailto:{{ site.email_address }}). Inc
 
 ## Why can’t I find an older photo?
 
-Check photo access in iPhone Settings, then open PhotoSearcher settings to check indexing progress. Free search covers your latest 500 photos. Pro unlocks indexing for your full accessible library with one purchase. If you use iCloud Photos, some items may need to download before indexing can finish.
+Check photo access in iPhone Settings, then open PhotoSearcher settings to check indexing progress. Free search covers your latest 500 photos. If you use iCloud Photos, some items may need to download before indexing can finish.
+
+Try adding a year or place to your search. If PhotoSearcher shows a count of older photos, it means their capture details fit those filters. The photos might show different scenes. Pro unlocks indexing for your full accessible library with one purchase. Leave the search open after buying or restoring Pro to see results update automatically.
 
 ## Why are some results missing?
 

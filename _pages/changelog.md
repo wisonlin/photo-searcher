@@ -1,8 +1,13 @@
 ---
 layout: page
 title: What’s new in PhotoSearcher
-description: See what’s new in PhotoSearcher for iPhone, including smoother full-screen browsing, sharper previews and search by date, place or address.
+description: See what’s new in PhotoSearcher for iPhone, including how to check for older trip photos and keep a search open when you unlock Pro.
 ---
+## Version 2.8.4 · December 19, 2026
+
+- See how many photos beyond your latest 500 fit the date or place in your search. The count uses capture details. PhotoSearcher checks the scene once those photos are indexed.
+- Keep your search open when you buy or restore Pro. Results update as your iPhone indexes more photos.
+
 ## Version 2.8.3 · December 17, 2026
 
 - Swipe more smoothly between photos in full screen.
