@@ -1,0 +1,69 @@
+---
+layout: default
+guide: 0
+title: How to find similar photos on iPhone
+description: Open one photo in PhotoSearcher and tap More Like This. Watch a 9-second demo of finding similar pictures in your own iPhone camera roll and picking three to share.
+thumbnail: retriever
+share_image: /assets/demo/dog-results.jpg
+share_alt: Six dog photos returned by PhotoSearcher in a sample library, including the shot with the tennis ball
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_similar_web_20261221&mt=8"
+---
+<article>
+  <section class="hero wrap match-demo">
+    <div class="pitch">
+      <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
+      <h1>Find similar photos <em>on iPhone.</em></h1>
+      <p class="lead">You found one beach photo of your dog. Where’s the one with the tennis ball?</p>
+      <p class="lead">Open the picture in PhotoSearcher and tap <strong>More Like This</strong>. It looks for similar shots in your camera roll, right on your iPhone.</p>
+      {% include download.html %}
+    </div>
+    <figure class="stage">
+      <div class="phone">
+        <video controls muted playsinline preload="none"
+               poster="{{ '/assets/screens/retriever.webp' | relative_url }}"
+               src="{{ '/assets/demo/more-like-this.mp4' | relative_url }}"
+               aria-label="A dog photo opens More Like This, then three matching photos are selected. Silent recording."></video>
+        <a class="match-play" href="{{ '/assets/demo/more-like-this.mp4' | relative_url }}"><span aria-hidden="true">▶</span> Watch 9-second demo</a>
+      </div>
+      <figcaption>Recorded in the iPhone simulator with AI-generated sample photos.</figcaption>
+    </figure>
+  </section>
+  <section class="examples">
+    <div class="wrap match-steps">
+      <figure>
+        <img src="{{ page.share_image | relative_url }}" alt="{{ page.share_alt | escape }}" width="1200" height="798" loading="lazy">
+        <figcaption>The first six results in the demo. The tennis ball is in the top row, in the middle.</figcaption>
+      </figure>
+      <div class="copy">
+        <h2>Try it with a photo you like</h2>
+        <ol>
+          <li>Give PhotoSearcher access to the photos you want to search. Let it finish indexing. iCloud photos may need to download first.</li>
+          <li>Open one photo and tap <strong>More Like This</strong>. Check the closest matches first. Similar colors or backgrounds can turn up too.</li>
+          <li>Press and hold a result to select it. Tap the other shots you want, then tap <strong>Share</strong>.</li>
+        </ol>
+        <h2>Looking for an older photo?</h2>
+        <p>Try the latest 500 photos you’ve allowed for free. If you need older shots, a single Pro purchase lets PhotoSearcher index the rest. You can also <a href="{{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}">search by date and place</a> if you remember the trip.</p>
+        {% include download.html %}
+      </div>
+    </div>
+  </section>
+</article>
+{% include guides.html %}
+<script>
+  const recording = document.querySelector('.match-demo video');
+  const playDemo = document.querySelector('.match-play');
+  recording.addEventListener('playing', () => playDemo.hidden = true);
+  playDemo.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !recording.canPlayType('video/mp4')) return;
+    event.preventDefault();
+    recording.play().then(() => recording.focus({preventScroll:true})).catch(() => location.assign(playDemo.href));
+  });
+  // Only the fixed campaign name reaches Apple. No cookies or visitor identifiers.
+  if (new URLSearchParams(location.search).get('via') === 'sideproject') {
+    document.querySelectorAll('a[href^="https://apps.apple.com/"]').forEach(link => {
+      const url = new URL(link.href);
+      url.searchParams.set('ct', 'ps_similar_sp_20261221');
+      link.href = url.href;
+    });
+  }
+</script>

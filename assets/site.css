@@ -95,3 +95,18 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 }
 @media(max-width:430px){.top nav a:first-child{display:none}.download p,.copy .download p{max-width:154px}}
 @media(max-width:360px){.download,.hero .download,.copy .download{flex-direction:column;text-align:center}.hero .query{font-size:13px}.top .get span{display:none}}
+.match-demo .eyebrow{display:inline-block}
+.match-demo .lead+.lead{margin-top:-14px}
+.match-demo .phone{position:relative;--width:clamp(228px,21vw,270px)}
+.match-play{position:absolute;left:50%;top:19%;transform:translate(-50%,-50%);padding:11px 15px;font-size:14px;font-weight:620;white-space:nowrap;text-decoration:none;background:white;border-radius:28px}
+.match-play span{margin-right:4px;color:var(--rust)}
+.match-steps{display:grid;grid-template-columns:47% 47%;gap:6%;align-items:center;padding:72px 0}
+.match-steps img{display:block;width:100%;height:auto;border-radius:14px}
+.match-steps figcaption{max-width:420px;text-align:center;margin-top:14px}
+.match-steps .copy h2:first-child{margin-top:0}
+.match-steps .download{margin-top:25px}
+@media(max-width:760px){
+ .match-demo{padding:22px 0 42px;gap:30px}
+ .match-demo .lead+.lead{margin-top:-10px}
+ .match-steps{grid-template-columns:100%;gap:32px;padding:46px 0}
+}

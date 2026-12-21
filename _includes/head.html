@@ -13,8 +13,8 @@
   <meta property="og:url" content="{{ site.canonical_root }}{{ page.url }}">
   <meta property="og:title" content="{{ page.title | escape }} | PhotoSearcher">
   <meta property="og:description" content="{{ page.description | escape }}">
-  <meta property="og:image" content="{{ site.canonical_root }}/assets/share.jpg">
-  <meta property="og:image:alt" content="PhotoSearcher finding photos of bridges taken in San Francisco in 2020">
+  <meta property="og:image" content="{{ site.canonical_root }}{{ page.share_image | default: '/assets/share.jpg' | escape }}">
+  <meta property="og:image:alt" content="{{ page.share_alt | default: 'PhotoSearcher finding photos of bridges taken in San Francisco in 2020' | escape }}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
   {% if page.url == '/' %}
