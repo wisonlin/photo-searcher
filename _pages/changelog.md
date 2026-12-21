@@ -1,8 +1,14 @@
 ---
 layout: page
 title: What’s new in PhotoSearcher
-description: See what’s new in PhotoSearcher for iPhone, including how to check for older trip photos and keep a search open when you unlock Pro.
+description: Pick a photo to find similar shots, scroll through all your matches and include older photos when you unlock Pro in PhotoSearcher for iPhone.
 ---
+## Version 2.8.5 · December 21, 2026
+
+- Tap **Search by Photo** and pick a picture from your library. [See how to find similar shots and share your favorites]({{ '/guides/find-similar-photos-iphone/' | relative_url }}).
+- Search for a place to see the closest photos first. Scroll past 80 results to see every match in your indexed photos.
+- Buy or restore Pro from a set of similar photos. The same search updates as older photos finish indexing.
+
 ## Version 2.8.4 · December 19, 2026
 
 - See how many photos beyond your latest 500 fit the date or place in your search. The count uses capture details. PhotoSearcher checks the scene once those photos are indexed.

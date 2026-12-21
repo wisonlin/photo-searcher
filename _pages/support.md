@@ -13,9 +13,13 @@ Try adding a year or place to your search. If PhotoSearcher shows a count of old
 
 [See an example with 10 older photos]({{ '/guides/search-older-iphone-photos/' | relative_url }}).
 
-## Why are some results missing?
+## Can I see more than 80 matches?
 
-A search shows up to 80 matches. Try adding a date or a more specific description. If you entered a location, try removing it. Location filters require GPS information in the picture. [Learn about searching by place]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).
+Yes. In version 2.8.5 or later, keep scrolling to see every match in your indexed photos. If a shot is missing, clear the date or location filter and try again. A photo without GPS data won’t appear in a place search. [Learn about searching by place]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).
+
+## How do I find another shot like one I have?
+
+Tap **Search by Photo** in your library, then pick a picture. If you already have the picture open in PhotoSearcher, tap **More Like This**. [Watch the nine-second demo]({{ '/guides/find-similar-photos-iphone/' | relative_url }}).
 
 ## Can I look for text or videos?
 
