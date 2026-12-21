@@ -110,3 +110,39 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
  .match-demo .lead+.lead{margin-top:-10px}
  .match-steps{grid-template-columns:100%;gap:32px;padding:46px 0}
 }
+.compare-link{display:inline-block;color:var(--rust);font-size:15px;font-weight:580;margin-top:18px}
+.trip{display:grid;position:relative;grid-template-columns:repeat(2,minmax(0,244px)) 1fr;align-items:center;max-width:1040px;padding:26px 0 74px}
+.trip header,.trip-result,.trip-install{grid-column:1/3}
+.trip header{align-self:end}
+.trip-install{align-self:start}
+.trip h1{font-size:clamp(50px,5.1vw,70px)}
+.trip .lead{margin:20px 0 26px}
+.trip .lead strong{color:var(--ink)}
+.trip input{position:absolute;width:1px;height:1px;clip-path:inset(50%);top:50%}
+.trip label{cursor:pointer;border:1px solid #8e9d95;padding:12px 4px;font-size:16px;font-weight:600;line-height:1.4;text-align:center;border-radius:30px 0 0 30px}
+.trip label:last-of-type{border-radius:0 30px 30px 0}
+.trip label:hover{background:#e9efea}
+.trip input:checked+label{background:var(--ink);border-color:var(--ink);color:white}
+.trip input:focus-visible+label{outline:3px solid var(--rust);outline-offset:3px}
+.trip-result{display:grid;margin:20px 0 28px;line-height:1.5;color:var(--muted)}
+.trip-result p{grid-area:1/1}
+.trip-result strong{color:var(--ink)}
+.trip figure{grid-column:3;grid-row:1/5;align-self:center;display:grid;justify-items:center;margin-left:10%;text-align:center}
+.trip .phone{grid-area:1/1;--width:clamp(216px,24vw,288px)}
+.trip figcaption{font-size:13px;line-height:1.4;margin-top:20px}
+#recent:checked~* .all,#all:checked~* .recent{visibility:hidden}
+.trip-help{padding:54px 0}
+.trip-help h2{margin-top:0}
+@media(min-width:761px) and (max-width:980px){
+ .trip{grid-template-columns:29% 29% 1fr}
+}
+@media(max-width:760px){
+ .trip{grid-template-columns:1fr 1fr;padding:26px 0 54px;text-align:center;max-width:480px}
+ .trip h1{font-size:clamp(37px,10vw,50px)}
+ .trip .lead{margin:15px auto 20px;line-height:1.45}
+ .trip label{font-size:clamp(14px,4vw,16px)}
+ .trip-result{margin:16px 0 22px;font-size:16px;line-height:1.45}
+ .trip figure{grid-column:1/3;grid-row:auto;margin:0 0 24px}
+ .trip .phone{--width:220px}
+ .trip-help{padding:40px 0}
+}

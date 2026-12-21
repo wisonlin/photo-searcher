@@ -1,0 +1,45 @@
+---
+layout: default
+guide: 6
+title: Searching older iPhone photos with Free and Pro
+description: Compare the same San Francisco search in a library of 565 photos. See what the free search covers and when a one-time Pro purchase helps you find an older trip.
+thumbnail: fog
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_pro_demo_20261221&mt=8"
+---
+<article>
+  <section class="wrap trip" aria-labelledby="trip-title">
+    <header>
+      <p class="eyebrow">Free vs. Pro · $1.99 once in the US</p>
+      <h1 id="trip-title">Find a photo from <em>an old trip.</em></h1>
+      <p class="lead">Compare results for <strong>“bridge in San Francisco 2020”</strong> in the same 565-photo sample library.</p>
+    </header>
+    <input type="radio" name="scope" id="recent" aria-describedby="recent-result">
+    <label for="recent">Free · Latest 500</label>
+    <input type="radio" name="scope" id="all" aria-describedby="all-result" checked>
+    <label for="all">Pro · All 565</label>
+    <div class="trip-result">
+      <p id="recent-result" class="recent"><strong>No results in the latest 500.</strong> Ten older photos fit the year and location. Free hasn’t checked those images for bridges.</p>
+      <p id="all-result" class="all"><strong>The bridge photos appear.</strong> Pro checks ten older photos from that year and place for bridges and shows the closest matches first.</p>
+    </div>
+    <figure>
+      <a class="phone recent" href="{{ '/assets/screens/older-free.webp' | relative_url }}">
+        <img src="{{ '/assets/screens/older-free.webp' | relative_url }}" width="1206" height="2622" alt="Free search finds no recent photos and shows that ten older photos fit the date and place.">
+      </a>
+      <a class="phone all" href="{{ '/assets/screens/older-pro.webp' | relative_url }}">
+        <img src="{{ '/assets/screens/older-pro.webp' | relative_url }}" width="768" height="1670" fetchpriority="high" alt="The same search with Pro shows the Bay Bridge and Golden Gate Bridge, plus a foggy landscape at the end.">
+      </a>
+      <figcaption>iPhone simulator · Sample dates and locations</figcaption>
+    </figure>
+    <div class="trip-install">{% include download.html %}</div>
+  </section>
+  <section class="examples">
+    <div class="wrap copy trip-help">
+      <h2>When is Pro worth it?</h2>
+      <p>If you usually look for recent photos, the free version may be all you need. For an older trip, first check that PhotoSearcher has access to the photos. Try the year and city to see how many older pictures fit.</p>
+      <p>Pro lets you search every photo you allow. Keep your search open after you buy or restore Pro. Results update as your iPhone indexes older pictures. Photos stored in iCloud may need time to download.</p>
+      <p>A date and place can narrow the search, but the scene can vary. Look at the last photo in our Pro example. It shows fog.</p>
+      <p><a href="{{ '/assets/screens/older-offer.webp' | relative_url }}">See the one-time purchase screen</a> · No subscription. Your local price appears in the app.</p>
+    </div>
+  </section>
+</article>
+{% include guides.html %}

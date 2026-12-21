@@ -11,6 +11,8 @@ Check photo access in iPhone Settings, then open PhotoSearcher settings to check
 
 Try adding a year or place to your search. If PhotoSearcher shows a count of older photos, it means their capture details fit those filters. The photos might show different scenes. Pro unlocks indexing for your full accessible library with one purchase. Leave the search open after buying or restoring Pro to see results update automatically.
 
+[See an example with 10 older photos]({{ '/guides/search-older-iphone-photos/' | relative_url }}).
+
 ## Why are some results missing?
 
 A search shows up to 80 matches. Try adding a date or a more specific description. If you entered a location, try removing it. Location filters require GPS information in the picture. [Learn about searching by place]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).

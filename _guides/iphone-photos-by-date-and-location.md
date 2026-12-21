@@ -23,6 +23,6 @@ Try the same pattern with something you shot recently, like **coffee in New York
 
 Drop one clue at a time. Try **bridge 2020** if the photo was taken outside the city or has no GPS data. Try **bridge in San Francisco** if the saved date might be different. The place filter uses where you stood, so a shot of San Francisco taken across the bay may fall outside the search area.
 
-The free index covers your latest 500 photos. An older trip may require the one-time Pro unlock and time for the rest of your library to finish indexing. A search displays up to 80 matches.
+The free index covers your latest 500 photos. An older trip may require the one-time Pro unlock and time for the rest of your library to finish indexing. [Compare the same bridge search on Free and Pro]({{ '/guides/search-older-iphone-photos/' | relative_url }}).
 
 If you know the exact spot, try [finding photos near an address]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}).
