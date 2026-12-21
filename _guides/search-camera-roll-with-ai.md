@@ -8,13 +8,15 @@ screen: coffee
 alt: PhotoSearcher showing visually matched coffee photos in New York
 caption: The heading shows the subject and place. Dates on the thumbnails help you pick a shot.
 ---
-Think of one thing you could point at in the picture. A blue coffee cup, a whiteboard or a dog on a beach is a useful place to start. You don’t need to know the filename or add tags.
+You want the photo where all three of you raised your cups for a toast. You remember taking it in New York. What would you type?
 
 ## Start with what you can see
 
-Tap the search field in PhotoSearcher and type a short English description. Try **coffee in a blue cup**. Leave out the date and location on your first try if you’re unsure about them.
+Tap the search field in PhotoSearcher and type **coffee**. A single word is enough to get started.
 
-If the results span several trips, add a clue. **Coffee in New York** narrows the results to photos taken near the city. **Coffee last weekend** uses the date instead. Look under the heading to check which filters were applied.
+If the results span several trips, try **coffee in New York**. In the sample results, the three cups are on the right of the third row.
+
+If the photo has no location data, try a time clue instead, like **coffee last weekend**. Look under the heading to check which filters were applied.
 
 ## If a word has two meanings
 

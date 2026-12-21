@@ -4,9 +4,9 @@ guide: 4
 title: How to search iPhone photos without uploading your library
 description: Learn how PhotoSearcher indexes and searches iPhone photos locally, when iCloud or Apple Maps may use the network, and how to limit photo access.
 thumbnail: fog
-screen: guidance
-alt: PhotoSearcher search suggestions for places and time periods on an iPhone
-caption: Place shortcuts can come from geotagged photos you allow PhotoSearcher to see.
+screen: gallery
+alt: The PhotoSearcher library on an iPhone with 63 sample photos indexed.
+caption: The count under Library shows how many photos your iPhone has indexed.
 ---
 PhotoSearcher builds a search index on your iPhone. You can search your camera roll without creating a PhotoSearcher account or sending your library to a photo search service.
 

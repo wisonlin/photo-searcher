@@ -1,31 +1,29 @@
 ---
 layout: page
 guide: 5
-title: Find old job photos by address on iPhone
-description: A customer calls back months later. Use the job address to find photos you took before the wall went up, check the date and share the right shot.
-thumbnail: bridge
+title: Find photos from a client shoot by address
+description: Look up a café by its street address, browse the photos you took nearby on your iPhone and pick the shot your client wants.
+thumbnail: latte
 screen: nearby
-alt: PhotoSearcher listing sample photos near a point in New York, closest first
-caption: A sample search in New York. Distance is measured from where you took each photo to the pin you picked.
+alt: Photos near a New York map pin. The top row shows milk being poured into a black cup.
+caption: In this sample library, the pour is in the middle of the top row. The dates and locations are for the demo.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_job_address_20261220&mt=8"
 ---
-“Do you still have that picture of the pipes before we closed up the wall?”
+The café wants the shot of milk pouring into a black cup for its new menu. You’ve photographed the place a few times. Which shoot was it?
 
-The customer calls months later. You know the street address, but the date is a guess. Start with the pictures already on your iPhone, even if you never made a folder for that job.
-
-## Start with the address on the invoice
+## Start with the café’s address
 
 1. Open PhotoSearcher, tap the search field and choose **Search by Address**.
 2. Enter the street address and city. Check the pin and tap the matching location. Apple Maps handles the address lookup.
-3. Look through photos taken within **300 meters** of that pin. The closest appear first. If you visited several times, try **Oldest** in the sort menu to start with the early work. Version 2.8.4 shows up to 80 matches.
-4. Open a photo and check the date and the room. Nearby properties and other units in the same building can appear together. Review your selection before tapping **Share**.
+3. Browse photos taken within **300 meters** of the pin, closest first. If you remember shooting the pour on your first visit, sort by **Oldest**.
+4. Open the shot and check the date before you share it. Nearby cafés can appear in the same results.
 
-## Is it worth unlocking the full library?
+## Need another angle?
 
-Try a recent job first. You can search your latest 500 photos free. When the app shows a count of older photos near the pin, it has checked their locations. You'll still need to check what's in the pictures.
+Open a frame you like and tap **More Like This**. Look through the similar shots for the moment the milk first hits the espresso. Check the date again, since similar pictures can come from other shoots.
 
-If the location looks right and you need those older photos, Pro unlocks search across every photo you’ve shared with the app for **$1.99 once in the US**. Leave the search open to see new results as your iPhone indexes the photos.
+## If the shoot is missing
 
-## Can't find the job site?
+**Check the location.** Photos need location data to appear near a pin. If the camera had location turned off, try **coffee** and the year of the shoot. [Search by scene and date]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).
 
-Address search needs location data in the original photo. If the camera had location turned off, or someone sent you a copy without GPS, try a description like **copper pipes** and the year instead. [See how to combine a scene and a date]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).
+**Check how far back you’re searching.** Free covers your latest 500 photos. The older photo count uses location data alone, so those photos could be from any visit. Pro lets you search all the photos you allow for **$1.99 once in the US**. Keep the search open as your iPhone indexes older photos.

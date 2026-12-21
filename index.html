@@ -7,7 +7,7 @@ description: Find photos in your iPhone camera roll by describing a scene, addin
   <div class="pitch">
     <p class="eyebrow">On-device photo search for iPhone</p>
     <h1>Find the photo<br><em>you remember.</em></h1>
-    <p class="lead">Forgot the exact date of a trip? Type “bridge in San Francisco 2020” to find the shot in your camera roll.</p>
+    <p class="lead">You remember the Golden Gate disappearing into the fog. Search for “bridge in San Francisco 2020” and pick out the shot you want to send.</p>
     {% include download.html %}
     <a class="compare-link" href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">Compare this search on Free and Pro <span aria-hidden="true">→</span></a>
   </div>
@@ -25,19 +25,24 @@ description: Find photos in your iPhone camera roll by describing a scene, addin
 <section class="examples" aria-labelledby="demo-title">
   <div class="wrap demo">
     <div class="choices">
-      <p class="eyebrow">See it in action</p>
-      <h2 id="demo-title">A few ways to find it.</h2>
-      <p>Try these examples from a sample library.</p>
+      <p class="eyebrow">Try a sample search</p>
+      <h2 id="demo-title">Which photo are you after?</h2>
       <div class="choices-list">
         {% for example in site.data.examples %}
-          <a class="choice" data-example href="{{ '/assets/screens/' | append: example.screen | append: '.webp' | relative_url }}" data-alt="{{ example.alt | escape }}"{% if forloop.first %} aria-current="true"{% endif %}>
+          <a class="choice" data-example href="{{ '/assets/screens/' | append: example.screen | append: '.webp' | relative_url }}"
+             data-alt="{{ example.alt | escape }}" data-guide="{{ example.guide | relative_url }}"
+             data-action="{{ example.action | escape }}"{% if forloop.first %} aria-current="true"{% endif %}>
             <img src="{{ '/assets/photos/' | append: example.thumbnail | append: '.webp' | relative_url }}" alt="" loading="lazy" width="54" height="54">
             <span><strong>{{ example.name }}</strong><small>{{ example.summary }}</small></span>
           </a>
         {% endfor %}
       </div>
     </div>
-    <div class="phone"><img id="example" alt="{{ site.data.examples.first.alt | escape }}" width="768" height="1670" loading="lazy" src="{{ '/assets/screens/coffee.webp' | relative_url }}"></div>
+    {% assign first = site.data.examples.first %}
+    <figure class="example-preview">
+      <div class="phone"><img id="example" alt="{{ first.alt | escape }}" width="768" height="1670" loading="lazy" src="{{ '/assets/screens/' | append: first.screen | append: '.webp' | relative_url }}"></div>
+      <figcaption aria-live="polite"><a id="example-guide" href="{{ first.guide | relative_url }}">{{ first.action | escape }}</a></figcaption>
+    </figure>
   </div>
 </section>
 {% include guides.html %}
@@ -69,6 +74,7 @@ description: Find photos in your iPhone camera roll by describing a scene, addin
   });
 
   const preview = document.getElementById('example');
+  const guide = document.getElementById('example-guide');
   const examples = document.querySelectorAll('[data-example]');
   examples.forEach(link => link.addEventListener('click', event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -77,5 +83,7 @@ description: Find photos in your iPhone camera roll by describing a scene, addin
     link.setAttribute('aria-current', 'true');
     preview.alt = link.dataset.alt;
     preview.src = link.href;
+    guide.href = link.dataset.guide;
+    guide.textContent = link.dataset.action;
   }));
 </script>

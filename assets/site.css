@@ -40,7 +40,8 @@ h2{font-size:clamp(36px,4.1vw,55px);font-weight:630}
 .examples{background:#e9efea}
 .demo{max-width:990px;padding:84px 0;grid-template-columns:58% auto;gap:40px}
 .demo .phone{--width:252px;margin:auto}
-.choices h2+p,.closing h2+p{margin-top:18px;color:var(--muted)}
+.example-preview figcaption{margin-top:20px;text-align:center;font-size:15px;font-weight:550}
+.closing h2+p{margin-top:18px;color:var(--muted)}
 .choices-list{margin-top:25px;max-width:475px}
 .choice{gap:18px;padding:16px;border-radius:18px}
 .choice[aria-current]{background:white;box-shadow:0 7px 24px -14px #324b4544}

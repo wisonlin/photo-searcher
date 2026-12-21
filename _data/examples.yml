@@ -1,15 +1,21 @@
-- name: Coffee in New York
-  summary: Match a scene and a city in one search.
+- name: Where was that café?
+  summary: Search for “coffee in New York” and open the photo of the blue cup.
   screen: coffee
   thumbnail: coffee
-  alt: New York coffee photos with capture dates.
-- name: Near a street address
-  summary: Find shots taken within 300 meters of a point.
-  screen: nearby
-  thumbnail: skyline
-  alt: Nearby photos from a location in New York, ordered by distance.
-- name: More Like This
-  summary: Start from a photo you already have.
-  screen: similar
-  thumbnail: latte
-  alt: Other coffee shots found using a photo of a latte.
+  alt: Results for coffee in New York, with a latte in a blue cup at the top right.
+  guide: /guides/iphone-photos-near-an-address/
+  action: Check where you took it
+- name: The one with the tennis ball
+  summary: Tap More Like This on another beach photo of your dog.
+  screen: retriever
+  thumbnail: retriever
+  alt: A golden retriever at the beach with the More Like This button below. AI-generated sample photo.
+  guide: /guides/find-similar-photos-iphone/
+  action: Watch the 9-second demo
+- name: The Golden Gate at blue hour
+  summary: You’ve taken over 500 photos since that trip. See what Pro finds.
+  screen: older-pro
+  thumbnail: bridge
+  alt: Pro results for San Francisco in 2020, including the lights of the Golden Gate reflected in the water.
+  guide: /guides/search-older-iphone-photos/
+  action: Compare Free and Pro
