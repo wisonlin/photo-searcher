@@ -147,3 +147,32 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
  .trip .phone{--width:220px}
  .trip-help{padding:40px 0}
 }
+
+.crop-guide{grid-template-columns:47% 50%;gap:3%;padding:60px 0 84px}
+.crop-guide h1{font-size:clamp(44px,5.7vw,74px)}
+.crop-guide .eyebrow{display:inline-block}
+.crop-view{position:relative;display:grid;grid-template-columns:1fr 1fr;text-align:center;border:0;margin:0;padding:0;min-width:0}
+.crop-view legend,.crop-view input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+.crop-view label{cursor:pointer;justify-self:end;padding:10px 22px;line-height:1.4;border:1px solid #8e9d95;border-radius:28px 0 0 28px;font-size:16px;font-weight:600}
+.crop-view label:last-of-type{justify-self:start;border-radius:0 28px 28px 0}
+.crop-view input:checked+label{color:white;background:var(--ink);border-color:var(--ink)}
+.crop-view input:focus-visible+label{outline:3px solid var(--rust);outline-offset:4px}
+.crop-frame,.crop-note{grid-column:1/-1;display:grid;place-items:center}
+.crop-frame{position:relative;aspect-ratio:3/2;background:#ecece4;overflow:hidden;border-radius:18px;margin:20px 0 12px;box-shadow:0 14px 32px #253d3217}
+.crop-frame img,.crop-note p{grid-area:1/1}
+.crop-frame img{display:block;max-width:100%;height:auto}
+.crop-frame .piece{width:min(240px,56%)}
+.crop-frame .whole{width:100%}
+#whole:checked~.crop-frame:after{content:"";position:absolute;left:30.2734%;top:21.4844%;width:45.5729%;aspect-ratio:1;border:2px solid white;box-shadow:0 0 0 1px #14272455,0 0 0 100vmax #14272429}
+#whole:checked~* .piece,#piece:checked~* .whole{visibility:hidden}
+.crop-note{font-size:14px;color:var(--muted)}
+.crop-how{padding:70px 0}
+.crop-how .copy{margin:0}
+.crop-how h2:first-child{margin-top:0}
+.crop-how .phone{display:block}
+@media(max-width:760px){
+ .crop-guide{grid-template-columns:100%;padding:24px 0 44px;gap:32px}
+ .crop-guide h1{font-size:clamp(36px,10.8vw,56px)}
+ .crop-view label{padding:9px 15px;font-size:15px}
+ .crop-how{padding:42px 0}
+}

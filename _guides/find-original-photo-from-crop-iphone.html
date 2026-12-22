@@ -1,0 +1,59 @@
+---
+layout: default
+guide: 0.5
+title: How to find the original photo from a crop on iPhone
+description: Have a small square from a chat? Use it to look for the wider photo in your iPhone library. Compare a real search result with the crop that found it.
+thumbnail: tram
+share_image: /assets/demo/tram.jpg
+share_alt: A yellow tram on a Lisbon street between blue tiles and pink flowers, with the river in the distance
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_crop_web_20261222&mt=8"
+---
+<article>
+  <section class="hero wrap crop-guide" aria-labelledby="crop-title">
+    <div class="pitch">
+      <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
+      <h1 id="crop-title">Got the crop?<br><em>Find the original.</em></h1>
+      <p class="lead">A friend sends back a little square of the yellow tram. You want the whole street. Use that square to search your iPhone photos, even if you’ve forgotten the date.</p>
+      {% include download.html %}
+    </div>
+    <fieldset class="crop-view">
+      <legend>Compare the two photos</legend>
+      <input type="radio" name="view" id="piece" aria-describedby="piece-note">
+      <label for="piece">Saved crop</label>
+      <input type="radio" name="view" id="whole" aria-describedby="whole-note" checked>
+      <label for="whole">Full photo</label>
+      <div class="crop-frame">
+        <img class="piece" src="{{ '/assets/photos/tram.webp' | relative_url }}" width="240" height="240" alt="The small square showing just the yellow tram.">
+        <img class="whole" src="{{ '/assets/demo/tram-full.webp' | relative_url }}" width="1350" height="900" fetchpriority="high" alt="{{ page.share_alt | escape }}. The outline shows the area in the crop.">
+      </div>
+      <div class="crop-note">
+        <p id="piece-note" class="piece">The saved copy was just 240 × 240 pixels.</p>
+        <p id="whole-note" class="whole">The outline shows how little we started with.</p>
+      </div>
+    </fieldset>
+  </section>
+  <section class="examples">
+    <div class="wrap with-screen crop-how">
+      <div class="copy">
+        <h2>Try it with a picture from a chat</h2>
+        <ol>
+          <li>Save the small picture to Photos. If it’s in a screenshot, crop out the messages and buttons first.</li>
+          <li>Open PhotoSearcher. Give it access to both pictures and let it index your photos. Tap <strong>Search by Photo</strong> and choose the small copy.</li>
+          <li>Check the closest matches. Open a photo to see the full frame and when you took it.</li>
+        </ol>
+        <p>In this 27-photo demo, the wide shot from May 2022 came up first. <a href="{{ '/assets/demo/tram-detail.jpg' | relative_url }}">Open the first result</a> to see the blue tiles and balconies beyond the crop.</p>
+        <h2>What if the original is missing?</h2>
+        <p>The full photo still needs to be in your library. PhotoSearcher looks for visually similar shots. It can’t recover a deleted file or fill in missing edges. If a different photo comes up first, try a wider crop.</p>
+        <p>Free search covers the latest 500 photos you allow. If the original is older, <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">see what Pro adds</a>. Photos stored in iCloud may need to download first.</p>
+        {% include download.html %}
+      </div>
+      <figure class="aside">
+        <a class="phone" href="{{ '/assets/screens/tram-results.webp' | relative_url }}">
+          <img src="{{ '/assets/screens/tram-results.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="More Like This results. The full tram photo is at the top left, followed by two bicycle pictures.">
+        </a>
+        <figcaption>Real iPhone simulator results with AI-generated sample photos and demo dates.</figcaption>
+      </figure>
+    </div>
+  </section>
+</article>
+{% include guides.html %}
