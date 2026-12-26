@@ -40,6 +40,15 @@
     ['launchingnext.com', 'launchnext'],
     ['gofans.cn', 'gofans'],
     ['semilaunch.com', 'semi'],
+    ['startupalternatives.com', 'startupalt'],
+    ['backdata.net', 'backdata'],
+    ['todaylaunches.com', 'todaylaunch'],
+    ['superframeworks.com', 'superfw'],
+    ['aiforme.wiki', 'aiforme'],
+    ['mergeek.com', 'mergeek'],
+    ['thetoolbus.ai', 'toolbus'],
+    ['freeinstead.app', 'freeinstead'],
+    ['aitoolzdir.com', 'aitoolz'],
     ['peerpush.net', 'peerpush']
   ]);
   const names = new Set(sources.values());
