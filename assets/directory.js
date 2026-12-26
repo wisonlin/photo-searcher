@@ -56,6 +56,22 @@
     ['feedmystartup.com', 'feedmy'],
     ['saaspa.ge', 'saaspage'],
     ['allmyfaves.com', 'allfaves'],
+    ['ynteractive.com', 'stepthrough'],
+    ['bestaitools4u.com', 'bestaitools4u'],
+    ['ai-powered.com', 'aipowered'],
+    ['curlship.com', 'curlship'],
+    ['neira.app', 'neirapp'],
+    ['my9ai.com', 'my9ai'],
+    ['newaitoolstoday.com', 'newaitoday'],
+    ['hanyai.com', 'hanyai'],
+    ['aifinder.im', 'aifinderkr'],
+    ['employeestore.app', 'employeestore'],
+    ['everydayusedapps.com', 'everydayapps'],
+    ['aicompare.to', 'aicompareto'],
+    ['aitorisetsu.me', 'aitori'],
+    ['azimut.tools', 'azimut'],
+    ['aitoolsynergy.com', 'aisynergy'],
+    ['agenthub.kr', 'agenthubkr'],
     ['peerpush.net', 'peerpush']
   ]);
   const names = new Set(sources.values());
