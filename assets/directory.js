@@ -55,6 +55,7 @@
     ['tracxn.com', 'tracxn'],
     ['feedmystartup.com', 'feedmy'],
     ['saaspa.ge', 'saaspage'],
+    ['allmyfaves.com', 'allfaves'],
     ['peerpush.net', 'peerpush']
   ]);
   const names = new Set(sources.values());
