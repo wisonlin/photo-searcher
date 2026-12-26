@@ -49,6 +49,12 @@
     ['thetoolbus.ai', 'toolbus'],
     ['freeinstead.app', 'freeinstead'],
     ['aitoolzdir.com', 'aitoolz'],
+    ['llmrelevance.com', 'llmrel'],
+    ['aimarketing.directory', 'aimkt'],
+    ['scoutforge.net', 'scoutforge'],
+    ['tracxn.com', 'tracxn'],
+    ['feedmystartup.com', 'feedmy'],
+    ['saaspa.ge', 'saaspage'],
     ['peerpush.net', 'peerpush']
   ]);
   const names = new Set(sources.values());
