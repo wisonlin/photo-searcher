@@ -5,6 +5,12 @@ description: Get help with PhotoSearcher indexing, iCloud Photos, missing locati
 ---
 For help, email [{{ site.email_address }}](mailto:{{ site.email_address }}). Include your iOS version, PhotoSearcher version and the steps that led to the issue. You don’t need to send personal photos, private searches or exact addresses.
 
+## Can I search with a screenshot from a chat?
+
+Yes. Choose the screenshot in **Search by Photo**. If needed, tap **Crop & Search**. Frame the photo, tap **Find Original** and compare the matches. The original must still be in your indexed library. Open a result and tap **View That Day** to browse nearby shots.
+
+[See the screenshot walkthrough]({{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}).
+
 ## Why can’t I find an older photo?
 
 Check photo access in iPhone Settings, then open PhotoSearcher settings to check indexing progress. Free search covers your latest 500 photos. If you use iCloud Photos, some items may need to download before indexing can finish.
@@ -23,7 +29,7 @@ Tap **Search by Photo** in your library, then pick a picture. If you already hav
 
 ## Can I look for text or videos?
 
-PhotoSearcher matches the visual content of still images. It doesn’t search videos or read exact words printed in a picture. Use a short English description of the scene.
+PhotoSearcher matches the visual content of still images. It doesn’t search videos or read exact words printed in a picture. Try a short description in your language, then tap the globe to choose how to interpret the search.
 
 ## How do I restore Pro?
 

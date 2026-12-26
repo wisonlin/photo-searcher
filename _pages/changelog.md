@@ -1,13 +1,23 @@
 ---
 layout: page
 title: What’s new in PhotoSearcher
-description: Pick a photo to find similar shots, scroll through all your matches and include older photos when you unlock Pro in PhotoSearcher for iPhone.
+description: Find original photos from screenshots, explore the day they were taken and search your iPhone library in more languages.
 ---
+## Version 2.8.8
+
+- [Search a chat screenshot]({{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}) by framing the photo inside it. Compare possible originals without changing the screenshot.
+- Tap **View That Day** to see the other photos you took that day or within 30 minutes of the shot.
+
+## Versions 2.8.6 and 2.8.7
+
+- Describe a photo in more languages. Tap the globe to switch how PhotoSearcher interprets your search.
+- On iOS 18 or later, Apple Translation can help with dates and places. Some languages need a download.
+
 ## Version 2.8.5 · December 21, 2026
 
 - Tap **Search by Photo** and pick a picture from your library. [See how to find similar shots and share your favorites]({{ '/guides/find-similar-photos-iphone/' | relative_url }}).
 - Search for a place to see the closest photos first. Scroll past 80 results to see every match in your indexed photos.
-- Buy or restore Pro from a set of similar photos. The same search updates as older photos finish indexing.
+- Buy or restore Pro from a set of similar photos. The same search updates as older photos finish indexing. [Watch an older trip search]({{ '/assets/demo/old-trip.mp4' | relative_url }}).
 
 ## Version 2.8.4 · December 19, 2026
 

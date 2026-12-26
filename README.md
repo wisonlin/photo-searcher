@@ -6,6 +6,8 @@ The [published English website](https://wisonlin.github.io/photo-searcher/) uses
 
 - Keep essential text and the download link available without JavaScript. The sample selector opens the corresponding image if scripting is off.
 - Edit the default Apple campaign link in `_config.yml` and the examples in `_data/examples.yml`. A guide can set `appstore_link` in its front matter for both download buttons. Keep the app and provider IDs unchanged. Only the campaign token varies.
+- The screenshot walkthrough and the home page use the recorded 2.8.8 demo with AI-generated sample photos. The older trip example remains in the changelog and Free/Pro comparison.
+- Test an incoming directory link with `?ps_from=tinylaunch`. Known directory names are carried to the next page and select a fixed Apple campaign name. Unknown values and visits without JavaScript keep the existing per-page links. Match additions in `assets/directory.js` with the Finder acquisition report.
 - Add English search guides to `_guides` using the existing front matter. Jekyll builds the guide links and sitemap from the collection.
 - The screenshots come from a simulator running the actual app with a curated demo library. Capture dates and locations were set for reproducible searches. Keep personal photos and private search data out of the site.
 

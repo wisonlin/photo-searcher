@@ -1,32 +1,33 @@
 ---
 layout: default
-title: Search iPhone Photos by Date, Place or Scene
-description: Find photos in your iPhone camera roll by describing a scene, adding a date or looking near an address. Try your latest 500 photos free with PhotoSearcher.
+title: Find the Original Photo from a Screenshot on iPhone
+description: Frame a photo in a chat screenshot to look for the original in your iPhone library. Or search by scene, date or place. Try your latest 500 photos free.
 ---
-<section class="hero wrap">
+<section class="hero wrap original">
   <div class="pitch">
     <p class="eyebrow">On-device photo search for iPhone</p>
-    <h1>Find the photo<br><em>you remember.</em></h1>
-    <p class="lead">You remember the Golden Gate disappearing into the fog. Search for “bridge in San Francisco 2020” and pick out the shot you want to send.</p>
+    <h1>Got a screenshot?<br><em>Find the original.</em></h1>
+    <p class="lead">Frame the photo inside a chat screenshot. Look for the full shot in your iPhone library, then see what else you took that day.</p>
     {% include download.html %}
-    <a class="compare-link" href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">Compare this search on Free and Pro <span aria-hidden="true">→</span></a>
+    <a class="compare-link" href="{{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}">See how to search a screenshot <span aria-hidden="true">→</span></a>
   </div>
   <div class="stage" aria-label="PhotoSearcher on iPhone">
-    <img class="print left" alt="" src="{{ '/assets/photos/sunset.webp' | relative_url }}" width="280" height="280">
-    <img class="print right" alt="" src="{{ '/assets/photos/pelican.webp' | relative_url }}" width="280" height="280">
+    <img class="print left" alt="" src="{{ '/assets/photos/pier.webp' | relative_url }}" width="280" height="280">
+    <img class="print right" alt="" src="{{ '/assets/photos/lifeguard.webp' | relative_url }}" width="280" height="280">
     <div class="phone">
-      <a id="watch" href="{{ '/assets/demo/old-trip.mp4' | relative_url }}">
-        <img src="{{ '/assets/screens/bridge.webp' | relative_url }}" alt="A search for bridge in San Francisco 2020 finds Golden Gate and Bay Bridge photos in a sample library." width="768" height="1670" fetchpriority="high">
-        <span class="query"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3v18l15-9z"></path></svg>Watch the 14-second demo</span>
+      <a id="watch" href="{{ '/assets/demo/find-original.mp4' | relative_url }}">
+        <img src="{{ '/assets/screens/chat-crop.webp' | relative_url }}" alt="A crop frame around a dog in a chat screenshot. The demo finds the full beach photo and opens the other shots from that day." width="768" height="1670" fetchpriority="high">
+        <span class="query"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3v18l15-9z"></path></svg>Watch the 17-second demo</span>
       </a>
     </div>
+    <p class="sample-credit">iPhone simulator · AI-generated sample photos</p>
   </div>
 </section>
 <section class="examples" aria-labelledby="demo-title">
   <div class="wrap demo">
     <div class="choices">
-      <p class="eyebrow">Try a sample search</p>
-      <h2 id="demo-title">Which photo are you after?</h2>
+      <p class="eyebrow">More ways to search</p>
+      <h2 id="demo-title">No screenshot? Start with a memory.</h2>
       <div class="choices-list">
         {% for example in site.data.examples %}
           <a class="choice" data-example href="{{ '/assets/screens/' | append: example.screen | append: '.webp' | relative_url }}"
@@ -64,6 +65,7 @@ description: Find photos in your iPhone camera roll by describing a scene, addin
     video.poster = cover.src;
     video.controls = video.muted = video.playsInline = true;
     video.src = watch.href;
+    video.tabIndex = 0;
     watch.replaceWith(video);
     video.focus({preventScroll: true});
     video.play().catch(() => {

@@ -2,7 +2,7 @@
 layout: page
 guide: 3
 title: How to search your camera roll with AI
-description: Find a picture on your iPhone by describing its subject in English. Refine the results with a city or date, or use a photo to find visually similar shots.
+description: Find a picture on your iPhone by describing the scene in your language. Refine the results with a city or date, or use a photo to find visually similar shots.
 thumbnail: coffee
 screen: coffee
 alt: PhotoSearcher showing visually matched coffee photos in New York
@@ -12,7 +12,7 @@ You want the photo where all three of you raised your cups for a toast. You reme
 
 ## Start with what you can see
 
-Tap the search field in PhotoSearcher and type **coffee**. A single word is enough to get started.
+Tap the search field in PhotoSearcher and type **coffee**. A single word is enough to get started. You can also describe the scene in another language. Try **un perro con una pelota** for a dog with a ball. Tap the globe to switch between a visual search in your language and English search.
 
 If the results span several trips, try **coffee in New York**. In the sample results, the three cups are on the right of the third row.
 

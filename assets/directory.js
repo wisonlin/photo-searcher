@@ -1,0 +1,50 @@
+// Carry only known directory names between pages. No identifiers or browser storage.
+(() => {
+  const sources = new Map([
+    ['startupbase.io', 'startupbase'],
+    ['tinylaunch.com', 'tinylaunch'],
+    ['peerpush.com', 'peerpush'],
+    ['uneed.best', 'uneed'],
+    ['alternativeto.net', 'alternativeto'],
+    ['twelve.tools', 'twelve'],
+    ['fazier.com', 'fazier'],
+    ['toolpilot.ai', 'toolpilot'],
+    ['dang.ai', 'dang'],
+    ['toolfame.com', 'toolfame'],
+    ['launchigniter.com', 'launchigniter'],
+    ['saascity.io', 'saascity'],
+    ['nicklaunches.com', 'nicklaunches'],
+    ['theresanaiforthat.com', 'taaft'],
+    ['launchllama.com', 'launchllama'],
+    ['codehype.com', 'codehype'],
+    ['aidirectori.es', 'aidirectories'],
+    ['producthunt.com', 'producthunt'],
+    ['peerpush.net', 'peerpush']
+  ]);
+  const names = new Set(sources.values());
+  const params = new URLSearchParams(location.search);
+  const tags = ['ps_from', 'ref', 'utm_source'].map(key => params.get(key));
+  const name = tags.find(tag => names.has(tag)) ||
+    (document.referrer && sources.get(new URL(document.referrer).hostname.replace(/^www\./, '')));
+  if (!name) return;
+
+  const base = new URL(document.querySelector('link[rel=stylesheet]').href);
+  const root = new URL('../', base).pathname;
+  function applySource(link) {
+    if (link.getAttribute('href').startsWith('#')) return;
+    const url = new URL(link.href);
+    if (url.origin === 'https://apps.apple.com' && url.pathname === '/app/apple-store/id6450878015') {
+      url.searchParams.set('ct', 'ps_' + name + '_20261226');
+    } else if (url.origin === location.origin && url.pathname.startsWith(root) &&
+               url.pathname.endsWith('/')) {
+      url.searchParams.set('ps_from', name);
+    } else return;
+    link.href = url.href;
+  }
+  document.querySelectorAll('a[href]').forEach(applySource);
+  const guide = document.getElementById('example-guide');
+  if (guide) {
+    document.querySelectorAll('[data-example]').forEach(link =>
+      link.addEventListener('click', () => applySource(guide)));
+  }
+})();

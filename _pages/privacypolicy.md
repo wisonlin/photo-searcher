@@ -3,7 +3,7 @@ layout: page
 title: Privacy policy
 description: Learn how PhotoSearcher handles Photos access, local search, optional Apple Maps requests, iCloud downloads, purchases and website links.
 ---
-Updated December 16, 2026
+Updated December 26, 2026
 
 PhotoSearcher lets you search the photos you authorize on your iPhone. You don’t need a PhotoSearcher account. We do not upload your library or search index to our servers.
 
@@ -15,7 +15,7 @@ If you use iCloud Photos, the system may download photos or previews from iCloud
 
 ## On-device search
 
-The app builds its photo index, interprets English queries, matches images and filters by capture date and location on your device. Recent searches and searches you save are stored locally.
+The app builds its photo index, matches images and filters by capture date and location on your device. Recent searches and searches you save are stored locally. For searches in other languages, the app can use Apple Translation on your device. Some languages require a download.
 
 ## Apple Maps
 
@@ -29,7 +29,7 @@ PhotoSearcher compares photo locations with the selected area locally. [Apple’
 
 ## Purchases and website links
 
-Apple processes the optional one-time Pro purchase and restoration. PhotoSearcher does not receive your payment details. The website is hosted on [GitHub Pages](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Our App Store links identify this website as a campaign so Apple can provide aggregate results. The links contain no photo, search or location data.
+Apple processes the optional one-time Pro purchase and restoration. PhotoSearcher does not receive your payment details. The website is hosted on [GitHub Pages](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Our App Store links use campaign labels so Apple can report aggregate results. If you arrive from a recognized product directory, links on this site can carry its name forward to the App Store. We use no tracking cookies for this. These labels contain no personal identifiers, photos, search terms or location data.
 
 ## Contact
 
