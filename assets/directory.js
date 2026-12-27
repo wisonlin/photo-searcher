@@ -77,7 +77,15 @@
     ['peerpush.net', 'peerpush'],
     ['immokiradar.de', 'immoki', '20261227'],
     ['ki-werkzeug.com', 'kiwerkzeug', '20261227'],
-    ['mundoia.net', 'mundoia', '20261227']
+    ['mundoia.net', 'mundoia', '20261227'],
+    ['ejaj.cz', 'ejaj', '20261227'],
+    ['launchgrowjoy.com', 'growjoy', '20261227'],
+    ['commerceaihub.com', 'commerceai', '20261227'],
+    ['ai.codigital.co.jp', 'coai', '20261227'],
+    ['meilleurs-ia.fr', 'meilleursia', '20261227'],
+    ['latamaitools.com', 'latamtools', '20261227'],
+    ['raied.tech', 'raied', '20261227'],
+    ['novai.ai', 'novai', '20261227']
   ];
   const sources = new Map(entries);
   // Keep issue dates stable for links already distributed by each directory.
