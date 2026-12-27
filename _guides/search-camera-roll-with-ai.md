@@ -1,5 +1,6 @@
 ---
 layout: page
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_visual_web_20261227&mt=8"
 guide: 3
 title: How to search your camera roll with AI
 description: Find a picture on your iPhone by describing the scene in your language. Refine the results with a city or date, or use a photo to find visually similar shots.
@@ -9,6 +10,10 @@ alt: PhotoSearcher showing visually matched coffee photos in New York
 caption: The heading shows the subject and place. Dates on the thumbnails help you pick a shot.
 ---
 You want the photo where all three of you raised your cups for a toast. You remember taking it in New York. What would you type?
+
+## How can I narrow down thousands of iPhone photos?
+
+Start with the subject you remember. If there are too many matches, add one clue at a time. Try a place first, then a date. If you remember the picture better than the words, [use a saved crop to look for the original]({{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}).
 
 ## Start with what you can see
 

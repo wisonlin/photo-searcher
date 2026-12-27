@@ -1,6 +1,8 @@
 // Carry only known directory names between pages. No identifiers or browser storage.
 (() => {
   const sources = new Map([
+    ['appinquirer.com', 'inquirer'],
+    ['techtools.cz', 'techtools'],
     ['startupbase.io', 'startupbase'],
     ['tinylaunch.com', 'tinylaunch'],
     ['peerpush.com', 'peerpush'],
@@ -81,13 +83,15 @@
     (document.referrer && sources.get(new URL(document.referrer).hostname.replace(/^www\./, '')));
   if (!name) return;
 
+  // Preserve the existing Apple tokens, including their original issue dates.
+  const campaignDate = ['inquirer', 'techtools'].includes(name) ? '20261221' : '20261226';
   const base = new URL(document.querySelector('link[rel=stylesheet]').href);
   const root = new URL('../', base).pathname;
   function applySource(link) {
     if (link.getAttribute('href').startsWith('#')) return;
     const url = new URL(link.href);
     if (url.origin === 'https://apps.apple.com' && url.pathname === '/app/apple-store/id6450878015') {
-      url.searchParams.set('ct', 'ps_' + name + '_20261226');
+      url.searchParams.set('ct', 'ps_' + name + '_' + campaignDate);
     } else if (url.origin === location.origin && url.pathname.startsWith(root) &&
                url.pathname.endsWith('/')) {
       url.searchParams.set('ps_from', name);

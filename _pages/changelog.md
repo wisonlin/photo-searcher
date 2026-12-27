@@ -3,6 +3,12 @@ layout: page
 title: What’s new in PhotoSearcher
 description: Find original photos from screenshots, explore the day they were taken and search your iPhone library in more languages.
 ---
+## Version 2.8.9 · December 27, 2026
+
+- Open **Search by Photo** and switch to **Screenshots**. Pick a chat screenshot to [frame the picture and look for the original]({{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}). Cancel to pick a different screenshot. Your saved image stays untouched.
+- Pick a picture from **All Photos** to find similar shots. You can switch tabs without losing your place.
+- Search and the camera now share the bottom bar. Swipe down to return to where you were in the library.
+
 ## Version 2.8.8
 
 - [Search a chat screenshot]({{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}) by framing the photo inside it. Compare possible originals without changing the screenshot.

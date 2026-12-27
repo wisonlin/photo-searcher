@@ -1,5 +1,6 @@
 ---
 layout: page
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_privacy_web_20261227&mt=8"
 guide: 4
 title: How to search iPhone photos without uploading your library
 description: Learn how PhotoSearcher indexes and searches iPhone photos locally, when iCloud or Apple Maps may use the network, and how to limit photo access.

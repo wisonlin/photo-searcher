@@ -1,5 +1,6 @@
 ---
 layout: page
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_date_web_20261227&mt=8"
 guide: 1
 title: How to find iPhone photos by date and location
 description: Combine a year, city and subject in one English search. Check which capture dates and places matched, and learn what to do when a photo has no GPS data.

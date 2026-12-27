@@ -7,9 +7,11 @@ For help, email [{{ site.email_address }}](mailto:{{ site.email_address }}). Inc
 
 ## Can I search with a screenshot from a chat?
 
-Yes. Choose the screenshot in **Search by Photo**. If needed, tap **Crop & Search**. Frame the photo, tap **Find Original** and compare the matches. The original must still be in your indexed library. Open a result and tap **View That Day** to browse nearby shots.
+In version 2.8.9, tap **Search by Photo** → **Screenshots**. Choose a screenshot and frame just the picture. Tap **Find Original** and compare the matches. The original must still be in your indexed library.
 
-[See the screenshot walkthrough]({{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}).
+If the screenshot is missing, look in **All Photos**. A saved copy from a friend may appear there. If it opens in **More Like This**, tap **Crop & Search**. Pick **Full Photo** to search with the entire image again.
+
+[See the screenshot walkthrough]({{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}).
 
 ## Why can’t I find an older photo?
 
