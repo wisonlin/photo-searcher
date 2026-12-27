@@ -1,8 +1,8 @@
 // Carry only known directory names between pages. No identifiers or browser storage.
 (() => {
-  const sources = new Map([
-    ['appinquirer.com', 'inquirer'],
-    ['techtools.cz', 'techtools'],
+  const entries = [
+    ['appinquirer.com', 'inquirer', '20261221'],
+    ['techtools.cz', 'techtools', '20261221'],
     ['startupbase.io', 'startupbase'],
     ['tinylaunch.com', 'tinylaunch'],
     ['peerpush.com', 'peerpush'],
@@ -74,24 +74,29 @@
     ['azimut.tools', 'azimut'],
     ['aitoolsynergy.com', 'aisynergy'],
     ['agenthub.kr', 'agenthubkr'],
-    ['peerpush.net', 'peerpush']
-  ]);
-  const names = new Set(sources.values());
+    ['peerpush.net', 'peerpush'],
+    ['immokiradar.de', 'immoki', '20261227'],
+    ['ki-werkzeug.com', 'kiwerkzeug', '20261227'],
+    ['mundoia.net', 'mundoia', '20261227']
+  ];
+  const sources = new Map(entries);
+  // Keep issue dates stable for links already distributed by each directory.
+  const campaigns = new Map(entries.map(([, key, date = '20261226']) =>
+    [key, 'ps_' + key + '_' + date]));
   const params = new URLSearchParams(location.search);
   const tags = ['ps_from', 'ref', 'utm_source'].map(key => params.get(key));
-  const name = tags.find(tag => names.has(tag)) ||
+  const name = tags.find(tag => campaigns.has(tag)) ||
     (document.referrer && sources.get(new URL(document.referrer).hostname.replace(/^www\./, '')));
   if (!name) return;
 
-  // Preserve the existing Apple tokens, including their original issue dates.
-  const campaignDate = ['inquirer', 'techtools'].includes(name) ? '20261221' : '20261226';
+  const campaign = campaigns.get(name);
   const base = new URL(document.querySelector('link[rel=stylesheet]').href);
   const root = new URL('../', base).pathname;
   function applySource(link) {
     if (link.getAttribute('href').startsWith('#')) return;
     const url = new URL(link.href);
     if (url.origin === 'https://apps.apple.com' && url.pathname === '/app/apple-store/id6450878015') {
-      url.searchParams.set('ct', 'ps_' + name + '_' + campaignDate);
+      url.searchParams.set('ct', campaign);
     } else if (url.origin === location.origin && url.pathname.startsWith(root) &&
                url.pathname.endsWith('/')) {
       url.searchParams.set('ps_from', name);
