@@ -17,9 +17,14 @@ description: Frame a photo in a chat screenshot to look for the original in your
     <img class="print left" alt="" src="{{ '/assets/photos/pier.webp' | relative_url }}" width="280" height="280">
     <img class="print right" alt="" src="{{ '/assets/photos/lifeguard.webp' | relative_url }}" width="280" height="280">
     <div class="phone">
-      <a id="watch" href="{{ '/assets/demo/find-original.mp4' | relative_url }}">
-        <img src="{{ '/assets/screens/chat-crop.webp' | relative_url }}" alt="A crop frame around a dog in a chat screenshot. The demo finds the full beach photo and opens the other shots from that day." width="768" height="1670" fetchpriority="high">
-        <span class="query"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3v18l15-9z"></path></svg>Watch the 17-second demo</span>
+      <video id="original-demo" controls muted playsinline preload="none"
+             aria-label="A dog in a chat screenshot leads to the original beach photo and the other shots taken that day."
+             poster="{{ '/assets/screens/chat-crop.webp' | relative_url }}"
+             src="{{ '/assets/demo/find-original.mp4' | relative_url }}">
+        <a href="{{ '/assets/demo/find-original.mp4' | relative_url }}">Watch the beach demo</a>
+      </video>
+      <a id="watch" class="query" href="{{ '/assets/demo/find-original.mp4' | relative_url }}" aria-controls="original-demo">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3v18l15-9z"></path></svg>Watch the 17-second demo
       </a>
     </div>
     <p class="sample-credit">Version 2.8.8 · iPhone simulator · AI-generated sample photos</p>
@@ -57,25 +62,20 @@ description: Frame a photo in a chat screenshot to look for the original in your
 </section>
 <script>
   const watch = document.getElementById('watch');
-  watch.addEventListener('click', function playDemo(event) {
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const video = document.createElement('video');
-    if (!video.canPlayType('video/mp4')) return;
-    event.preventDefault();
-    const cover = watch.querySelector('img');
-    video.setAttribute('aria-label', cover.alt);
-    video.poster = cover.src;
-    video.controls = video.muted = video.playsInline = true;
-    video.src = watch.href;
-    video.tabIndex = 0;
-    watch.replaceWith(video);
-    video.focus({preventScroll: true});
-    video.play().catch(() => {
-      watch.removeEventListener('click', playDemo);
-      video.replaceWith(watch);
-      watch.focus({preventScroll: true});
+  const video = document.getElementById('original-demo');
+  if (video && video.canPlayType('video/mp4')) {
+    video.addEventListener('play', () => { watch.hidden = true; });
+    watch.addEventListener('click', function playDemo(event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      video.focus({preventScroll: true});
+      video.play().catch(() => {
+        watch.removeEventListener('click', playDemo);
+        watch.hidden = false;
+        watch.focus({preventScroll: true});
+      });
     });
-  });
+  }
 
   const preview = document.getElementById('example');
   const guide = document.getElementById('example-guide');
