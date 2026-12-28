@@ -91,7 +91,13 @@
     ['ainiche.net', 'ainiche', '20261228'],
     ['appdropping.com', 'appdropping', '20261228'],
     ['tsukutta.app', 'tsukutta', '20261228'],
-    ['applishow.com', 'applishow', '20261228']
+    ['applishow.com', 'applishow', '20261228'],
+    ['localalternative.io', 'localalt', '20261229'],
+    ['cozit.app', 'cozit', '20261229'],
+    ['shotlingo.com', 'shotlingo', '20261229'],
+    ['bokuapp.life', 'bokuapp', '20261229'],
+    ['devoch.jp', 'devoch', '20261229'],
+    ['upfynd.com', 'upfynd', '20261229']
   ];
   const sources = new Map(entries);
   // Keep issue dates stable for links already distributed by each directory.
