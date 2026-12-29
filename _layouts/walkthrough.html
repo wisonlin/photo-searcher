@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<article class="wrap article walkthrough">
+  <header class="copy">
+    <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
+    <h1>{{ page.title | escape }}</h1>
+    <p>{{ page.lead | escape }}</p>
+  </header>
+  <div class="walk-steps{% if page.wide %} wide{% endif %}" role="group" aria-label="Choose a step in the iPhone demo">
+    {% for step in page.steps %}
+      <input id="step-{{ forloop.index }}" type="radio" name="stage" aria-controls="screen-{{ forloop.index }}" aria-describedby="caption-{{ forloop.index }}"{% if forloop.first %} checked{% endif %}>
+      <label for="step-{{ forloop.index }}">{{ step.label | escape }}</label>
+      <figure id="screen-{{ forloop.index }}">
+        {% assign screen = '/assets/screens/' | append: step.file | append: '.webp' | relative_url %}
+        <a class="phone" href="{{ screen }}">
+          <img src="{{ screen }}" alt="{{ step.alt | escape }}" width="768" height="{% if page.wide %}1118{% else %}1670{% endif %}">
+        </a>
+        <figcaption id="caption-{{ forloop.index }}">{{ step.caption | escape }}</figcaption>
+      </figure>
+    {% endfor %}
+    <small>PhotoSearcher 2.8.10 · iPhone simulator<br>{{ page.credit | escape }}</small>
+  </div>
+  <div class="copy">
+    {{ content }}
+    {% include download.html %}
+  </div>
+</article>
+{% include guides.html %}

@@ -26,4 +26,4 @@ Open a frame you like and tap **More Like This**. Look through the similar shots
 
 **Check the location.** Photos need location data to appear near a pin. If the camera had location turned off, try **coffee** and the year of the shoot. [Search by scene and date]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).
 
-**Check how far back you’re searching.** Free covers your latest 500 photos. The older photo count uses location data alone, so those photos could be from any visit. Pro lets you search all the photos you allow for **$1.99 once in the US**. Keep the search open as your iPhone indexes older photos.
+**Check how far back you’re searching.** Free covers your 500 most recent photos and videos combined. The older photo count uses location data alone, so those photos could be from any visit. Pro lets you search all the photos you allow for **$1.99 once in the US**. Keep the search open as your iPhone indexes older photos.

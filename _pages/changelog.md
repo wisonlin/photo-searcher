@@ -1,8 +1,15 @@
 ---
 layout: page
 title: What’s new in PhotoSearcher
-description: Find original photos from screenshots, explore the day they were taken and search your iPhone library in more languages.
+description: See what’s new in PhotoSearcher for iPhone. Find videos by cover, compare suggested photos before sharing and try an experimental sketch search.
 ---
+## Version 2.8.10 · December 29, 2026
+
+- [Find a video by its cover]({{ '/guides/find-video-by-cover-iphone/' | relative_url }}). Describe the thumbnail, look for a duration and tap to play. Search checks the cover image only.
+- [Choose up to nine photos to share]({{ '/guides/choose-photos-to-share-iphone/' | relative_url }}). Tap the wand, compare similar shots and swap in your favorite. Smart Picks keeps every original.
+- [Search with a sketch]({{ '/guides/find-photo-by-sketch-iphone/' | relative_url }}). Try **Draw** in **Search by Photo** and add a word if it helps. This feature is experimental.
+- Free search covers your latest 500 accessible photos and videos combined. One Pro purchase unlocks the rest of the library you allow.
+
 ## Version 2.8.9 · December 27, 2026
 
 - Open **Search by Photo** and switch to **Screenshots**. Pick a chat screenshot to [frame the picture and look for the original]({{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}). Cancel to pick a different screenshot. Your saved image stays untouched.

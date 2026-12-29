@@ -27,7 +27,7 @@ It’s your last night in the apartment. You want to see what the living room lo
 2. Enter the street address and city, or paste the coordinates. Check the map pin and choose the matching location.
 3. Photos taken within **300 meters** of the pin appear closest first. Switch to **Oldest** to look through the earliest shots in the results.
 
-If you’ve taken hundreds of photos since then, [check what Free and Pro can search]({{ '/guides/search-older-iphone-photos/' | relative_url }}). The free search covers the latest 500 photos you allow.
+If you’ve taken hundreds of photos since then, [check what Free and Pro can search]({{ '/guides/search-older-iphone-photos/' | relative_url }}). The free search covers the latest 500 photos and videos you allow, counted together.
 
 ## Why a photo might fall outside the search
 

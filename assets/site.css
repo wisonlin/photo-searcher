@@ -183,3 +183,26 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
  .crop-view label{padding:9px 15px;font-size:15px}
  .crop-how{padding:42px 0}
 }
+
+/* Keep the two or three real screens comparable without scripting. */
+.walkthrough{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(318px,1fr);column-gap:6%;align-items:start}
+.walkthrough .copy{width:100%;margin:0}
+.walkthrough h2:first-child{margin-top:20px}
+.walk-steps{grid-area:1/2/3/3;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;text-align:center;position:sticky;top:16px}
+.walk-steps input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+.walk-steps label{padding:10px 14px;border-radius:28px;border:1px solid var(--line);font-size:14px;font-weight:590;cursor:pointer}
+.walk-steps input:focus-visible+label{outline:3px solid var(--rust);outline-offset:3px}
+.walk-steps input:checked+label{background:var(--ink);border-color:var(--ink);color:white}
+.walk-steps figure{display:none;order:1;width:100%;margin:14px 0 0}
+.walk-steps input:checked+label+figure{display:block}
+.walk-steps .phone{display:block;margin:auto;--width:min(256px,100%,51vh)}
+.walk-steps.wide .phone{--width:min(360px,100%,75vh);border-radius:11%/7.6%}
+.walk-steps.wide img{border-radius:9.7%/6.65%}
+.walk-steps figcaption{max-width:330px;margin:16px auto 4px;color:var(--ink)}
+.walk-steps small{order:2;width:100%;font-size:12px;line-height:1.4;color:var(--muted)}
+@media(max-width:760px){
+ .walkthrough{display:block}
+ .walk-steps{position:static;margin:22px auto 32px}
+ .walk-steps label{padding:10px}
+ .walk-steps .phone{--width:min(232px,100%)}
+}
