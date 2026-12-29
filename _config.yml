@@ -25,5 +25,7 @@ exclude:
   - scripts
   - assets/screenshot
   - assets/videos
+  - assets/screens/draw-sail.webp
+  - assets/screens/sail-result.webp
   - main.scss
 markdown: kramdown

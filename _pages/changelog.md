@@ -1,13 +1,12 @@
 ---
 layout: page
 title: What’s new in PhotoSearcher
-description: See what’s new in PhotoSearcher for iPhone. Find videos by cover, compare suggested photos before sharing and try an experimental sketch search.
+description: See what’s new in PhotoSearcher for iPhone. Find videos by cover and compare similar photos before sharing.
 ---
 ## Version 2.8.10 · December 29, 2026
 
 - [Find a video by its cover]({{ '/guides/find-video-by-cover-iphone/' | relative_url }}). Describe the thumbnail, look for a duration and tap to play. Search checks the cover image only.
 - [Choose up to nine photos to share]({{ '/guides/choose-photos-to-share-iphone/' | relative_url }}). Tap the wand, compare similar shots and swap in your favorite. Smart Picks keeps every original.
-- [Search with a sketch]({{ '/guides/find-photo-by-sketch-iphone/' | relative_url }}). Try **Draw** in **Search by Photo** and add a word if it helps. This feature is experimental.
 - Free search covers your latest 500 accessible photos and videos combined. One Pro purchase unlocks the rest of the library you allow.
 
 ## Version 2.8.9 · December 27, 2026

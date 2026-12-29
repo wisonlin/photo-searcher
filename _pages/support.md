@@ -37,10 +37,6 @@ Yes. In 2.8.10, describe the thumbnail you remember. PhotoSearcher compares the 
 
 PhotoSearcher matches visual content. It can’t look up the exact text in a picture. Try describing the scene in your language and tap the globe to choose how to interpret the search.
 
-## Can I draw a picture from memory?
-
-In **Search by Photo**, tap **Draw**. Try a rough outline and add a word if the matches are too broad. [See a sketch and its results]({{ '/guides/find-photo-by-sketch-iphone/' | relative_url }}). This feature is experimental.
-
 ## Will Smart Picks delete the other photos?
 
 No. The wand suggests up to nine photos. Compare similar shots, replace a suggestion or uncheck it. Both originals stay in your library. [See how to change one pick]({{ '/guides/choose-photos-to-share-iphone/' | relative_url }}).

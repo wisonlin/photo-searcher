@@ -4,7 +4,11 @@
   <title>{{ page.title | escape }} | PhotoSearcher</title>
   <meta name="description" content="{{ page.description | escape }}">
   <link rel="canonical" href="{{ site.canonical_root }}{{ page.url }}">
+  {% if page.retired %}
+  <meta name="robots" content="noindex">
+  {% else %}
   <meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}">
+  {% endif %}
   <meta name="theme-color" content="#fffaf3">
   <link rel="icon" href="{{ '/assets/icon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/icon.png' | relative_url }}">
@@ -13,9 +17,11 @@
   <meta property="og:url" content="{{ site.canonical_root }}{{ page.url }}">
   <meta property="og:title" content="{{ page.title | escape }} | PhotoSearcher">
   <meta property="og:description" content="{{ page.description | escape }}">
+  {% unless page.retired %}
   <meta property="og:image" content="{{ site.canonical_root }}{{ page.share_image | default: '/assets/share.jpg' | escape }}">
   <meta property="og:image:alt" content="{{ page.share_alt | default: 'PhotoSearcher finding photos of bridges taken in San Francisco in 2020' | escape }}">
   <meta name="twitter:card" content="summary_large_image">
+  {% endunless %}
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
   {% if page.url == '/' %}
   <meta name="google-site-verification" content="KLRXqk7AGErZe1cmYQ3CxyuHLeyu1WlX0L5Lw9urnWA" />

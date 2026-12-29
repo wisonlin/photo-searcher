@@ -6,6 +6,6 @@
   {% include header.html %}
   <main id="content">{{ content }}</main>
   {% include footer.html %}
-  {% unless page.static_listing %}<script defer src="{{ '/assets/directory.js' | relative_url }}"></script>{% endunless %}
+  {% unless page.static_listing or page.retired %}<script defer src="{{ '/assets/directory.js' | relative_url }}"></script>{% endunless %}
 </body>
 </html>
