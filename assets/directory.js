@@ -97,7 +97,9 @@
     ['shotlingo.com', 'shotlingo', '20261229'],
     ['bokuapp.life', 'bokuapp', '20261229'],
     ['devoch.jp', 'devoch', '20261229'],
-    ['upfynd.com', 'upfynd', '20261229']
+    ['upfynd.com', 'upfynd', '20261229'],
+    ['ai-shinchaku.com', 'shinchaku', '20261229'],
+    ['aisotools.com', 'aisotools', '20261229']
   ];
   const sources = new Map(entries);
   // Keep issue dates stable for links already distributed by each directory.
