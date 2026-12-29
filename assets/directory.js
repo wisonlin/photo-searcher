@@ -106,7 +106,8 @@
     ['aipikr.com', 'aipikr', '20261229'],
     ['aiindigo.com', 'aiindigo', '20261229'],
     ['aitoolsportal.org', 'aitoolsportal', '20261229'],
-    ['aitoolsfinderpro.com', 'aitoolsfinderpro', '20261229']
+    ['aitoolsfinderpro.com', 'aitoolsfinderpro', '20261229'],
+    ['truelaunch.app', 'truelaunch', '20261229']
   ];
   const sources = new Map(entries);
   // Keep issue dates stable for links already distributed by each directory.
