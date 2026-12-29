@@ -86,6 +86,7 @@
     ['latamaitools.com', 'latamtools', '20261227'],
     ['raied.tech', 'raied', '20261227'],
     ['novai.ai', 'novai', '20261227'],
+    ['appkesfet.com', 'appkesfet', '20261227'],
     ['fuel.ia.br', 'fuelbr', '20261228'],
     ['lunarisagency.fr', 'lunaris', '20261228'],
     ['ainiche.net', 'ainiche', '20261228'],
@@ -99,7 +100,13 @@
     ['devoch.jp', 'devoch', '20261229'],
     ['upfynd.com', 'upfynd', '20261229'],
     ['ai-shinchaku.com', 'shinchaku', '20261229'],
-    ['aisotools.com', 'aisotools', '20261229']
+    ['aisotools.com', 'aisotools', '20261229'],
+    ['makeroo.app', 'makeroo', '20261229'],
+    ['toolsift.ai', 'toolsift', '20261229'],
+    ['aipikr.com', 'aipikr', '20261229'],
+    ['aiindigo.com', 'aiindigo', '20261229'],
+    ['aitoolsportal.org', 'aitoolsportal', '20261229'],
+    ['aitoolsfinderpro.com', 'aitoolsfinderpro', '20261229']
   ];
   const sources = new Map(entries);
   // Keep issue dates stable for links already distributed by each directory.
