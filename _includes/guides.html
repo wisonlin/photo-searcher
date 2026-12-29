@@ -4,7 +4,7 @@
   <div class="guide-list">
     {% assign guides = site.guides | sort: "guide" %}
     {% for item in guides %}{% unless item.retired or page.url == item.url %}
-      <a href="{{ item.url | relative_url }}">
+      <a href="{{ item.url | relative_url }}"{% if item.lang %} lang="{{ item.lang }}" hreflang="{{ item.lang }}"{% endif %}>
         <img src="{{ '/assets/photos/' | append: item.thumbnail | append: '.webp' | relative_url }}" width="72" height="72" loading="lazy" alt="">
         <span>{{ item.title | escape }}</span><span aria-hidden="true">↗</span>
       </a>

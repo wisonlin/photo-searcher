@@ -1,8 +1,8 @@
 <header class="wrap top">
   <a class="brand" href="{{ '/' | relative_url }}"><img width="38" height="38" src="{{ '/assets/icon.png' | relative_url }}" alt="">PhotoSearcher</a>
-  <nav aria-label="Main">
-    <a href="{{ '/#guides' | relative_url }}">Guides</a>
-    <a href="{{ '/support/' | relative_url }}">Support</a>
-    {% unless page.retired %}<a class="get" href="{{ page.appstore_link | default: site.appstore_link | escape }}">Get the app <span aria-hidden="true">↗</span></a>{% endunless %}
+  <nav aria-label="{{ labels.main }}">
+    <a href="{{ '/#guides' | relative_url }}">{{ labels.guides }}</a>
+    <a href="{{ '/support/' | relative_url }}">{{ labels.support }}</a>
+    {% unless page.retired %}<a class="get" href="{{ page.appstore_link | default: site.appstore_link | escape }}">{{ labels.get }} <span aria-hidden="true">↗</span></a>{% endunless %}
   </nav>
 </header>

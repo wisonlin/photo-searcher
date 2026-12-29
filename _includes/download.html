@@ -1,4 +1,9 @@
 <div class="download">
+  {% if page.lang == 'es' %}
+  <a class="get" href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
+  <p>500 fotos y vídeos gratis.<br>Un solo pago para el resto.</p>
+  {% else %}
   <a href="{{ page.appstore_link | default: site.appstore_link | escape }}"><img src="{{ '/assets/appstore.png' | relative_url }}" width="158" height="54" alt="Download PhotoSearcher on the App Store"></a>
   <p>Latest 500 photos and videos free.<br>Full library · $1.99 once (US).</p>
+  {% endif %}
 </div>

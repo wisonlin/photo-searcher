@@ -113,6 +113,8 @@
   // Keep issue dates stable for links already distributed by each directory.
   const campaigns = new Map(entries.map(([, key, date = '20261226']) =>
     [key, 'ps_' + key + '_' + date]));
+  // An explicit guide link only. Other Pinterest posts have their own destinations.
+  campaigns.set('pin_recorte', 'ps_pin_recorte_20261229');
   const params = new URLSearchParams(location.search);
   const tags = ['ps_from', 'ref', 'utm_source'].map(key => params.get(key));
   const name = tags.find(tag => campaigns.has(tag)) ||

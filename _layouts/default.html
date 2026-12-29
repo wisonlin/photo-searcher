@@ -1,8 +1,10 @@
 <!doctype html>
-<html lang="en">
+{% assign language = page.lang | default: 'en' %}
+{% assign labels = site.data.guide_labels[language] %}
+<html lang="{{ language }}">
 {% include head.html %}
 <body>
-  <a class="skip" href="#content">Skip to content</a>
+  <a class="skip" href="#content">{{ labels.skip }}</a>
   {% include header.html %}
   <main id="content">{{ content }}</main>
   {% include footer.html %}

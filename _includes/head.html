@@ -4,6 +4,10 @@
   <title>{{ page.title | escape }} | PhotoSearcher</title>
   <meta name="description" content="{{ page.description | escape }}">
   <link rel="canonical" href="{{ site.canonical_root }}{{ page.url }}">
+  {% if page.translation %}
+  <link rel="alternate" hreflang="en" href="{{ site.canonical_root }}{% if language == 'en' %}{{ page.url }}{% else %}{{ page.translation }}{% endif %}">
+  <link rel="alternate" hreflang="es" href="{{ site.canonical_root }}{% if language == 'es' %}{{ page.url }}{% else %}{{ page.translation }}{% endif %}">
+  {% endif %}
   {% if page.retired %}
   <meta name="robots" content="noindex">
   {% else %}
