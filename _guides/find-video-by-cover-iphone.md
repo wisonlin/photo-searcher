@@ -5,16 +5,15 @@ title: How to find an iPhone video by its cover
 description: Find a clip in your iPhone library by describing its thumbnail. See a 12-second coffee video turn up alongside photos, then try a nearby shot if the cover looks different.
 thumbnail: latte
 share_image: /assets/screens/coffee-search.webp
-share_alt: A 12-second video of milk pouring into coffee appears first in a sample search.
+share_alt: A 12-second coffee video appears between a photo of a barista and a blue cup of coffee.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_cover_web_20261229&mt=8"
 lead: You remember milk swirling into a cup. Was it a photo or a video? Describe what you saw. PhotoSearcher shows photos and video covers together.
-wide: true
-credit: Sample library of 35 photos and videos
+credit: 32 AI-generated photos and one 12-second sample video
 steps:
   - label: Search results
     file: coffee-search
-    alt: The first result for pouring milk into coffee has a play symbol and a duration of 12 seconds.
-    caption: The small play symbol and duration identify the clip.
+    alt: The middle result in the top row shows milk pouring into a cup. The video badge reads 0:12.
+    caption: Look between the barista and the blue cup. The play symbol and 0:12 mark the video.
   - label: Open video
     file: coffee-video
     alt: The coffee video is open with a play button and the capture time below.
@@ -23,7 +22,7 @@ steps:
 ## Start with the thumbnail
 
 1. Open PhotoSearcher and let it index the photos and videos you’ve allowed.
-2. Describe the cover. We typed **pouring milk into coffee**. In this sample library the 12-second video came up first.
+2. Describe the cover. We typed **pouring milk into coffee**. A photo of the barista came up first. The 12-second clip was right beside it.
 3. Tap a result with a duration, then tap play to check it.
 
 ## What if the moment happens halfway through?
