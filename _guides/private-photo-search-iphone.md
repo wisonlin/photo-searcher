@@ -5,17 +5,21 @@ guide: 4
 title: How to search iPhone photos without uploading your library
 description: Learn how PhotoSearcher indexes and searches iPhone photos locally, when iCloud or Apple Maps may use the network, and how to limit photo access.
 thumbnail: fog
-screen: gallery
-alt: The PhotoSearcher library on an iPhone with 63 sample photos indexed.
-caption: The count under Library shows how many photos your iPhone has indexed.
+screen: tram-pair
+alt: PhotoSearcher shows 2 items indexed. The tram fills more of the thumbnail on the left.
+caption: The two photos look square in Library. Open the closer view of the tram first.
 ---
 PhotoSearcher builds a search index on your iPhone. You can search your camera roll without creating a PhotoSearcher account or sending your library to a photo search service.
 
-## Try a local search
+## Try it with just two photos
 
-1. Choose which photos PhotoSearcher can access using the iOS permission prompt.
-2. Let the app index those pictures. If you use iCloud Photos, your iPhone may need to download some of them first.
-3. Try **a dog on a beach** or **coffee last weekend**. PhotoSearcher understands the English query and compares the images on your device.
+You can try a search without sharing any personal photos. Save [both tram samples]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}) to Photos. One is a close crop of the other.
+
+1. On first open, tap **Choose Photo Access**, then **Select Photos** in the iPhone prompt. Choose just the two tram pictures and confirm. Wording may vary by iOS version.
+2. In **Library**, wait for **2 items indexed**. Open the one where the tram looks bigger.
+3. Tap **More Like This**, then open the result. Look for the blue tiles on the left.
+
+Both photos fit in the free tier. If you’ve already granted limited access, [edit your selection in Settings]({{ '/support/#selected-photos' | relative_url }}).
 
 ## When you may need a connection
 

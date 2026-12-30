@@ -1,5 +1,6 @@
 ---
 layout: page
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_support_web_20261230&mt=8"
 title: PhotoSearcher support
 description: Get help with PhotoSearcher indexing, iCloud Photos, missing locations and restoring your one-time Pro purchase. Contact the developer for iPhone support.
 ---
@@ -12,6 +13,17 @@ Tap **Search by Photo** (or **By Photo**) and open **Screenshots**. Choose a scr
 If the screenshot is missing, look in **All Media**. A saved copy from a friend may appear there. If it opens in **More Like This**, tap **Crop & Search**. Pick **Full Photo** to search with the entire image again.
 
 [See the screenshot walkthrough]({{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}).
+
+## Why does More Like This say “No other items in this search”?
+{: #selected-photos }
+
+The photo you start with doesn’t appear among its own matches. If it’s the only one you’ve allowed, PhotoSearcher has nothing else to compare it with.
+
+1. In iPhone **Settings**, open **Privacy & Security** → **Photos** → **PhotoSearcher**.
+2. If you use **Limited Access**, tap **Edit Selected Photos**. Keep the reference photo selected, add the original or other shots you want to search, then confirm.
+3. Return to **Library** in PhotoSearcher and let indexing finish. If the old results are still empty, open the reference photo again and tap **More Like This**.
+
+You can [practice with two sample photos]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}) without giving the app full access. Pro can only search items you allow.
 
 ## Why can’t I find an older photo?
 
