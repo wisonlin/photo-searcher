@@ -88,7 +88,7 @@ Tap **Search by Photo** in your library, then pick a picture. If you already hav
 
 By default, **More Like This** ranks the other indexed items by visual similarity. Even weak matches can appear. [See where the dog photos stop in a sample search]({{ '/guides/find-similar-photos-iphone/#ranked' | relative_url }}).
 
-In 2.8.10, the full list stays on screen. [See when the Closest button appears in the 2.8.11 preview]({{ '/guides/find-similar-photos-iphone/#why-no-closest' | relative_url }}).
+In **2.8.11**, tap **Closest** at the top right to narrow the list. Tap **Show all** to bring the other results back. Your photos stay in your library. [See the two views]({{ '/guides/find-similar-photos-iphone/#closest' | relative_url }}) or [check why the button may be missing]({{ '/guides/find-similar-photos-iphone/#why-no-closest' | relative_url }}).
 
 For another shot taken a few minutes apart, open a photo from that moment and tap the calendar beside the date (**View That Day**). Choose **± 30 min** to see the half hour on either side of the shot, or **All Day** for the full day.
 
@@ -100,7 +100,7 @@ Most of that space goes to the models and data that compare images and interpret
 
 ## Can I search videos?
 
-Yes. In 2.8.10, describe the thumbnail you remember. PhotoSearcher compares the cover image on your iPhone. A scene that only appears later in the clip can be missed. [See the 12-second coffee example]({{ '/guides/find-video-by-cover-iphone/' | relative_url }}).
+Yes. Describe the thumbnail you remember. PhotoSearcher compares the cover image on your iPhone. A scene that only appears later in the clip can be missed. [See the 12-second coffee example]({{ '/guides/find-video-by-cover-iphone/' | relative_url }}).
 
 ## Can I search for words printed in a picture?
 

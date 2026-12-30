@@ -1,8 +1,16 @@
 ---
 layout: page
 title: What’s new in PhotoSearcher
-description: See what’s new in PhotoSearcher for iPhone. Find videos by cover and compare similar photos before sharing.
+description: Narrow a long list of similar photos on iPhone, see all the results again, and learn when the Closest button appears.
 ---
+## Version 2.8.11 · December 30, 2026
+
+If **More Like This** gives you too many photos, tap **Closest** to narrow the list. Tap **Show all** to bring back anything you might have missed. Both views keep your originals.
+
+[See how 15 results became six dog photos]({{ '/guides/find-similar-photos-iphone/#closest' | relative_url }}). If every result is already close, the button stays hidden. If you see **No close match**, you can still look through the full list.
+
+[日本語で操作手順を見る]({{ '/guides/iphone-photo-search-ja/#closest' | relative_url }})
+
 ## Version 2.8.10 · December 29, 2026
 
 - [Find a video by its cover]({{ '/guides/find-video-by-cover-iphone/' | relative_url }}). Describe the thumbnail, look for a duration and tap to play. Search checks the cover image only.
