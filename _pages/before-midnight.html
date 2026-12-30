@@ -4,6 +4,7 @@ permalink: /watch/before-midnight/
 title: How to find an earlier photo on iPhone, even across midnight
 description: Watch a 31-second iPhone demo. Go from New Year’s fireworks at 00:01 to a lighthouse at 23:59, then try it with the same four sample photos.
 video: /assets/watch/before-midnight.mp4
+duration_seconds: 31
 share_image: /assets/watch/before-midnight.jpg
 share_alt: A lighthouse on December 31 at 23:59 and gold fireworks on January 1 at 00:01.
 published_at: "2026-12-30T13:52:21Z"
@@ -17,7 +18,7 @@ chapters:
 ---
 <article class="watch-page wrap">
   <header>
-    <p class="eyebrow">iPhone tutorial · 31 seconds</p>
+    <p class="eyebrow">iPhone tutorial · {{ page.duration_seconds }} seconds</p>
     <h1>Find the photo you took <em>two minutes earlier.</em></h1>
   </header>
   <div class="watch-panel">
@@ -62,15 +63,42 @@ chapters:
   </section>
 </article>
 <script>
-  const film = document.getElementById('film');
-  document.querySelectorAll('.watch-chapters [data-time]').forEach(link => {
-    link.addEventListener('click', event => {
-      if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || !film.canPlayType('video/mp4') || film.error) return;
-      event.preventDefault();
-      film.currentTime = Number(link.dataset.time);
-      film.focus({preventScroll: true});
-      film.scrollIntoView({block: 'nearest'});
-      film.play().catch(() => { /* Native controls remain available. */ });
+  (() => {
+    const film = document.getElementById('film');
+    if (!film.canPlayType('video/mp4') || film.error) return;
+
+    // Keep the original MP4 fragments for visitors without a working inline player.
+    const steps = Array.from(document.querySelectorAll('.watch-chapters [data-time]'));
+    const requested = new URLSearchParams(location.search).get('t');
+    const start = steps.find(link => link.dataset.time === requested);
+    let current;
+    function showStep() {
+      const active = steps.filter(link => Number(link.dataset.time) <= film.currentTime).pop();
+      if (current === active) return;
+      if (current) current.removeAttribute('aria-current');
+      if (active) active.setAttribute('aria-current', 'time');
+      current = active;
+    }
+    film.addEventListener('timeupdate', showStep);
+    const cue = () => { film.currentTime = Number(start.dataset.time); };
+    if (start) {
+      if (film.readyState >= 1) cue();
+      else film.addEventListener('loadedmetadata', cue, {once: true});
+    }
+    steps.forEach(link => {
+      const fallback = link.href;
+      link.href = '?t=' + link.dataset.time;
+      film.addEventListener('error', () => { link.href = fallback; }, {once: true});
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || film.error) return;
+        event.preventDefault();
+        film.removeEventListener('loadedmetadata', cue);
+        film.currentTime = Number(link.dataset.time);
+        film.focus({preventScroll: true});
+        film.scrollIntoView({block: 'nearest'});
+        film.play().catch(() => { /* Native controls remain available. */ });
+        history.replaceState(history.state, '', link.href);
+      });
     });
-  });
+  })();
 </script>

@@ -29,7 +29,7 @@ steps:
 
 1. In PhotoSearcher, open a photo from the same outing. If you only have a [screenshot from a chat]({{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}), find the original first. The screenshot may have a different date.
 2. Tap the **calendar icon** beside the capture date. VoiceOver calls it **View That Day**.
-3. Switch from **All Day** to **± 30 min**. You’ll see other photos and videos taken up to half an hour before or after your photo, even across midnight.
+3. [Switch from **All Day** to **± 30 min**]({{ '/watch/before-midnight/' | relative_url }}?t=9) (0:09 in the demo). You’ll see other photos and videos taken up to half an hour before or after your photo, even across midnight.
 
 In version 2.8.10 the heading keeps the starting date. Open the [lighthouse result]({{ '/assets/screens/midnight-light.webp' | relative_url }}) and read the date **below the picture** to check its own capture time.
 

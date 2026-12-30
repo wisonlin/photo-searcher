@@ -41,8 +41,22 @@
       "description": {{ page.description | jsonify }},
       "thumbnailUrl": {{ site.canonical_root | append: page.share_image | jsonify }},
       "uploadDate": {{ page.published_at | jsonify }},
-      "duration": "PT31S",
+      "duration": "PT{{ page.duration_seconds }}S",
       "inLanguage": "en",
+      {% if page.chapters %}
+      "hasPart": [
+        {% for chapter in page.chapters %}
+        {% assign following = page.chapters[forloop.index] %}
+        {
+          "@type": "Clip",
+          "name": {{ chapter[1] | jsonify }},
+          "startOffset": {{ chapter[0] }},
+          "endOffset": {{ following[0] | default: page.duration_seconds }},
+          "url": {{ site.canonical_root | append: page.url | append: '?t=' | append: chapter[0] | jsonify }}
+        }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ],
+      {% endif %}
       "contentUrl": {{ site.canonical_root | append: page.video | jsonify }}
     }
   </script>
