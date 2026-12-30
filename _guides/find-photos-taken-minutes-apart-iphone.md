@@ -33,7 +33,14 @@ In version 2.8.10 the heading keeps the starting date. Tap a result and read the
 
 ## Try the midnight example {#try-midnight}
 
-In Safari on iPhone, touch and hold each photo to save it. Check the times in Photos first. If your browser saves all four with today’s date, try the steps with two of your own shots taken minutes apart.
+Use these four AI-generated photos to try the search on your iPhone.
+
+<div class="sample-save" hidden>
+  <button type="button" aria-describedby="sample-save-hint">Open 4 photos in the share sheet</button>
+  <p id="sample-save-hint" role="status">Choose <strong>Save 4 Images</strong> to add them to Photos.</p>
+</div>
+
+To save them one at a time in Safari, touch and hold each picture and choose **Save to Photos**.
 
 <div class="shore-trio midnight-set">
   <figure>
@@ -53,6 +60,10 @@ In Safari on iPhone, touch and hold each photo to save it. Check the times in Ph
     <figcaption>Jan 1 · 00:04</figcaption>
   </figure>
 </div>
+
+<script defer src="{{ '/assets/midnight-samples.js' | relative_url }}"></script>
+
+Check the capture times in Photos. If all four show today’s date, try two of your own photos taken minutes apart.
 
 [Allow access to just these four pictures]({{ '/support/#selected-photos' | relative_url }}). Open the **gold fireworks** and try both views. Did the lighthouse appear? The hot chocolate was 31 minutes earlier, so it stays outside the half-hour view.
 
