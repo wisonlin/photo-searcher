@@ -244,6 +244,7 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .tram-pair figcaption{margin:10px auto 0;text-align:center}
 .tram-pair a{font-weight:600;color:var(--rust)}
 .tram-desktop{display:none}
+.sample-handoff{display:none}
 .copy .tram-download .download{margin:16px 0 20px}
 .tram-check{margin-top:30px}
 #tram-result{scroll-margin-top:24px}
@@ -259,6 +260,11 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .copy .tram-feedback{border-top:1px solid var(--line);margin-top:0;padding-top:20px}
 @media(min-width:840px) and (hover:hover) and (pointer:fine){
  .tram-desktop{display:block}
+ .sample-handoff{display:flex;align-items:center;gap:clamp(18px,3vw,32px);margin:20px 0;padding:16px 0;border-block:1px solid var(--line)}
+ .sample-handoff img{flex:none;outline:1px solid var(--line);border-radius:6px}
+ .sample-handoff figcaption{margin:0;font-size:16px;text-align:left;line-height:1.45;color:var(--muted);max-width:30ch}
+ .sample-handoff strong{display:block;margin-bottom:6px;color:var(--ink);font-size:18px}
+ .sample-handoff+.sample-save,.sample-handoff+.sample-save+.save-individually{display:none}
  .tram-samples{display:grid;grid-template-columns:minmax(0,1fr) 201px;align-items:center;gap:28px;margin:26px 0}
  .tram-samples .tram-pair{margin:0}
  .tram-qr{padding-left:28px;border-left:1px solid var(--line);text-align:center}

@@ -1,3 +1,9 @@
+{% if include.handoff %}
+<figure class="sample-handoff">
+  <img src="{{ '/assets/demo/' | append: include.handoff | append: '.svg' | relative_url }}" alt="QR code for this exercise on wisonlin.github.io" width="{{ include.qr_size }}" height="{{ include.qr_size }}" loading="lazy">
+  <figcaption><strong>Continue on your iPhone</strong>Scan with Camera and tap the link to open these {{ include.count }} photos in Safari.</figcaption>
+</figure>
+{% endif %}
 <div class="sample-save" hidden>
   <button type="button" aria-describedby="sample-save-hint">Open {{ include.count }} photos in the share sheet</button>
   <p id="sample-save-hint" role="status">Choose <strong>Save {{ include.count }} Images</strong> on your iPhone.</p>

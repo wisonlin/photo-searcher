@@ -35,9 +35,9 @@ You can review up to nine suggestions. A stack with a number means there are oth
 
 ## Try sharing two out of three {#share-two}
 
-Save these three AI-generated pictures. You can [allow access to just these photos]({{ '/support/#selected-photos' | relative_url }}).
+Save these three AI-generated pictures to try [PhotoSearcher for iPhone]({{ page.appstore_link }}). You can [allow access to just these photos]({{ '/support/#selected-photos' | relative_url }}).
 
-{% include save-samples.html count=3 %}
+{% include save-samples.html count=3 handoff="picks-qr" qr_size=147 %}
 
 <div class="shore-trio" data-samples>
   <figure>

@@ -35,9 +35,9 @@ In version 2.8.10 the heading keeps the starting date. Open the [lighthouse resu
 
 ## Try the midnight example {#try-midnight}
 
-Use these four AI-generated photos to try the search on your iPhone.
+Save these four AI-generated photos to try [PhotoSearcher for iPhone]({{ page.appstore_link }}).
 
-{% include midnight-photos.html %}
+{% include midnight-photos.html handoff="midguide-qr" qr_size=159 %}
 
 Check the capture times in [Recently Saved]({{ '/support/#saved-today' | relative_url }}) in Apple Photos. If all four show today’s date, try two of your own photos taken minutes apart.
 
