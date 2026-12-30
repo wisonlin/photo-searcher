@@ -1,5 +1,13 @@
 # PhotoSearcher for iPhone
 
+Have a small crop in a chat and want the wider shot? PhotoSearcher searches the photos and videos you allow on your iPhone. The original needs to be in that library.
+
+[Try the search with two sample photos](https://wisonlin.github.io/photo-searcher/guides/find-original-photo-from-crop-iphone/#try-the-tram). Save the square crop and the full street scene, then give PhotoSearcher access to just those two. Look for the blue tiles beside the yellow tram. Both samples fit in the free tier.
+
+You can also [look for another shot like one you have](https://wisonlin.github.io/photo-searcher/guides/find-similar-photos-iphone/) or [find a video by its cover](https://wisonlin.github.io/photo-searcher/guides/find-video-by-cover-iphone/).
+
+## Website source
+
 The [published English website](https://wisonlin.github.io/photo-searcher/) uses GitHub Pages and Jekyll. The Pages source is the root of the master branch of wisonlin/photo-searcher. The checkout may still have the older MageTechStudio repository as origin. Confirm the destination before pushing.
 
 ## Editing
