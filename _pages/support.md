@@ -16,6 +16,46 @@ If the screenshot is missing, look in **All Media**. A saved copy from a friend 
 
 [See the screenshot walkthrough]({{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}).
 
+## Where is the photo I just saved on my iPhone?
+{: #saved-today }
+
+Open **Photos** → **Collections** → **Recently Saved**. A picture you saved today can keep an older capture date. In the [two-photo exercise]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}), the wide shot is dated May 2022 and the close-up is dated December 2026.
+
+<figure class="tram-proof">
+  <a href="{{ '/assets/screens/tram-library-order.webp' | relative_url }}">
+    <img src="{{ '/assets/screens/tram-library-order.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="In Library, the wide shot is first and the close-up is last. Eight photos separate the two trams.">
+    By capture date
+  </a>
+  <a href="{{ '/assets/screens/tram-saved-order.webp' | relative_url }}">
+    <img src="{{ '/assets/screens/tram-saved-order.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="In Recently Saved, both tram pictures appear together at the top left.">
+    Recently Saved
+  </a>
+  <figcaption>We saved both tram pictures together in Safari. Here are the same ten AI-generated samples in the iPhone simulator. Tap either view to enlarge.</figcaption>
+</figure>
+
+- **Missing from Apple Photos?** In Safari, save the picture to Photos. A file in Downloads won’t appear in PhotoSearcher.
+- **Visible in Photos but missing from PhotoSearcher?** [Check which photos you allowed](#selected-photos). When you first try the app you can allow just the two tram pictures.
+- **Using Full Access?** The free search covers the latest 500 allowed photos and videos by capture date. Saving a copy today may leave it outside that range. Try a new photo and a cropped copy instead.
+
+### How do I select just the pictures I saved?
+{: #sort-by-added }
+
+In PhotoSearcher, tap **Choose Photo Access** → **Select Photos** on first launch. In the iPhone picker, tap the menu at bottom left and choose **Added** if available. The pictures you just saved should now be together. Select the ones you want to allow and tap the blue checkmark.
+
+<figure class="tram-proof">
+  <a href="{{ '/assets/screens/tram-sort-added.webp' | relative_url }}">
+    <img src="{{ '/assets/screens/tram-sort-added.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="In the iPhone picker, Added is at the top left of the menu beside Captured.">
+    Choose Added
+  </a>
+  <a href="{{ '/assets/screens/tram-both-selected.webp' | relative_url }}">
+    <img src="{{ '/assets/screens/tram-both-selected.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="Both trams are checked in the top row. Show Selected (2) appears at the bottom.">
+    Check the selection
+  </a>
+  <figcaption>On the iOS 27.3 simulator, we checked for “Show Selected (2)” before confirming. Other iOS versions may look different.</figcaption>
+</figure>
+
+**Added** changes the order in this picker only. PhotoSearcher still counts your latest 500 allowed photos and videos by capture date. If you’ve already granted limited access, [edit your selection in Settings](#selected-photos).
+
 ## Why does More Like This say “No other items in this search”?
 {: #selected-photos }
 

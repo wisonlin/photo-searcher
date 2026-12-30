@@ -75,9 +75,10 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
     <p>Free search covers the latest 500 photos and videos you allow, counted together. If the wider shot falls outside those 500, <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">see what Pro adds</a>. PhotoSearcher can’t restore a deleted file or fill in missing edges.</p>
     <h2 id="try-the-tram">Find the wider shot on your iPhone</h2>
     <p class="tram-desktop">Scan the code with your iPhone camera and tap the link to open these samples.</p>
-    <p>Touch and hold each AI-generated sample to save it to Photos.</p>
+    <p>Try it free with just these two AI-generated photos.</p>
+    {% include save-samples.html count=2 %}
     <div class="tram-samples">
-      <div class="tram-pair">
+      <div class="tram-pair" data-samples>
         <figure>
           <img src="{{ '/assets/demo/tram-crop.jpg' | relative_url }}" width="240" height="240" loading="lazy" alt="A tight square crop of the yellow tram.">
           <figcaption><a href="{{ '/assets/demo/tram-crop.jpg' | relative_url }}">Open crop</a><br>Dec 2026</figcaption>
@@ -92,10 +93,10 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
         <figcaption>Scan with your iPhone<br>wisonlin.github.io</figcaption>
       </figure>
     </div>
-    <p>You can try this free by giving PhotoSearcher access to just these two pictures.</p>
+    <p class="saved-tip">Missing the <strong>May 2022</strong> photo? <a href="{{ '/support/#saved-today' | relative_url }}">See both in Recently Saved</a>.</p>
     <div class="tram-download">{% include download.html %}</div>
     <ol>
-      <li>On first open, tap <strong>Choose Photo Access</strong>. In the iPhone prompt, choose <strong>Select Photos</strong> for limited access. Select both tram pictures and confirm.</li>
+      <li>Tap <strong>Choose Photo Access</strong> → <strong>Select Photos</strong>. If the trams are far apart, open the bottom-left menu and <a href="{{ '/support/#sort-by-added' | relative_url }}">sort by Added</a>. Select both and tap the checkmark.</li>
       <li>Wait for <strong>2 items indexed</strong> in Library. Both thumbnails look square. Open the one where the tram looks bigger.</li>
       <li>Tap <strong>More Like This</strong>. Open the match to see the blue tiles to the left of the tram.</li>
     </ol>

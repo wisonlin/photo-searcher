@@ -61,9 +61,10 @@ matches:
   </section>
   <section class="wrap copy shore-practice" aria-labelledby="try-three">
     <h2 id="try-three">Find the tennis ball on your iPhone</h2>
-    <p>For a free test, allow just these three AI-generated pictures. In Safari, touch and hold each one and save it to Photos.</p>
+    <p>Try it free with just these three AI-generated photos.</p>
+    {% include save-samples.html count=3 %}
     <div class="tram-samples">
-      <div class="shore-trio">
+      <div class="shore-trio" data-samples>
         <figure>
           <img src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" alt="Retriever in a red bandana against the sky and sea.">
           <figcaption>Close-up</figcaption>
@@ -82,9 +83,10 @@ matches:
         <figcaption>Scan with your iPhone<br>to open these photos.</figcaption>
       </figure>
     </div>
+    <p class="saved-tip"><a href="{{ '/support/#saved-today' | relative_url }}">Can’t find the photos you just saved?</a></p>
     <div class="tram-download">{% include download.html %}</div>
     <ol>
-      <li>Open PhotoSearcher. Tap <strong>Choose Photo Access</strong> and allow just the three pictures.</li>
+      <li>Open PhotoSearcher. Tap <strong>Choose Photo Access</strong> and allow just the three pictures. To see them together, <a href="{{ '/support/#sort-by-added' | relative_url }}">sort by Added</a> if available.</li>
       <li>Wait for <strong>3 items indexed</strong> in Library. Open the close-up with the blue sky.</li>
       <li>Tap <strong>More Like This</strong>. Which shot comes first, the ball or the nap?</li>
     </ol>

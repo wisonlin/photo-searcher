@@ -35,9 +35,11 @@ You can review up to nine suggestions. A stack with a number means there are oth
 
 ## Try sharing two out of three {#share-two}
 
-In Safari on iPhone, touch and hold each of these three AI-generated photos to save it. You can [allow access to just these photos]({{ '/support/#selected-photos' | relative_url }}).
+Save these three AI-generated pictures. You can [allow access to just these photos]({{ '/support/#selected-photos' | relative_url }}).
 
-<div class="shore-trio">
+{% include save-samples.html count=3 %}
+
+<div class="shore-trio" data-samples>
   <figure>
     <img src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Dog running through the surf with a tennis ball.">
     <figcaption>Ball</figcaption>
@@ -52,7 +54,9 @@ In Safari on iPhone, touch and hold each of these three AI-generated photos to s
   </figure>
 </div>
 
-1. Select all three in the grid and tap the wand. In our test, each photo got its own checkmark.
+<p class="saved-tip"><a href="{{ '/support/#saved-today' | relative_url }}">Can’t find the photos you just saved?</a></p>
+
+1. In the iPhone picker, [sort by Added]({{ '/support/#sort-by-added' | relative_url }}) if available and allow all three. In PhotoSearcher, select all three in the grid and tap the wand. In our test, each photo got its own checkmark.
 2. Uncheck **Nap**. Look for checkmarks on **Ball** and **Puppy** only.
 3. Tap **Share 2** inside Smart Picks. You can close the share sheet without sending anything.
 

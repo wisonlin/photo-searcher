@@ -35,14 +35,9 @@ In version 2.8.10 the heading keeps the starting date. Tap a result and read the
 
 Use these four AI-generated photos to try the search on your iPhone.
 
-<div class="sample-save" hidden>
-  <button type="button" aria-describedby="sample-save-hint">Open 4 photos in the share sheet</button>
-  <p id="sample-save-hint" role="status">Choose <strong>Save 4 Images</strong> to add them to Photos.</p>
-</div>
+{% include save-samples.html count=4 %}
 
-To save them one at a time in Safari, touch and hold each picture and choose **Save to Photos**.
-
-<div class="shore-trio midnight-set">
+<div class="shore-trio midnight-set" data-samples>
   <figure>
     <img src="{{ '/assets/demo/midnight/cocoa.jpg' | relative_url }}" width="619" height="619" alt="Hot chocolate with marshmallows before the walk." loading="lazy">
     <figcaption>Dec 31 · 23:30</figcaption>
@@ -61,10 +56,8 @@ To save them one at a time in Safari, touch and hold each picture and choose **S
   </figure>
 </div>
 
-<script defer src="{{ '/assets/midnight-samples.js' | relative_url }}"></script>
+Check the capture times in [Recently Saved]({{ '/support/#saved-today' | relative_url }}) in Apple Photos. If all four show today’s date, try two of your own photos taken minutes apart.
 
-Check the capture times in Photos. If all four show today’s date, try two of your own photos taken minutes apart.
-
-[Allow access to just these four pictures]({{ '/support/#selected-photos' | relative_url }}). Open the **gold fireworks** and try both views. Did the lighthouse appear? The hot chocolate was 31 minutes earlier, so it stays outside the half-hour view.
+[Allow access to just these four pictures]({{ '/support/#selected-photos' | relative_url }}). If they’re far apart in the iPhone picker, [sort by Added]({{ '/support/#sort-by-added' | relative_url }}). Open the **gold fireworks** and try both views. Did the lighthouse appear? The hot chocolate was 31 minutes earlier, so it stays outside the half-hour view.
 
 The free search covers your latest 500 allowed photos and videos combined. [Older items]({{ '/guides/search-older-iphone-photos/' | relative_url }}) may need the one-time unlock. If you remember the city and year instead, try [searching by date and place]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).
