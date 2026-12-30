@@ -60,7 +60,7 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
     <p><strong>Looking for the message?</strong> In WhatsApp, tap search at the top of Chats and <a href="https://faq.whatsapp.com/1131773267485499/?cms_platform=iphone">filter by photos</a>. PhotoSearcher can only search items you allow in Apple Photos. It can’t read your chats.</p>
     <p><strong>Looking for the full photo on your iPhone?</strong> If you still have the original in Photos, take a screenshot of the picture in the chat. In PhotoSearcher, tap <strong>By Photo</strong> (or <strong>Search by Photo</strong>) and open <strong>Screenshots</strong>. Pick the screenshot to open the crop frame.</p>
     <p><strong>Can’t find it?</strong> This tab only shows images your iPhone marks as screenshots. Choose the saved image from <strong>All Media</strong>. If you see <strong>More Like This</strong>, tap <strong>Crop &amp; Search</strong>.</p>
-    <p>Drag the corners around the picture, leaving out the chat bubbles. Tap <strong>Find Original</strong>. You can compare the results in <strong>Possible Originals</strong> without changing the screenshot.</p>
+    <p>Drag the corners around the picture, leaving out the chat bubbles. Tap <strong>Find Original</strong>. You can compare the results in <strong>Possible Originals</strong> without changing the screenshot. <a href="#try-chat">Try it with a sample chat</a>.</p>
     <figure>
       <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3%">
         <a href="{{ '/assets/picker-289/screenshots.jpg' | relative_url }}"><img src="{{ '/assets/picker-289/screenshots.jpg' | relative_url }}" width="585" height="1272" loading="lazy" style="display:block;width:100%;height:auto" alt="Screenshots shows two chat images. The first shows a dog with a tennis ball."></a>
@@ -71,14 +71,16 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
     </figure>
     <p><a href="{{ '/assets/demo/find-original.mp4' | relative_url }}">Watch the 17-second beach demo</a> with AI-generated sample photos. We recorded it in the iPhone simulator with version 2.8.8, so the photo picker looks different.</p>
     <div class="tram-check">
-      <details id="try-chat" data-exercise>
+      <details data-exercise>
         <summary>Try the chat example with three sample images</summary>
-        {% include chat-practice.html %}
+        <div id="try-chat">
+          {% include chat-practice.html %}
+        </div>
       </details>
     </div>
     <h2 id="one-photo">How do I find one photo in a grid screenshot?</h2>
     <p>In this AI-generated set, we wanted the dog on the grass. Our crop included waves from the photo above. The beach shot came first.</p>
-    <p>Open the screenshot with <strong>By Photo</strong>. If you see results, tap <strong>Crop &amp; Search</strong> or <strong>Adjust Crop</strong>. Drag the corners around one picture and tap <strong>Find Original</strong>.</p>
+    <p>Open the screenshot with <strong>By Photo</strong>. If you see results, tap <strong>Crop &amp; Search</strong> or <strong>Adjust Crop</strong>. Drag the corners around one picture and tap <strong>Find Original</strong>. <a href="#try-grid">Try the six-photo grid</a>.</p>
     <figure class="tram-proof">
       <a href="{{ '/assets/screens/grid-boxloose.webp' | relative_url }}">
         <span class="grid-frame"><img src="{{ '/assets/screens/grid-boxloose.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="The frame around the bottom-left photo also catches the waves from the picture above."></span>
@@ -105,32 +107,34 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
         </figure>
         <p>We used a screenshot of <a href="{{ '/guides/find-similar-photos-iphone/#try' | relative_url }}">these six photos</a> and 32 AI-generated pictures in PhotoSearcher 2.8.10 on an iPhone simulator. Your results may differ. Open a match to check the details.</p>
       </details>
-      <details id="try-grid" data-exercise>
+      <details data-exercise>
         <summary>Try this screenshot on iPhone</summary>
-        <p>Save the screenshot and these two AI-generated photos. You can let PhotoSearcher see just these three.</p>
-        {% include save-samples.html count=3 hint="grid-save-hint" %}
-        <div class="shore-trio" data-samples>
-          <figure>
-            <a href="{{ '/assets/demo/shore/six-photos.png' | relative_url }}"><img src="{{ '/assets/demo/shore/six-photos.png' | relative_url }}" width="1206" height="2622" loading="lazy" alt="Screenshot with the garden photo at the bottom left of the grid."></a>
-            <figcaption>Screenshot</figcaption>
-          </figure>
-          <figure>
-            <a href="{{ '/assets/demo/shore/beach-13.jpg' | relative_url }}"><img src="{{ '/assets/demo/shore/beach-13.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Dog running through the waves."></a>
-            <figcaption>Waves</figcaption>
-          </figure>
-          <figure>
-            <a href="{{ '/assets/demo/shore/beach-05.jpg' | relative_url }}"><img src="{{ '/assets/demo/shore/beach-05.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Dog sitting on grass."></a>
-            <figcaption>Garden</figcaption>
-          </figure>
+        <div id="try-grid">
+          <p>Save the screenshot and these two AI-generated photos. You can let PhotoSearcher see just these three.</p>
+          {% include save-samples.html count=3 hint="grid-save-hint" %}
+          <div class="shore-trio" data-samples>
+            <figure>
+              <a href="{{ '/assets/demo/shore/six-photos.png' | relative_url }}"><img src="{{ '/assets/demo/shore/six-photos.png' | relative_url }}" width="1206" height="2622" loading="lazy" alt="Screenshot with the garden photo at the bottom left of the grid."></a>
+              <figcaption>Screenshot</figcaption>
+            </figure>
+            <figure>
+              <a href="{{ '/assets/demo/shore/beach-13.jpg' | relative_url }}"><img src="{{ '/assets/demo/shore/beach-13.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Dog running through the waves."></a>
+              <figcaption>Waves</figcaption>
+            </figure>
+            <figure>
+              <a href="{{ '/assets/demo/shore/beach-05.jpg' | relative_url }}"><img src="{{ '/assets/demo/shore/beach-05.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Dog sitting on grass."></a>
+              <figcaption>Garden</figcaption>
+            </figure>
+          </div>
+          <div class="tram-download">{% include download.html %}</div>
+          <ol>
+            <li>On first launch, <a href="{{ '/support/#sort-by-added' | relative_url }}">select just these three images</a>. Already using Limited Access? <a href="{{ '/support/#selected-photos' | relative_url }}">Add them in Settings</a>.</li>
+            <li>Once indexing finishes, tap <strong>By Photo</strong> and choose the grid in <strong>All Media</strong>. The saved grid may be listed as a regular photo. If you see results, tap <strong>Crop &amp; Search</strong>.</li>
+            <li>Frame the bottom-left photo with a sliver of waves above it. Tap <strong>Find Original</strong>.</li>
+            <li>Tap <strong>Adjust Crop</strong>, drag the top edge below the waves and search again.</li>
+          </ol>
+          <p class="tram-feedback">Which photo came first each time? <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20%E2%80%94%20grid%20exercise">Tell the developer</a> in a sentence, even if you got stuck. Please leave out photos and screenshots.</p>
         </div>
-        <div class="tram-download">{% include download.html %}</div>
-        <ol>
-          <li>On first launch, <a href="{{ '/support/#sort-by-added' | relative_url }}">select just these three images</a>. Already using Limited Access? <a href="{{ '/support/#selected-photos' | relative_url }}">Add them in Settings</a>.</li>
-          <li>Once indexing finishes, tap <strong>By Photo</strong> and choose the grid in <strong>All Media</strong>. The saved grid may be listed as a regular photo. If you see results, tap <strong>Crop &amp; Search</strong>.</li>
-          <li>Frame the bottom-left photo with a sliver of waves above it. Tap <strong>Find Original</strong>.</li>
-          <li>Tap <strong>Adjust Crop</strong>, drag the top edge below the waves and search again.</li>
-        </ol>
-        <p class="tram-feedback">Which photo came first each time? <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20%E2%80%94%20grid%20exercise">Tell the developer</a> in a sentence, even if you got stuck. Please leave out photos and screenshots.</p>
       </details>
     </div>
     <p>The original must still be in the photos you allow. For a single cropped picture, <a href="#try-the-tram">try the two tram photos</a>.</p>

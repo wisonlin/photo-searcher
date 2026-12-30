@@ -260,7 +260,9 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 /* Show the lower left thumbnail at the same scale in both crops. Each link opens the full screen. */
 .grid-frame{display:block;aspect-ratio:1;overflow:hidden;border-radius:12px;margin-bottom:8px}
 .tram-proof .grid-frame img{width:270%;max-width:none;transform:translate(-12%,-49%);border:0;margin:0}
-#try-chat{scroll-margin-top:22px}
+/* Link inside the details element so the browser reveals the exercise, even without JS. */
+#try-chat,#try-grid{scroll-margin-top:5.5rem}
+.tram-check details[data-exercise]>div>p:first-child{margin-top:0}
 .ball-samples{grid-template-columns:3fr 4fr 4fr;max-width:490px;align-items:end}
 .ball-samples a{display:block;color:var(--rust);text-decoration:underline;text-underline-offset:3px}
 .ball-samples img{margin-bottom:8px}
