@@ -10,6 +10,8 @@
   {% endif %}
   {% if page.retired %}
   <meta name="robots" content="noindex">
+  {% elsif page.url == '/' or page.guide %}
+  <meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}, affiliate-data={{ site.safari_banner_campaign | escape }}">
   {% else %}
   <meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}">
   {% endif %}
