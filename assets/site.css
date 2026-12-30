@@ -177,6 +177,12 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .crop-how .copy{margin:0}
 .crop-how h2:first-child{margin-top:0}
 .crop-how .phone{display:block}
+#try-the-tram{scroll-margin-top:20px}
+.tram-pair{display:grid;grid-template-columns:2fr 3fr;gap:4%;max-width:625px;margin:24px auto}
+.tram-pair figure{margin:0;min-width:0}
+.tram-pair img{display:block;width:100%;height:auto;border-radius:12px}
+.tram-pair figcaption{margin:10px auto 0;text-align:center}
+.tram-pair a{font-weight:600;color:var(--rust)}
 @media(max-width:760px){
  .crop-guide{grid-template-columns:100%;padding:24px 0 44px;gap:32px}
  .crop-guide h1{font-size:clamp(36px,10.8vw,56px)}

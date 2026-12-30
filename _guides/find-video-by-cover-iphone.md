@@ -29,4 +29,10 @@ steps:
 
 Search checks the cover image only. It can miss the milk if the cover shows an empty cup. Try **coffee cup** or look for a still photo you took at the same table. Open that photo, tap **View That Day** and check the 30 minutes on either side.
 
-If you remember the café, try [searching by place]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}). A location filter needs capture coordinates. An iCloud video may need to download before it plays.
+## Remember the street but forgot the date?
+
+Suppose you filmed a skating trick years ago. The cover shows an empty sidewalk. If the video is still in your library, check [which years your index covers]({{ '/guides/search-older-iphone-photos/' | relative_url }}) first. The latest 500 photos and videos you allow are free to search. Older items require a one-time purchase.
+
+Try **Search by Address** with the street and city. Check the map pin against the spot where you stood. [Nearby results]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}) use the camera’s saved location, so the video needs GPS data to appear there.
+
+If only a photo from that session has a location, open it and tap **View That Day**. Check the 30 minutes before and after it, then the whole day. Look for a duration on the thumbnail. An iCloud video may need to download before it plays.
