@@ -121,6 +121,7 @@
   campaigns.set('pin_shore', 'ps_pin_shore_20261230');
   campaigns.set('pin_midnight', 'ps_pin_midnight_20261230');
   campaigns.set('pin_cover', 'ps_pin_cover_20261231');
+  campaigns.set('pin_three', 'ps_pin_three_20261231');
   campaigns.set('yt_midnight', 'ps_yt_midnight_20261230');
   // The Japanese listing has a separate direct App Store button.
   campaigns.set('senden_help', 'ps_senden_help_20261230');

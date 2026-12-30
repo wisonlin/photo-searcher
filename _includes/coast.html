@@ -1,0 +1,21 @@
+<div class="coast">
+  <div class="coast-row"><strong>Try it here</strong><span>9 AI-generated photos</span></div>
+  <div class="coast-grid" role="group" aria-label="Choose photos to keep in this set">
+    {% for photo in page.coast %}
+    <label>
+      <input type="checkbox" aria-label="{{ photo[1] | escape }}" checked{% if photo[2] %} data-role="{{ photo[2] }}"{% endif %}>
+      <img src="{{ '/assets/demo/' | append: photo[0] | append: '.jpg' | relative_url }}" width="306" height="306" alt="" loading="lazy">
+      <span aria-hidden="true"></span>
+    </label>
+    {% endfor %}
+  </div>
+  <div class="coast-row" hidden>
+    <output aria-live="polite"></output>
+    <button type="button" data-example-picks>Show our 3</button>
+    <button type="button" data-reset-picks>Reset</button>
+  </div>
+</div>
+<p><a href="{{ page.appstore_link | escape }}">Try Smart Picks on iPhone ↗</a><br><small>The latest 500 photos and videos you allow are free. One purchase unlocks older items. Smart Picks uses photos only.</small></p>
+<p>We kept the cliffs, two surfers walking down to the water and an iced coffee. Which detail would bring the day back for you?</p>
+<p>The web exercise only changes the checkmarks. In PhotoSearcher 2.8.11 on the iPhone simulator, we unchecked six groups and tapped <a href="{{ '/assets/screens/share-three.webp' | relative_url }}">Share 3</a>. We saw <strong>Save 3 Images</strong> in the share sheet and closed it without sending anything. All 32 photos stayed in the library.</p>
+<script defer src="{{ '/assets/coast.js' | relative_url }}"></script>

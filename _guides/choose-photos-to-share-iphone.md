@@ -2,7 +2,19 @@
 layout: walkthrough
 guide: 0.8
 title: How to choose photos to share without deleting any
-description: Pick a few photos to share on iPhone and keep every original. Try it with three sample pictures and check how many will open in the share sheet.
+description: Try choosing three travel photos for a photo dump. See how to swap a pick, check the iPhone share count and keep every original.
+trial: Choose three travel photos here
+trial_anchor: pick-three
+coast:
+  - [coast/beach-09, Bicycles against a pink wall]
+  - [shore/beach-15, Golden retriever in a red bandana]
+  - [coast/cafe-05, Pastries in a bakery]
+  - [coast/cafe-12, Ferris wheel]
+  - [coast/cafe-11, Two surfers walking to the ocean, action]
+  - [coast/beach-02, Tulips at a market]
+  - [coast/cafe-01, Flowers on a café counter]
+  - [coast/cafe-06, Iced coffee by the water, detail]
+  - [coast/beach-01, Cliffs along the coast, place]
 thumbnail: retriever
 share_image: /assets/screens/nine-of-32.webp
 share_alt: Nine photos from a weekend at the coast. A puppy in a red bandana is in the middle of the top row.
@@ -32,6 +44,12 @@ steps:
 In PhotoSearcher, open a photo and tap the **calendar** next to the date to review other shots from that day. Or touch and hold a photo in the grid, then tap others to select them. With at least two photos, tap the wand for **Smart Picks**.
 
 You can review up to nine suggestions. A stack with a number means there are other shots to compare. You can uncheck any suggestion.
+
+## A trip in three photos {#pick-three}
+
+Pick a **place**, an **action** and a **detail** for your travel photo dump. Uncheck the other six.
+
+{% include coast.html %}
 
 ## Try sharing two out of three {#share-two}
 
