@@ -14,6 +14,7 @@ layout: default
     {% endif %}
     <h1>{{ page.title | escape }}</h1>
     <p>{{ page.lead | escape }}</p>
+    {% if page.trial %}<p><a href="#try-three">{{ page.trial | escape }} ↓</a></p>{% endif %}
   </header>
   <div class="walk-steps{% if page.wide %} wide{% endif %}" role="group" aria-label="{{ labels.steps }}">
     {% assign start_step = page.start_step | default: 1 %}

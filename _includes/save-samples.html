@@ -1,12 +1,20 @@
 {% if include.handoff %}
 <figure class="sample-handoff">
-  <img src="{{ '/assets/demo/' | append: include.handoff | append: '.svg' | relative_url }}" alt="QR code for this exercise on wisonlin.github.io" width="{{ include.qr_size }}" height="{{ include.qr_size }}" loading="lazy">
-  <figcaption><strong>Continue on your iPhone</strong>Scan with Camera and tap the link to open these {{ include.count }} photos in Safari.</figcaption>
+  <img src="{{ '/assets/demo/' | append: include.handoff | append: '.svg' | relative_url }}" alt="{% if page.lang == 'ja' %}iPhoneでこの練習を開くQRコード{% else %}QR code for this exercise on wisonlin.github.io{% endif %}" width="{{ include.qr_size }}" height="{{ include.qr_size }}" loading="lazy">
+  <figcaption>{% if page.lang == 'ja' %}<strong>iPhoneで試す</strong>カメラで読み取ると、この3枚をiPhoneで開けます。{% else %}<strong>Continue on your iPhone</strong>Scan with Camera and tap the link to open these {{ include.count }} photos in Safari.{% endif %}</figcaption>
 </figure>
 {% endif %}
+{% if page.lang == 'ja' %}
+<div class="sample-save" hidden data-error="共有メニューを開けませんでした。下の写真を1枚ずつ長押しして保存してください。">
+  <button type="button" aria-describedby="sample-save-hint">3枚の共有メニューを開く</button>
+  <p id="sample-save-hint" role="status">共有メニューで「<strong>3枚の画像を保存</strong>」をタップします。</p>
+</div>
+<p class="save-individually">Safariで写真を1枚ずつ長押しして保存することもできます。</p>
+{% else %}
 <div class="sample-save" hidden>
   <button type="button" aria-describedby="sample-save-hint">Open {{ include.count }} photos in the share sheet</button>
   <p id="sample-save-hint" role="status">Choose <strong>Save {{ include.count }} Images</strong> on your iPhone.</p>
 </div>
 <p class="save-individually">To save one at a time, touch and hold each photo in Safari.</p>
+{% endif %}
 <script defer src="{{ '/assets/sample-photos.js' | relative_url }}"></script>

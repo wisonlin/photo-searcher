@@ -1,0 +1,75 @@
+<section aria-labelledby="try-three">
+  <h2 id="try-three">犬の写真3枚で試す</h2>
+  <p>犬の顔を手がかりに、ボールをくわえた1枚を探します。初めて使うときは、AIで作成した次の3枚だけで無料で試せます。</p>
+  {% include save-samples.html count=3 handoff="shore-ja-qr" qr_size=147 %}
+  <div class="shore-trio" data-samples>
+    <figure>
+      <img src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" alt="青空と海を背に、赤いバンダナを着けた犬の顔。">
+      <figcaption>顔のアップ</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" width="306" height="306" alt="黄色いテニスボールをくわえ、砂浜を走る犬。">
+      <figcaption>ボール</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/demo/shore/beach-08.jpg' | relative_url }}" width="306" height="306" alt="白いベッドの上で眠る犬。">
+      <figcaption>お昼寝</figcaption>
+    </figure>
+  </div>
+  <div class="tram-download">{% include download.html %}</div>
+  <ol>
+    <li>PhotoSearcherを開き、<strong>Choose Photo Access</strong> →「<strong>写真を選択</strong>」の順にタップします。保存した3枚を選んで、右上のチェックマークをタップします。</li>
+    <li><strong>Library</strong> に <strong>3 items indexed</strong> と表示されたら、顔のアップを開きます。</li>
+    <li>写真の下の <strong>More Like This</strong> をタップします。ボールとお昼寝、どちらが先に出ましたか？</li>
+  </ol>
+  <div class="tram-check">
+    <details>
+      <summary>最初の画面でどこを押す？</summary>
+      <p>画面下の <strong>Choose Photo Access</strong> を押すと、写真へのアクセス許可を求める画面が開きます。「写真を選択」をタップすれば、ほかの写真へのアクセスを許可せずに試せます。</p>
+      <figure class="tram-proof">
+        <a href="{{ '/assets/screens/shore-first.webp' | relative_url }}">
+          <img src="{{ '/assets/screens/shore-first.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="アプリの初期画面。下に黒い Choose Photo Access ボタン。">
+          1. Choose Photo Access
+        </a>
+        <a href="{{ '/assets/screens/shore-ja-access.webp' | relative_url }}">
+          <img src="{{ '/assets/screens/shore-ja-access.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="iPhoneの許可画面。一番上の選択肢は「写真を選択」。">
+          2. 写真を選択
+        </a>
+        <figcaption>PhotoSearcher 2.8.10 と日本語設定のiPhoneシミュレータ</figcaption>
+      </figure>
+    </details>
+    <details>
+      <summary>検索結果を見比べる</summary>
+      <p>この3枚だけを選んだときは、ボール、お昼寝の順でした。最初に選んだ顔のアップは上部に残り、結果には含まれません。16枚の例ではボールは2番目です。順番は検索できる写真によって変わります。</p>
+      <figure class="tram-proof">
+        <a href="{{ '/assets/screens/shore-detail.webp' | relative_url }}">
+          <img src="{{ '/assets/screens/shore-detail.webp' | relative_url }}" width="603" height="1311" loading="lazy" alt="顔のアップを開いたところ。下に More Like This ボタン。">
+          写真を開く
+        </a>
+        <a href="{{ '/assets/screens/shore-result.webp' | relative_url }}">
+          <img src="{{ '/assets/screens/shore-result.webp' | relative_url }}" width="603" height="1311" loading="lazy" alt="左にボールをくわえた犬、右に眠る犬。">
+          検索結果
+        </a>
+        <figcaption>PhotoSearcher 2.8.10 で3枚だけを選んだ例です。</figcaption>
+      </figure>
+    </details>
+    <details>
+      <summary>保存した3枚が見つからないとき</summary>
+      <p>写真を選ぶ画面で左下のメニューを開き、「<strong>追加済み</strong>」があればタップします。撮影日が古い写真も、保存した順に並びます。</p>
+      <figure class="tram-proof">
+        <a href="{{ '/assets/screens/shore-ja-added.webp' | relative_url }}">
+          <img src="{{ '/assets/screens/shore-ja-added.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="並べ替えメニューの左上にある「追加済み」を選んだ画面。">
+          追加した順に表示
+        </a>
+        <a href="{{ '/assets/screens/shore-ja-selected.webp' | relative_url }}">
+          <img src="{{ '/assets/screens/shore-ja-selected.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="3枚とも青いチェックが付き、右上のチェックマークで決定。">
+          3枚だけを選択
+        </a>
+        <figcaption>iOS 27.3 の例です。並べ替えによって写真の位置が変わります。</figcaption>
+      </figure>
+      <p>すでにアプリに一部の写真だけを許可している場合は、<a href="#settings">設定でこの3枚を追加</a>できます。</p>
+      <p>この例では撮影日は2026年12月14日のままでした。フルアクセスの場合、保存したばかりでも撮影日順の最新500件に入らないことがあります。そのときは最近撮った写真でも同じ操作を試せます。</p>
+    </details>
+  </div>
+  <p class="tram-feedback">ボールとお昼寝、どちらが先に出ましたか？ 途中で困った場合は、どこで止まったかだけでも<a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20%E2%80%94%20%E7%8A%AC%E3%81%AE%E5%86%99%E7%9C%9F3%E6%9E%9A">開発者に日本語で伝えられます</a>。写真やスクリーンショットは送らないでください。</p>
+</section>

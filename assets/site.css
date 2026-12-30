@@ -264,7 +264,8 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
  .sample-handoff img{flex:none;outline:1px solid var(--line);border-radius:6px}
  .sample-handoff figcaption{margin:0;font-size:16px;text-align:left;line-height:1.45;color:var(--muted);max-width:30ch}
  .sample-handoff strong{display:block;margin-bottom:6px;color:var(--ink);font-size:18px}
- .sample-handoff+.sample-save,.sample-handoff+.sample-save+.save-individually{display:none}
+ .sample-handoff+.sample-save,.sample-handoff+.sample-save+.save-individually,
+ .shore-practice .sample-save,.shore-practice .save-individually{display:none}
  .tram-samples{display:grid;grid-template-columns:minmax(0,1fr) 201px;align-items:center;gap:28px;margin:26px 0}
  .tram-samples .tram-pair{margin:0}
  .tram-qr{padding-left:28px;border-left:1px solid var(--line);text-align:center}

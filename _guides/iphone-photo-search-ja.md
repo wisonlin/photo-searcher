@@ -2,9 +2,10 @@
 layout: walkthrough
 lang: ja
 guide: 1.5
+trial: 自分のiPhoneで3枚だけ試す
 title: iPhoneで似た写真を探すには
 description: 写真を1枚選んで、iPhoneの写真ライブラリから別のカットを探す方法。PhotoSearcherの英語画面で、似ていない写真が混ざる理由と、撮影時刻で絞り込む手順を紹介します。
-lead: 海で撮った犬の写真から、ボールをくわえた1枚を探してみましょう。PhotoSearcherで写真を開き、下の「More Like This」をタップします。
+lead: 海で撮った犬の写真が1枚あれば、撮影日がわからなくても、iPhoneの写真ライブラリから別のカットを探せます。2.8.10 の操作画面は英語と中国語です。
 thumbnail: retriever
 share_image: /assets/demo/dog-results.jpg
 share_alt: 検索結果の上位6枚。ボールをくわえた犬は上段の中央。
@@ -21,7 +22,9 @@ steps:
     alt: ボールをくわえた犬の写真は2番目。3段目からはヤシの木やヨットなど、犬が写っていない写真も並んでいる。
     caption: ボールをくわえた犬は上段の中央にいます。3段目からは犬の写っていない写真が続きます。
 ---
-[写真が出てこないときの設定](#settings) · [アプリの容量](#size)
+[写真が出てこないときの設定](#settings) · [アプリの容量](#size) · [似ていない写真が多いとき](#closest)
+
+{% include shore-trial-ja.html %}
 
 <h2 id="closest">似ていない写真が多いときは？</h2>
 

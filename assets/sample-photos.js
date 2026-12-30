@@ -37,7 +37,7 @@
         await navigator.share({ files });
       } catch (error) {
         if (error.name !== 'AbortError') {
-          hint.textContent =
+          hint.textContent = panel.dataset.error ||
             'The share sheet couldn’t open. Save the photos one at a time below.';
         }
       } finally {
