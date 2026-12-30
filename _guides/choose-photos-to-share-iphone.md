@@ -2,35 +2,60 @@
 layout: walkthrough
 guide: 0.8
 title: How to choose photos to share without deleting any
-description: Narrow 32 iPhone photos down to nine suggestions, compare similar shots and swap one favorite. Smart Picks leaves the originals in your library.
+description: Pick a few photos to share on iPhone and keep every original. Try it with three sample pictures and check how many will open in the share sheet.
 thumbnail: retriever
 share_image: /assets/screens/nine-of-32.webp
 share_alt: Nine photos from a weekend at the coast. A puppy in a red bandana is in the middle of the top row.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_picks_web_20261229&mt=8"
-lead: Your family wants the beach shot with the tennis ball. Here’s how to swap out the puppy portrait and keep the other eight picks.
+lead: One weekend, 32 photos. Leave the puppy portrait out, then add the shot with the tennis ball. All 32 originals stay in Photos.
 credit: 32 AI-generated sample photos
 steps:
   - label: 9 picks
     file: nine-of-32
-    alt: The puppy on the grass is selected. Its group contains eight photos.
-    caption: Find the puppy in the top row. Tap the photo to compare all eight shots in its group.
+    alt: Nine photos are checked. The puppy in the top row has a stack of eight photos.
+    caption: The little 8 on the puppy counts photos in that group. Only one of them is in Share 9.
+  - label: Skip
+    file: skip-group
+    alt: The puppy’s checkmark is empty. The bottom button now reads Share 8.
+    caption: Tap the checkmark on the puppy. Share drops to 8. The group is still there if you change your mind.
   - label: Compare
     file: compare-dog
-    alt: A dog runs through the surf with a green tennis ball. Its thumbnail is outlined below the preview.
-    caption: Swipe through the thumbnails and tap the one with the tennis ball. Tap Use This Photo to confirm.
-  - label: After swap
+    alt: The dog with the tennis ball is outlined in the thumbnail strip under the preview.
+    caption: Tap the puppy itself and pick the shot with the tennis ball. Cancel leaves the group out.
+  - label: Add
     file: swap-dog
-    alt: The beach shot replaces the puppy portrait in the top row. The other eight picks are unchanged.
-    caption: Share still shows nine photos. Both dog photos stay in your library.
+    alt: The shot with the ball is checked in the top row. The bottom button reads Share 9.
+    caption: Tap Use This Photo to include the shot with the ball. Share returns to 9 with the other eight picks unchanged.
 ---
-## Start with one outing
+## Start with a smaller set
 
-Open a photo from the outing in PhotoSearcher and tap **View That Day**. You can also start with a search or select specific photos. With at least two photos available, tap the wand for **Smart Picks**.
+In PhotoSearcher, open a photo and tap **View That Day** to work with one outing. Or touch and hold a photo in the grid, then tap others to select them. With at least two photos, tap the wand for **Smart Picks**.
 
-## Keep the shot you prefer
+You can review up to nine suggestions. A stack with a number means there are other shots to compare. You can uncheck any suggestion.
 
-1. Review up to nine suggestions. In this example the app grouped 32 photos into nine groups. Your results may have fewer picks.
-2. Tap a photo to compare the shots in its group. Preview another thumbnail and tap **Use This Photo** to replace the suggestion.
-3. Clear any checks you don’t want. Review the count on **Share** before you choose where to send the photos.
+## Try sharing two out of three {#share-two}
 
-Smart Picks works on photos only. It doesn’t delete anything or send a selection automatically. For a closer look at a single subject, try [finding similar photos]({{ '/guides/find-similar-photos-iphone/' | relative_url }}) first.
+In Safari on iPhone, touch and hold each of these three AI-generated photos to save it. You can [allow access to just these photos]({{ '/support/#selected-photos' | relative_url }}).
+
+<div class="shore-trio">
+  <figure>
+    <img src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Dog running through the surf with a tennis ball.">
+    <figcaption>Ball</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/demo/shore/beach-08.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Dog asleep on a white bed.">
+    <figcaption>Nap</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/demo/shore/beach-15.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Puppy sitting on the grass in a red bandana.">
+    <figcaption>Puppy</figcaption>
+  </figure>
+</div>
+
+1. Select all three in the grid and tap the wand. In our test, each photo got its own checkmark.
+2. Uncheck **Nap**. Look for checkmarks on **Ball** and **Puppy** only.
+3. Tap **Share 2** inside Smart Picks. You can close the share sheet without sending anything.
+
+**Going back keeps your original selection.** When we returned to the grid, all three photos were still selected there. To share just the two picks, use the numbered button inside Smart Picks.
+
+Smart Picks works with photos only. To start from one picture and look for more like it, try [finding similar photos]({{ '/guides/find-similar-photos-iphone/' | relative_url }}).
