@@ -2,46 +2,80 @@
 layout: default
 guide: 0
 title: How to find similar photos on iPhone
-description: Pick a picture with Search by Photo or tap More Like This on an open photo. Watch a 9-second demo of finding similar shots on iPhone and choosing three to share.
+description: Start with one photo in your iPhone library. Try picking the shot with the tennis ball from six real results, then watch the 9-second search.
 thumbnail: retriever
 share_image: /assets/demo/dog-results.jpg
 share_alt: Six dog photos returned by PhotoSearcher in a sample library, including the shot with the tennis ball
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_similar_web_20261221&mt=8"
+# In order from the 16-photo beach run in PhotoSearcher 2.8.10.
+matches:
+  - file: beach-13
+    alt: The retriever splashing through the waves
+    hint: Close! Look for a yellow ball between the dog's teeth.
+  - file: beach-03
+    alt: The retriever running with a yellow tennis ball
+    found: true
+    hint: Found it! The photo with the ball was the second match.
+  - file: beach-10
+    alt: The retriever looking out to sea
+    hint: Right beach. Look for the dog running toward you.
+  - file: beach-05
+    alt: The retriever sitting in the garden
+    hint: Same red bandana. Look for the dog on the wet sand.
+  - file: beach-15
+    alt: A puppy in a red bandana sitting on grass
+    hint: This one is a puppy. Try a photo taken by the water.
+  - file: beach-08
+    alt: The retriever sleeping on a white bed
+    hint: Fast asleep. Look for the dog running on the beach.
 ---
 <article>
-  <section class="hero wrap match-demo">
-    <div class="pitch">
+  <section class="wrap match-demo" id="try">
+    <div class="match-intro">
       <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
       <h1>Find similar photos <em>on iPhone.</em></h1>
-      <p class="lead">You found one beach photo of your dog. Where’s the one with the tennis ball?</p>
-      <p class="lead">Open the beach shot in PhotoSearcher and tap <strong>More Like This</strong>. You can also start from the library with <strong>By Photo</strong>.</p>
-      {% include download.html %}
-    </div>
-    <figure class="stage">
-      <div class="phone">
-        <video controls muted playsinline preload="none"
-               poster="{{ '/assets/screens/retriever.webp' | relative_url }}"
-               src="{{ '/assets/demo/more-like-this.mp4' | relative_url }}"
-               aria-label="A dog photo opens More Like This, then three matching photos are selected. Silent recording."></video>
-        <a class="match-play" href="{{ '/assets/demo/more-like-this.mp4' | relative_url }}"><span aria-hidden="true">▶</span> Watch 9-second demo</a>
+      <div class="match-origin">
+        <img src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" alt="The starting photo. A close-up of a retriever in a red bandana at the beach.">
+        <p>Remember the beach, but not the date? Open one photo in PhotoSearcher and tap <strong>More Like This</strong>.</p>
       </div>
-      <figcaption>Recorded in PhotoSearcher 2.8.10 on an iPhone simulator with 16 AI-generated sample photos.</figcaption>
+    </div>
+    <figure class="match-sample">
+      <figcaption id="match-task">The first six matches</figcaption>
+      <div class="match-tiles" role="group" aria-labelledby="match-task">
+        {% for match in page.matches %}
+        <a href="{{ '/assets/demo/shore/' | append: match.file | append: '.jpg' | relative_url }}" data-hint="{{ match.hint | escape }}"{% if match.found %} data-found{% endif %}>
+          <img src="{{ '/assets/demo/shore/' | append: match.file | append: '.jpg' | relative_url }}" width="306" height="306" alt="{{ match.alt | escape }}">
+        </a>
+        {% endfor %}
+      </div>
+      <p class="match-answer" role="status" aria-atomic="true">The photo with the tennis ball came second.</p>
+      <p class="match-credit">This replay uses 16 AI-generated sample photos. It never opens your library.</p>
     </figure>
+    <div class="match-next">
+      {% include download.html %}
+      <a href="#recording">Watch the 9-second search ↓</a>
+    </div>
   </section>
-  <section class="examples">
+  <section class="examples" id="recording">
     <div class="wrap match-steps">
-      <figure>
-        <img src="{{ page.share_image | relative_url }}" alt="{{ page.share_alt | escape }}" width="980" height="790" loading="lazy">
-        <figcaption>The first six results in the demo. The tennis ball is in the top row, in the middle.</figcaption>
+      <figure class="stage">
+        <div class="phone">
+          <video controls muted playsinline preload="none"
+                 poster="{{ '/assets/screens/retriever.webp' | relative_url }}"
+                 src="{{ '/assets/demo/more-like-this.mp4' | relative_url }}"
+                 aria-label="A dog photo opens More Like This, then three matching photos are selected. Silent recording."></video>
+          <a class="match-play" href="{{ '/assets/demo/more-like-this.mp4' | relative_url }}"><span aria-hidden="true">▶</span> Watch 9-second demo</a>
+        </div>
+        <figcaption>Recorded in PhotoSearcher 2.8.10 on an iPhone simulator with 16 AI-generated sample photos.</figcaption>
       </figure>
       <div class="copy">
         <h2>Pick a few to send</h2>
         <ol>
           <li>Give PhotoSearcher access to your beach photos and let it index them on your iPhone. Some iCloud photos may need to download first.</li>
-          <li>Choose one shot as your starting point. The closest matches appear first. The photo you picked stays out of the results.</li>
+          <li>Open a shot and tap <strong>More Like This</strong>, or choose <strong>By Photo</strong> from Library. Your starting photo stays out of the results.</li>
           <li>Press and hold a result to select it. Tap the other shots you want, then tap <strong>Share</strong>.</li>
         </ol>
-        <p>Only have a small copy from a chat? <a href="{{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}">See how a square crop led to the full photo</a>.</p>
+        <p>Prefer to practice without personal photos? <a href="{{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}">Try it on your iPhone with two sample pictures</a>.</p>
         <h2>Looking for an older photo?</h2>
         <p>Free search covers the 500 most recent photos and videos you allow, counted together. If the trip was further back, unlock or restore Pro right from the results. Keep the search open as older photos finish indexing. You can also <a href="{{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}">search by date and place</a>.</p>
         {% include download.html %}
@@ -51,8 +85,34 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
 </article>
 {% include guides.html %}
 <script>
-  const recording = document.querySelector('.match-demo video');
+  // Replay one recorded result set. The page never reads a visitor's photos.
+  const task = document.querySelector('#match-task');
+  const answer = document.querySelector('.match-answer');
+  const tiles = document.querySelector('.match-tiles');
+  const choices = Array.from(tiles.querySelectorAll('a'), link => {
+    const choice = document.createElement('button');
+    choice.type = 'button';
+    choice.setAttribute('aria-pressed', 'false');
+    choice.append(link.querySelector('img'));
+    choice.addEventListener('click', () => {
+      choices.forEach(item => item.setAttribute('aria-pressed', String(item === choice)));
+      const found = link.hasAttribute('data-found');
+      choice.classList.toggle('found', found);
+      answer.classList.toggle('found', found);
+      answer.textContent = link.dataset.hint;
+    });
+    link.replaceWith(choice);
+    return choice;
+  });
+  task.textContent = 'Tap the shot with the tennis ball.';
+  answer.textContent = 'The first six matches, in the order they appeared.';
+  const recording = document.querySelector('#recording video');
   const playDemo = document.querySelector('.match-play');
+  document.querySelector('.match-next a[href="#recording"]').addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    // Keep native anchor navigation and controls if inline playback is unavailable.
+    if (recording.canPlayType('video/mp4')) recording.play().catch(() => {});
+  });
   recording.addEventListener('playing', () => playDemo.hidden = true);
   playDemo.addEventListener('click', event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !recording.canPlayType('video/mp4')) return;

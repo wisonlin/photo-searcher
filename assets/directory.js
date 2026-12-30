@@ -116,6 +116,7 @@
   // These individual links do not represent all visits from their social networks.
   campaigns.set('pin_recorte', 'ps_pin_recorte_20261229');
   campaigns.set('th_five', 'ps_th_five_20261230');
+  campaigns.set('th_ball', 'ps_th_ball_20261230');
   const params = new URLSearchParams(location.search);
   const tags = ['ps_from', 'ref', 'utm_source'].map(key => params.get(key));
   const name = tags.find(tag => campaigns.has(tag)) ||
