@@ -3,7 +3,7 @@ layout: page
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_privacy_web_20261227&mt=8"
 guide: 4
 title: How to search iPhone photos without uploading your library
-description: Learn how PhotoSearcher indexes and searches iPhone photos locally, when iCloud or Apple Maps may use the network, and how to limit photo access.
+description: Try a private search with two sample photos. See when PhotoSearcher may need iCloud downloads if you use Optimize iPhone Storage.
 thumbnail: fog
 screen: tram-pair
 alt: PhotoSearcher shows 2 items indexed. The tram fills more of the thumbnail on the left.
@@ -21,9 +21,20 @@ You can try a search without sharing any personal photos. Save [both tram sample
 
 Both photos fit in the free tier. If you’ve already granted limited access, [edit your selection in Settings]({{ '/support/#selected-photos' | relative_url }}).
 
-## When you may need a connection
+## Does PhotoSearcher need every full-size iCloud original?
+{: #icloud-indexing }
 
-- **Photos stored in iCloud.** iOS can retrieve previews or originals that aren’t on the device.
+No. The search index uses small previews. PhotoSearcher checks for previews already on your iPhone first. If Photos says it needs iCloud for some of them, PhotoSearcher automatically requests those previews again with network access.
+
+If you use [Optimize iPhone Storage](https://support.apple.com/en-us/108782), this can use data before you open a result. For a small test, select just the two samples above. For a large library, start on Wi-Fi.
+
+In **Library**, tap the gear and choose **Search index status** to see progress. A photo can be missing from results until its preview is indexed.
+
+Free search covers the latest 500 photos and videos you allow, counted together by capture date. The one-time Pro purchase covers older items within that same permission. [Check which photos you've allowed]({{ '/support/#selected-photos' | relative_url }}) before deciding whether you need Pro.
+
+## When else might I need a connection?
+
+- **Viewing a result.** Opening a full photo or playing a video can require another download from iCloud.
 - **Looking up a place.** Many city names work locally. If a place needs an Apple Maps lookup, the app sends the place name. Address searches can send the address you type.
 - **Checking an address.** Choosing **View Address** sends the selected photo’s capture coordinates to Apple Maps to look up a street address.
 

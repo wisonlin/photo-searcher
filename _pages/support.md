@@ -74,4 +74,4 @@ Use the same Apple Account that purchased Pro. Open PhotoSearcher settings and c
 
 ## Does search need a connection?
 
-Image matching runs on your iPhone. iCloud Photos, certain place lookups and purchase restoration can require a connection. [See how private search works]({{ '/guides/private-photo-search-iphone/' | relative_url }}).
+Image matching runs on your iPhone. If you use **Optimize iPhone Storage**, Photos may download previews while the search index is being built. [See what the first scan requests and how to try just two photos]({{ '/guides/private-photo-search-iphone/#icloud-indexing' | relative_url }}). Some place lookups and purchase restoration also need a connection.
