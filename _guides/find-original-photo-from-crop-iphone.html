@@ -99,9 +99,35 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
       <li>Wait for <strong>2 items indexed</strong> in Library. Both thumbnails look square. Open the one where the tram looks bigger.</li>
       <li>Tap <strong>More Like This</strong>. Open the match to see the blue tiles to the left of the tram.</li>
     </ol>
-    <p><strong>Already using full access?</strong> The photo dated May 2022 may fall outside your latest 500 items. Try a photo you took today and a cropped copy instead.</p>
-    <p>See <strong>No other items in this search</strong>? <a href="{{ '/support/#selected-photos' | relative_url }}">Check that both photos are selected</a>, then start a fresh search from Library.</p>
-    <p>This two-photo exercise shows how the controls work. There’s only one other photo to match. In the <a href="{{ '/assets/screens/tram-results.webp' | relative_url }}">35-item example</a>, the wider shot also came up first. Your results depend on the pictures in your library.</p>
+    <section class="tram-check" aria-labelledby="tram-result">
+      <h3 id="tram-result">What do you see in More Like This?</h3>
+      <details>
+        <summary>One result that still looks square</summary>
+        <p>Tap the thumbnail below the close-up. The grid cuts off the edges. In the full photo you can see the blue tiles on the left. <a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">Compare with the wide shot</a>.</p>
+        <p>With just these two photos, there’s only one possible match. In our <a href="{{ '/assets/screens/tram-results.webp' | relative_url }}">35-item example</a>, the wide shot came up first. Your results will depend on your library.</p>
+      </details>
+      <details>
+        <summary>“No other items in this search”</summary>
+        <p>The close-up at the top is your starting photo. If it’s the only one you allowed, there’s nothing to compare it with.</p>
+        <p><a href="{{ '/support/#selected-photos' | relative_url }}">Allow both photos</a>. You can keep Limited Access. Go back to <strong>Library</strong>, wait for both items to finish indexing, then reopen the close-up and tap <strong>More Like This</strong> again.</p>
+        <figure class="tram-proof">
+          <a href="{{ '/assets/screens/tram-only-crop.webp' | relative_url }}">
+            <img src="{{ '/assets/screens/tram-only-crop.webp' | relative_url }}" width="1206" height="2622" loading="lazy" alt="More Like This shows the close-up at the top and no matches below.">
+            Only the close-up
+          </a>
+          <a href="{{ '/assets/screens/tram-both-allowed.webp' | relative_url }}">
+            <img src="{{ '/assets/screens/tram-both-allowed.webp' | relative_url }}" width="1206" height="2622" loading="lazy" alt="The same search now shows the wider tram photo as the only match.">
+            Both photos
+          </a>
+          <figcaption>PhotoSearcher 2.8.10 on an iPhone simulator. Tap either screen to enlarge it.</figcaption>
+        </figure>
+      </details>
+      <details>
+        <summary>Lots of photos, but no wide shot</summary>
+        <p>Using Full Access? The May 2022 photo may be outside the newest 500 photos and videos you can search for free. Try the same steps with a photo you took today and a cropped copy.</p>
+      </details>
+      <p class="tram-feedback"><a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20%E2%80%94%20two-photo%20tram%20exercise">Email the developer about this exercise</a>. What did you tap, and what appeared next? A sentence is enough. Please leave out photos and screenshots.</p>
+    </section>
   </section>
 </article>
 {% include guides.html %}

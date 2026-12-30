@@ -226,6 +226,18 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .tram-pair a{font-weight:600;color:var(--rust)}
 .tram-desktop{display:none}
 .copy .tram-download .download{margin:16px 0 20px}
+.tram-check{margin-top:30px}
+#tram-result{scroll-margin-top:24px}
+.tram-check details{border-top:1px solid var(--line)}
+.tram-check summary{font-weight:600;color:var(--rust);cursor:pointer;line-height:1.4;padding:15px 0}
+.tram-check summary:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.tram-check details[open]{padding-bottom:8px}
+.tram-check summary+p{margin-top:0}
+.tram-proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%;max-width:432px;margin:22px auto 16px;text-align:center}
+.tram-proof a{color:var(--rust);font-size:15px;font-weight:600}
+.tram-proof img{display:block;width:100%;height:auto;margin-bottom:8px;border:1px solid var(--line);border-radius:12px}
+.tram-proof figcaption{grid-column:1/-1;max-width:340px;margin-top:12px}
+.copy .tram-feedback{border-top:1px solid var(--line);margin-top:0;padding-top:20px}
 @media(min-width:840px) and (hover:hover) and (pointer:fine){
  .tram-desktop{display:block}
  .tram-samples{display:grid;grid-template-columns:minmax(0,1fr) 201px;align-items:center;gap:28px;margin:26px 0}
