@@ -98,8 +98,34 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
         </figure>
         <p>We used a screenshot of <a href="{{ '/guides/find-similar-photos-iphone/#try' | relative_url }}">these six photos</a> and 32 AI-generated pictures in PhotoSearcher 2.8.10 on an iPhone simulator. Your results may differ. Open a match to check the details.</p>
       </details>
+      <details id="try-grid" data-exercise>
+        <summary>Try this screenshot on iPhone</summary>
+        <p>Save the screenshot and these two AI-generated photos. You can let PhotoSearcher see just these three.</p>
+        {% include save-samples.html count=3 hint="grid-save-hint" %}
+        <div class="shore-trio" data-samples>
+          <figure>
+            <a href="{{ '/assets/demo/shore/six-photos.png' | relative_url }}"><img src="{{ '/assets/demo/shore/six-photos.png' | relative_url }}" width="1206" height="2622" loading="lazy" alt="Screenshot with the garden photo at the bottom left of the grid."></a>
+            <figcaption>Screenshot</figcaption>
+          </figure>
+          <figure>
+            <a href="{{ '/assets/demo/shore/beach-13.jpg' | relative_url }}"><img src="{{ '/assets/demo/shore/beach-13.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Dog running through the waves."></a>
+            <figcaption>Waves</figcaption>
+          </figure>
+          <figure>
+            <a href="{{ '/assets/demo/shore/beach-05.jpg' | relative_url }}"><img src="{{ '/assets/demo/shore/beach-05.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Dog sitting on grass."></a>
+            <figcaption>Garden</figcaption>
+          </figure>
+        </div>
+        <div class="tram-download">{% include download.html %}</div>
+        <ol>
+          <li><a href="{{ '/support/#selected-photos' | relative_url }}">Allow the three images</a> and wait for indexing. Tap <strong>By Photo</strong> and find the screenshot in <strong>All Media</strong>.</li>
+          <li>Tap <strong>Crop &amp; Search</strong> if needed. Frame the bottom-left photo with a sliver of waves above it. Tap <strong>Find Original</strong>.</li>
+          <li>Tap <strong>Adjust Crop</strong>, drag the top edge below the waves and search again.</li>
+        </ol>
+        <p class="tram-feedback">Which photo came first each time? <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20%E2%80%94%20grid%20exercise">Tell the developer</a> in a sentence, even if you got stuck. Please leave out photos and screenshots.</p>
+      </details>
     </div>
-    <p>The original must still be in the photos you allow. <a href="#try-the-tram">Practice with two sample photos</a> before using your own.</p>
+    <p>The original must still be in the photos you allow. For a single cropped picture, <a href="#try-the-tram">try the two tram photos</a>.</p>
     <h2>Still seeing the wrong photos?</h2>
     <ul>
       <li>Tap <strong>Adjust Crop</strong> to include more clues, like the dog’s red bandana. <strong>Search Full Photo</strong> searches with the entire image you selected, including any chat bubbles.</li>
@@ -110,22 +136,24 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
     <h2 id="try-the-tram">Find the wider shot on your iPhone</h2>
     <p class="tram-desktop">Scan the code with your iPhone camera and tap the link to open these samples.</p>
     <p>Try it free with just these two AI-generated photos.</p>
-    {% include save-samples.html count=2 %}
-    <div class="tram-samples">
-      <div class="tram-pair" data-samples>
-        <figure>
-          <img src="{{ '/assets/demo/tram-crop.jpg' | relative_url }}" width="240" height="240" loading="lazy" alt="A tight square crop of the yellow tram.">
-          <figcaption><a href="{{ '/assets/demo/tram-crop.jpg' | relative_url }}">Open crop</a><br>Dec 2026</figcaption>
-        </figure>
-        <figure>
-          <img src="{{ '/assets/demo/tram-street.jpg' | relative_url }}" width="1536" height="1024" loading="lazy" alt="The wider shot with blue tiles and a balcony to the left of the tram.">
-          <figcaption><a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">Open full photo</a><br>May 2022</figcaption>
+    <div data-exercise>
+      {% include save-samples.html count=2 %}
+      <div class="tram-samples">
+        <div class="tram-pair" data-samples>
+          <figure>
+            <img src="{{ '/assets/demo/tram-crop.jpg' | relative_url }}" width="240" height="240" loading="lazy" alt="A tight square crop of the yellow tram.">
+            <figcaption><a href="{{ '/assets/demo/tram-crop.jpg' | relative_url }}">Open crop</a><br>Dec 2026</figcaption>
+          </figure>
+          <figure>
+            <img src="{{ '/assets/demo/tram-street.jpg' | relative_url }}" width="1536" height="1024" loading="lazy" alt="The wider shot with blue tiles and a balcony to the left of the tram.">
+            <figcaption><a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">Open full photo</a><br>May 2022</figcaption>
+          </figure>
+        </div>
+        <figure class="tram-desktop tram-qr">
+          <img src="{{ '/assets/demo/tram-qr.svg' | relative_url }}" alt="QR code to open this two-photo exercise on an iPhone." width="159" height="159" loading="lazy">
+          <figcaption>Scan with your iPhone<br>wisonlin.github.io</figcaption>
         </figure>
       </div>
-      <figure class="tram-desktop tram-qr">
-        <img src="{{ '/assets/demo/tram-qr.svg' | relative_url }}" alt="QR code to open this two-photo exercise on an iPhone." width="159" height="159" loading="lazy">
-        <figcaption>Scan with your iPhone<br>wisonlin.github.io</figcaption>
-      </figure>
     </div>
     <p class="saved-tip">Missing the <strong>May 2022</strong> photo? <a href="{{ '/support/#saved-today' | relative_url }}">See both in Recently Saved</a>.</p>
     <div class="tram-download">{% include download.html %}</div>
