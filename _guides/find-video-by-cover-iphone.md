@@ -8,7 +8,7 @@ share_image: /assets/screens/coffee-search.webp
 share_alt: A 12-second coffee video appears between a photo of a barista and a blue cup of coffee.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_cover_web_20261229&mt=8"
 lead: You remember milk swirling into a cup. Was it a photo or a video? Describe what you saw. PhotoSearcher shows photos and video covers together.
-credit: 32 AI-generated photos and one 12-second sample video
+credit: 32 AI-generated photos and a 12-second clip made from a still photo
 steps:
   - label: Search results
     file: coffee-search
@@ -17,13 +17,13 @@ steps:
   - label: Open video
     file: coffee-video
     alt: The coffee video is open with a play button and the capture time below.
-    caption: Tap play in the app to check the clip. The image here is a screenshot.
+    caption: In the app, tap play to confirm. This sample clip holds the same picture for 12 seconds.
 ---
 ## Start with the thumbnail
 
-1. Open PhotoSearcher and let it index the photos and videos you’ve allowed.
+1. In PhotoSearcher, allow access to the clip or a group of recent photos and videos. Let indexing finish.
 2. Describe the cover. We typed **pouring milk into coffee**. A photo of the barista came up first. The 12-second clip was right beside it.
-3. Tap a result with a duration, then tap play to check it.
+3. Look for the **0:12** badge in our example. Choose **Open video** above to see the next screen. In your library, tap any result with a duration and press play.
 
 ## What if the moment happens halfway through?
 
