@@ -117,6 +117,7 @@
   campaigns.set('pin_recorte', 'ps_pin_recorte_20261229');
   campaigns.set('th_five', 'ps_th_five_20261230');
   campaigns.set('th_ball', 'ps_th_ball_20261230');
+  campaigns.set('th_closest', 'ps_th_closest_20261231');
   campaigns.set('pin_shore', 'ps_pin_shore_20261230');
   campaigns.set('pin_midnight', 'ps_pin_midnight_20261230');
   campaigns.set('pin_cover', 'ps_pin_cover_20261231');
