@@ -14,6 +14,8 @@ Tap **Search by Photo** (or **By Photo**) and open **Screenshots**. Choose a scr
 
 If the screenshot is missing, look in **All Media**. A saved copy from a friend may appear there. If it opens in **More Like This**, tap **Crop & Search**. After a crop search, tap **Search Full Photo** to use the entire image again.
 
+If you can copy the image, tap **By Photo**, then the **clipboard icon** beside **Choose media**. [Try pasting a picture without saving it]({{ '/guides/search-iphone-photos-with-copied-image/#try' | relative_url }}).
+
 [See the screenshot walkthrough]({{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}).
 
 ## Where did the picture I took in PhotoSearcher go?

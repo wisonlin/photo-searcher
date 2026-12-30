@@ -1,0 +1,93 @@
+---
+layout: default
+guide: 0.52
+title: Find the original photo on your iPhone with a copied image
+description: Copy a picture from a chat, then paste it into PhotoSearcher to search your iPhone library. Try two beach photos without saving the chat screenshot.
+thumbnail: retriever
+share_image: /assets/demo/ball/catch.jpg
+share_alt: A golden retriever carrying a tennis ball through the waves
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_paste_web_20261231&mt=8"
+---
+<article>
+  <section class="hero wrap crop-guide" aria-labelledby="paste-heading">
+    <div class="pitch">
+      <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
+      <h1 id="paste-heading">Copy the picture.<br><em>Find the original.</em></h1>
+      <p class="lead">A friend sends a close-up. You remember taking the full shot. Copy the image and paste it into PhotoSearcher to search your iPhone photos without saving the chat screenshot.</p>
+      {% include download.html %}
+      <a class="compare-link" href="#try">Try it with two beach photos <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="tram-proof">
+      <a href="{{ '/assets/screens/paste-frame.webp' | relative_url }}">
+        <img src="{{ '/assets/screens/paste-frame.webp' | relative_url }}" width="768" height="1670" alt="The orange corners surround the dog and ball inside a mock chat. The message bubbles are outside the frame.">
+        Pasted image
+      </a>
+      <a href="{{ '/assets/screens/paste-full.webp' | relative_url }}">
+        <img src="{{ '/assets/screens/paste-full.webp' | relative_url }}" width="768" height="1670" alt="The first match shows the same ball and bandana. Outside the white square you can see the dog’s paws and the water.">
+        Full photo in the library
+      </a>
+      <figcaption>PhotoSearcher 2.8.11 on an iPhone simulator with two AI-generated photos. Tap either screen to enlarge it.</figcaption>
+    </figure>
+  </section>
+
+  <div class="wrap article copy paste-guide">
+    <h2>How to search with a picture you copied</h2>
+    <p>The full photo must still be in Apple Photos and in the set PhotoSearcher can search. The free version covers your newest 500 allowed photos and videos by capture date.</p>
+    <ol>
+      <li>In the app that shows the picture, choose <strong>Copy</strong> or <strong>Copy Image</strong>. Copy the picture itself. A link won’t work.</li>
+      <li>In PhotoSearcher, tap <strong>By Photo</strong> or <strong>Search by Photo</strong>. Tap the <strong>clipboard icon</strong> beside <strong>Choose media</strong>.</li>
+      <li>If a frame appears, move its corners around the photo and tap <strong>Find Original</strong>. If you see similar photos right away, look through them or tap <strong>Crop &amp; Search</strong> to leave out the chat bubbles.</li>
+    </ol>
+    <p>Open a result to check the details. A similar picture from a moment earlier can look almost identical.</p>
+
+    <section id="try" data-exercise aria-labelledby="save-two">
+      <h2 id="save-two">First, save just the two beach photos</h2>
+      <p>Both shots show the same dog. One catches the jump and the other shows the dog running back with the ball.</p>
+      {% include save-samples.html count=2 hint="beach-save-hint" %}
+      <div class="tram-pair" data-samples>
+        <figure>
+          <a href="{{ '/assets/demo/ball/catch.jpg' | relative_url }}"><img src="{{ '/assets/demo/ball/catch.jpg' | relative_url }}" width="306" height="306" alt="A wet retriever with the ball in its mouth, running out of the sea."></a>
+          <figcaption>Running back</figcaption>
+        </figure>
+        <figure>
+          <a href="{{ '/assets/demo/ball/jump.jpg' | relative_url }}"><img src="{{ '/assets/demo/ball/jump.jpg' | relative_url }}" width="306" height="306" alt="The same dog jumping toward the ball in the air."></a>
+          <figcaption>Jumping</figcaption>
+        </figure>
+      </div>
+      <p>Open PhotoSearcher. On first use, choose limited access, select both beach photos and wait for <strong>2 items indexed</strong>. Already using the app? Check that both pictures appear in its library.</p>
+    </section>
+
+    <section id="copy" data-exercise aria-labelledby="copy-one">
+      <h2 id="copy-one">Now copy the chat image</h2>
+      <p>Return here in Safari. Use the share sheet to <strong>Copy</strong> the mock chat. You can leave it out of Photos.</p>
+      <div class="copy-chat">
+        <div data-samples>
+          <img src="{{ '/assets/demo/ball/message.jpg' | relative_url }}" width="600" height="1060" alt="A mock chat asking for the full photo of the dog with the ball.">
+        </div>
+        <div>
+          <div class="sample-save" data-error="The share sheet couldn’t open. Try copying the picture directly." hidden>
+            <button type="button" aria-describedby="chat-copy-hint">Open the chat image</button>
+            <p id="chat-copy-hint" role="status">Choose <strong>Copy</strong> in the share sheet.</p>
+          </div>
+          <p class="save-individually">If you don’t see the button, touch and hold the picture and look for <strong>Copy</strong>.</p>
+        </div>
+      </div>
+      <script defer src="{{ '/assets/sample-photos.js' | relative_url }}"></script>
+      <p>Switch to PhotoSearcher. Tap <strong>By Photo</strong>, the <strong>clipboard</strong>, then <strong>Find Original</strong> once the frame fits the picture.</p>
+      <p>In our two-photo test, the dog running back came up first. Open the match and check the ball and the folds in the bandana. The wider photo shows the dog’s paws. The library still held only the two beach photos.</p>
+    </section>
+    <div class="tram-check">
+      <details>
+        <summary>Can’t paste a picture?</summary>
+        <p>Try copying the image again. If your app only copies a link or text, <a href="{{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}">use a saved screenshot instead</a>.</p>
+      </details>
+      <details>
+        <summary>Missing the wider shot?</summary>
+        <p>Look for the original in Apple Photos first. With limited access, <a href="{{ '/support/#selected-photos' | relative_url }}">check which photos you allowed</a>. With full access, these sample photos may fall outside your latest 500 items. Pasting a copy can’t restore a deleted file.</p>
+      </details>
+    </div>
+    {% include download.html %}
+    <p class="tram-feedback"><a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20copied%20picture">Tell the developer how far you got</a>. Did the frame appear? Which photo came first? A short description is enough. Please keep your photos and chats private.</p>
+  </div>
+</article>
+{% include guides.html %}
