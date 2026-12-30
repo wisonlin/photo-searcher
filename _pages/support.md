@@ -4,9 +4,9 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
 title: PhotoSearcher support
 description: Get help with PhotoSearcher indexing, iCloud Photos, missing locations and restoring your one-time Pro purchase. Contact the developer for iPhone support.
 ---
-For help, email [{{ site.email_address }}](mailto:{{ site.email_address }}). Include your iOS version, PhotoSearcher version and the steps that led to the issue. You don’t need to send personal photos, private searches or exact addresses.
+[日本語の使い方ガイド · 写真の探し方とアプリの容量]({{ '/guides/iphone-photo-search-ja/' | relative_url }}){: lang="ja" hreflang="ja" }
 
-[日本語ガイド · 似た写真の探し方と撮影時刻での絞り込み]({{ '/guides/iphone-photo-search-ja/' | relative_url }}){: lang="ja" hreflang="ja" }
+For help, email [{{ site.email_address }}](mailto:{{ site.email_address }}). Include your iOS version, PhotoSearcher version and the steps that led to the issue. You don’t need to send personal photos, private searches or exact addresses.
 
 ## Can I search with a screenshot from a chat?
 
@@ -51,7 +51,9 @@ For another shot taken a few minutes apart, open a photo from that moment and ta
 
 ## Why is the app about 670 MB?
 
-In 2.8.10, about 658 MB of the uncompressed app consists of models and data for comparing images and interpreting search terms on your iPhone. The size shown on your device can vary. Your local photo index takes additional space.
+For version 2.8.10, Apple estimates a download of about **616 MB** and an installed size of about **669 MB** on iPhone. These describe the same app at different stages. The size shown on your device can vary.
+
+Most of that space goes to the models and data that compare images and interpret search terms on your iPhone. They account for about 658 MB in the uncompressed app bundle. Your local photo index takes additional space. [How PhotoSearcher handles your library]({{ '/privacypolicy/' | relative_url }}).
 
 ## Can I search videos?
 
