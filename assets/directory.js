@@ -120,6 +120,7 @@
   campaigns.set('pin_shore', 'ps_pin_shore_20261230');
   // The Japanese listing has a separate direct App Store button.
   campaigns.set('senden_help', 'ps_senden_help_20261230');
+  campaigns.set('helpmarq', 'ps_helpmarq_20261230');
   // The sample QR opens the same guide on another device, without an identifier.
   campaigns.set('tram_qr', 'ps_tram_qr_20261230');
   campaigns.set('shore_qr', 'ps_shore_qr_20261230');
