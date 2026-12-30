@@ -6,6 +6,7 @@ translation: /guides/find-original-photo-from-crop-iphone/
 title: Cómo buscar la foto original de una captura en el iPhone
 description: ¿Solo tienes un recorte de WhatsApp? Aprende a buscar la foto completa en tu fototeca con PhotoSearcher y a distinguirla de las copias recortadas.
 lead: En el chat se ve al perro con la pelota. Para imprimir la foto quieres que se vean también las patas. Si la foto completa sigue en tu fototeca, puedes usar la captura como pista.
+trial: Probar con tres imágenes de ejemplo
 thumbnail: retriever
 share_image: /assets/picker-289/originals.jpg
 share_alt: La foto del perro de cuerpo entero aparece arriba a la izquierda. A la derecha se ven dos copias recortadas.
@@ -30,11 +31,17 @@ steps:
     caption: Fíjate en las patas del perro arriba a la izquierda. Toca «Captura» y «Recorte» para ver cómo llegamos aquí.
 ---
 
+## ¿Buscas el mensaje o la foto completa?
+
+**Si la imagen sigue en WhatsApp**, toca el campo de búsqueda en la pestaña Chats y [filtra por fotos](https://faq.whatsapp.com/1131773267485499/?cms_platform=iphone&locale=es_LA). PhotoSearcher no puede leer tus conversaciones.
+
+**Si la foto completa sigue en Fotos**, haz una captura de la imagen del chat. Podrás usarla para buscar la original entre las fotos a las que diste acceso.
+
 ## ¿Recortaste la foto en el iPhone?
 
 Abre la foto editada en la app Fotos y toca **Más (…)**. Comprueba si aparece [Volver al original](https://support.apple.com/es-es/guide/iphone/iph2413db0ab/ios). Si quieres conservar los cambios, cierra el menú sin seleccionar esa opción.
 
-Si guardaste una copia desde WhatsApp, el recorte es otro archivo. PhotoSearcher lo usa para buscar la foto completa entre las imágenes de tu fototeca a las que le diste acceso.
+Un recorte que guardaste desde WhatsApp es un archivo aparte. La opción de deshacer cambios en Fotos solo se aplica a la edición de ese archivo.
 
 ## ¿De qué día es la foto?
 
@@ -48,7 +55,10 @@ Antes de probar, comprueba que la app tenga acceso a la captura y a la foto que 
 2. Ajusta el marco a los bordes de la foto y toca **Find Original**. El archivo de la captura queda intacto.
 3. En **Possible Originals**, comprueba si coinciden detalles como la posición de la pelota. Mira qué hay fuera del recorte. Una foto parecida podría ser otra toma.
 
-Si prefieres la foto del salto, abre la de las 12:08 y toca el **calendario** a la derecha de la fecha y elige **± 30 min**. En esta prueba el perro saltó un minuto antes, a las 12:07.
+<section data-exercise aria-labelledby="try-three">
+  <h2 id="try-three">¿Y la foto del salto?</h2>
+  {% include chat-practice.html %}
+</section>
 
 ## Si no ves la foto completa
 

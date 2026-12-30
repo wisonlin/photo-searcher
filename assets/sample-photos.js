@@ -8,6 +8,7 @@
   const base = new URL('demo/', document.currentScript.src);
   const groups = [
     ['tram-crop.jpg', 'tram-street.jpg'],
+    ['ball/message.jpg', 'ball/catch.jpg', 'ball/jump.jpg'],
     ['shore/six-photos.png', 'shore/beach-13.jpg', 'shore/beach-05.jpg'],
     ['shore/beach-00.jpg', 'shore/beach-03.jpg', 'shore/beach-08.jpg'],
     ['shore/beach-03.jpg', 'shore/beach-08.jpg', 'shore/beach-15.jpg'],

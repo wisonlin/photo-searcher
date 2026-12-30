@@ -1,0 +1,61 @@
+{% assign spanish = false %}
+{% if page.lang == 'es' %}{% assign spanish = true %}{% endif %}
+{% if spanish %}
+<p>Busca la foto completa del perro con la pelota y, desde ahí, el salto de un minuto antes. Puedes probar gratis con este chat simulado y dos fotos generadas con IA.</p>
+{% else %}
+<p>Find the full photo from the message, then the jump a minute earlier. Try it free with a mock chat and two AI-generated photos.</p>
+{% endif %}
+{% include save-samples.html count=3 hint="chat-save-hint" button="Open 3 beach images" %}
+<div class="shore-trio ball-samples" data-samples>
+  <figure>
+    <a href="{{ '/assets/demo/ball/message.jpg' | relative_url }}">
+      <img src="{{ '/assets/demo/ball/message.jpg' | relative_url }}" width="600" height="1060" loading="lazy" alt="{% if spanish %}Un chat simulado con un recorte de la cara del perro.{% else %}A mock chat showing a close-up of the dog’s face.{% endif %}">
+      <span>{% if spanish %}El chat{% else %}Chat{% endif %}</span>
+    </a>
+  </figure>
+  <figure>
+    <a href="{{ '/assets/demo/ball/catch.jpg' | relative_url }}">
+      <img src="{{ '/assets/demo/ball/catch.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="{% if spanish %}El perro de cuerpo entero con la pelota en la boca.{% else %}The whole dog carrying a ball on the beach.{% endif %}">
+      <span>{% if spanish %}La pelota{% else %}Catch{% endif %}</span>
+    </a>
+  </figure>
+  <figure>
+    <a href="{{ '/assets/demo/ball/jump.jpg' | relative_url }}">
+      <img src="{{ '/assets/demo/ball/jump.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="{% if spanish %}El perro salta para atrapar la pelota.{% else %}The same dog jumping for the ball.{% endif %}">
+      <span>{% if spanish %}El salto{% else %}Jump{% endif %}</span>
+    </a>
+  </figure>
+</div>
+<div class="tram-download">{% include download.html %}</div>
+{% if spanish %}
+<ol>
+  <li>Al abrir la app por primera vez, toca <strong>Choose Photo Access</strong> y permite el acceso solo a esas tres imágenes. Con acceso total, las fotos de diciembre de 2026 podrían quedar fuera de las 500 más recientes. La interfaz está en inglés y chino.</li>
+  <li>Cuando termine la indexación, toca <strong>By Photo</strong> o <strong>Search by Photo</strong>. Busca el chat en <strong>All Media</strong>. La imagen guardada puede aparecer como foto normal.</li>
+  <li>Si ves resultados, toca <strong>Crop &amp; Search</strong>. Encuadra la foto sin los mensajes y pulsa <strong>Find Original</strong>. Abre la foto donde se ven las patas.</li>
+  <li>Toca el calendario junto a la fecha y elige <strong>± 30 min</strong>. Se muestran las demás fotos y vídeos de ese intervalo. ¿A qué hora saltó el perro?</li>
+</ol>
+{% else %}
+<ol>
+  <li>On first launch, tap <strong>Choose Photo Access</strong> and allow just these three images. With <a href="{{ '/support/#selected-photos' | relative_url }}">Full Access</a>, these December 2026 samples may fall outside your latest 500 items.</li>
+  <li>Once indexing finishes, tap <strong>By Photo</strong> or <strong>Search by Photo</strong>. Choose the chat in <strong>All Media</strong>. The saved image can appear as a regular photo.</li>
+  <li>If you see results, tap <strong>Crop &amp; Search</strong>. Frame the picture without the messages. Tap <strong>Find Original</strong> and open the photo that shows the dog’s paws.</li>
+  <li>Tap the calendar beside the date and choose <strong>± 30 min</strong>. This shows the other photos and videos in that time window. What time did the dog jump?</li>
+</ol>
+{% endif %}
+<div class="tram-check">
+  <details>
+    <summary>{% if spanish %}Ver la respuesta en el iPhone{% else %}Check the answer on the iPhone screens{% endif %}</summary>
+    <figure class="tram-proof">
+      <a href="{{ '/assets/screens/chat-ball.webp' | relative_url }}">
+        <img src="{{ '/assets/screens/chat-ball.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="{% if spanish %}La zona de la foto que coincide con el recorte y el calendario junto a la hora.{% else %}A rectangle marks the matching part of the photo. The calendar is beside the time.{% endif %}">
+        12:08 · {% if spanish %}Pelota{% else %}Catch{% endif %}
+      </a>
+      <a href="{{ '/assets/screens/chat-minute.webp' | relative_url }}">
+        <img src="{{ '/assets/screens/chat-minute.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="{% if spanish %}Con 12:08 ± 30 min solo aparece la foto del salto.{% else %}The jump is the only other photo within 30 minutes of 12:08.{% endif %}">
+        12:07 · {% if spanish %}Salto{% else %}Jump{% endif %}
+      </a>
+      <figcaption>{% if spanish %}PhotoSearcher 2.8.10 en el simulador de iPhone. Usamos solo estas tres imágenes con fechas de ejemplo.{% else %}PhotoSearcher 2.8.10 on an iPhone simulator. We used just these three images with sample dates.{% endif %}</figcaption>
+    </figure>
+  </details>
+</div>
+<p class="tram-feedback">{% if spanish %}¿Dónde te atascaste? <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20-%20prueba%20del%20salto">Cuéntamelo en una frase</a>. No envíes fotos ni conversaciones.{% else %}Got stuck? <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20-%20beach%20exercise">Tell me which step</a> in a sentence. Please leave out photos and messages.{% endif %}</p>
