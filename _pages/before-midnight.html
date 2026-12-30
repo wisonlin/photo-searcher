@@ -1,0 +1,76 @@
+---
+layout: default
+permalink: /watch/before-midnight/
+title: How to find an earlier photo on iPhone, even across midnight
+description: Watch a 31-second iPhone demo. Go from New Year’s fireworks at 00:01 to a lighthouse at 23:59, then try it with the same four sample photos.
+video: /assets/watch/before-midnight.mp4
+share_image: /assets/watch/before-midnight.jpg
+share_alt: A lighthouse on December 31 at 23:59 and gold fireworks on January 1 at 00:01.
+published_at: "2026-12-30T13:52:21Z"
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_midfilm_20261230&mt=8"
+chapters:
+  - [4, "Open the fireworks"]
+  - [9, "Switch to ± 30 min"]
+  - [14, "Find the lighthouse"]
+  - [19, "Check the capture time"]
+  - [25, "Try the four photos"]
+---
+<article class="watch-page wrap">
+  <header>
+    <p class="eyebrow">iPhone tutorial · 31 seconds</p>
+    <h1>Find the photo you took <em>two minutes earlier.</em></h1>
+  </header>
+  <div class="watch-panel">
+    <figure>
+      <video id="film" aria-label="{{ page.title | escape }}" controls playsinline
+             width="1920" height="1080" preload="metadata"
+             poster="{{ page.share_image | relative_url }}" src="{{ page.video | relative_url }}">
+        <track kind="captions" label="English" srclang="en" src="{{ '/assets/watch/before-midnight.vtt' | relative_url }}">
+        <a href="{{ page.video | relative_url }}">Play the video</a>
+      </video>
+      <figcaption><strong>Jan 1, 00:01 → Dec 31, 23:59</strong>PhotoSearcher 2.8.10 · iPhone simulator · <span>AI-generated sample photos</span></figcaption>
+    </figure>
+    <div class="watch-chapters">
+      <h2>Jump to a step</h2>
+      <ol>
+        {% for chapter in page.chapters %}
+        <li><a href="{{ page.video | relative_url }}#t={{ chapter[0] }}" data-time="{{ chapter[0] }}" aria-controls="film"><span>0:{{ chapter[0] | prepend: '0' | slice: -2, 2 }}</span>{{ chapter[1] | escape }}</a></li>
+        {% endfor %}
+      </ol>
+      <a class="watch-try" href="#photos">Try the sample photos <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+  <details class="watch-notes">
+    <summary>Read the video steps</summary>
+    <div class="copy">
+      <p>The lighthouse is in both photos. In the first, it’s still dark and quiet. Two minutes later, it’s New Year’s Day and the sky is full of fireworks.</p>
+      <ol>
+        <li>In PhotoSearcher, open the gold fireworks photo taken at 00:01 on January 1. Tap the calendar beside the time. VoiceOver calls it <strong>View That Day</strong>.</li>
+        <li><strong>All Day</strong> shows just the pink fireworks at 00:04. Switch to <strong>± 30 min</strong>. A lighthouse now appears on the left.</li>
+        <li>Tap the lighthouse. The <a href="{{ '/assets/screens/midnight-light.webp' | relative_url }}">full simulator screen</a> still says January 1 at the top in 2.8.10. The time below the picture reads December 31 at 23:59.</li>
+      </ol>
+      <p>The hot chocolate was 31 minutes before the gold fireworks. It falls just outside the half-hour window.</p>
+    </div>
+  </details>
+  <section id="photos" class="watch-samples copy">
+    <h2>Try it on your iPhone</h2>
+    <p>Save these four pictures and <a href="{{ '/support/#selected-photos' | relative_url }}">allow access to just those four</a>. Open the gold fireworks in PhotoSearcher. Can you get back to the lighthouse?</p>
+    {% include download.html %}
+    {% include midnight-photos.html %}
+    <p>Can’t see the samples together? <a href="{{ '/support/#sort-by-added' | relative_url }}">Sort by Added</a> in the photo picker. If the saved pictures all have today’s date, try your own photos taken a few minutes apart.</p>
+    <p><a href="{{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}">Step through the screens at your own pace</a> or <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20midnight%20example">tell me which step was unclear</a>. A few words are plenty. Please leave out personal photos and screenshots.</p>
+  </section>
+</article>
+<script>
+  const film = document.getElementById('film');
+  document.querySelectorAll('.watch-chapters [data-time]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || !film.canPlayType('video/mp4') || film.error) return;
+      event.preventDefault();
+      film.currentTime = Number(link.dataset.time);
+      film.focus({preventScroll: true});
+      film.scrollIntoView({block: 'nearest'});
+      film.play().catch(() => { /* Native controls remain available. */ });
+    });
+  });
+</script>

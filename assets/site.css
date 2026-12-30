@@ -53,6 +53,10 @@ h2{font-size:clamp(36px,4.1vw,55px);font-weight:630}
 .choice img,.guide-list img{border-radius:12px;object-fit:cover}
 .choice small{display:block;font-size:15px;line-height:1.45;color:var(--muted)}
 .choice strong{font-size:19px;letter-spacing:-.03em}
+.film-link{display:flex;align-items:center;gap:clamp(16px,4vw,48px);padding:clamp(24px,4vw,48px) 0;border-bottom:1px solid var(--line);font-size:clamp(18px,2.6vw,34px);font-weight:610;line-height:1.16;letter-spacing:-.035em;text-wrap:balance;text-decoration:none}
+.film-link img{width:clamp(102px,35%,295px);height:auto;border-radius:10px}
+.film-link .eyebrow{display:block;margin:0 0 8px;font-size:clamp(10px,1.2vw,13px);letter-spacing:.08em}
+.film-link:hover>span{text-decoration:underline}
 .guides,.closing{padding:95px 0}
 .guide-list{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;column-gap:5%}
 .guide-list a{gap:20px;border-top:1px solid var(--line);padding:25px 0;font-size:clamp(18px,1.6vw,22px);line-height:1.35;font-weight:580;letter-spacing:-.025em}

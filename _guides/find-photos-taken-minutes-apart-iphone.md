@@ -23,38 +23,21 @@ steps:
     alt: The half-hour view shows both the lighthouse from December 31 on the left and pink fireworks from January 1 on the right.
     caption: Tap ± 30 min. The lighthouse appears on the left. Open it and look below the photo for the time, 23:59.
 ---
+[Watch the 31-second demo]({{ '/watch/before-midnight/' | relative_url }}) and check the time on the lighthouse photo.
+
 ## Start with the shot you have
 
 1. In PhotoSearcher, open a photo from the same outing. If you only have a [screenshot from a chat]({{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}), find the original first. The screenshot may have a different date.
 2. Tap the **calendar icon** beside the capture date. VoiceOver calls it **View That Day**.
 3. Switch from **All Day** to **± 30 min**. You’ll see other photos and videos taken up to half an hour before or after your photo, even across midnight.
 
-In version 2.8.10 the heading keeps the starting date. Tap a result and read the date **below the picture** to check its own capture time.
+In version 2.8.10 the heading keeps the starting date. Open the [lighthouse result]({{ '/assets/screens/midnight-light.webp' | relative_url }}) and read the date **below the picture** to check its own capture time.
 
 ## Try the midnight example {#try-midnight}
 
 Use these four AI-generated photos to try the search on your iPhone.
 
-{% include save-samples.html count=4 %}
-
-<div class="shore-trio midnight-set" data-samples>
-  <figure>
-    <img src="{{ '/assets/demo/midnight/cocoa.jpg' | relative_url }}" width="619" height="619" alt="Hot chocolate with marshmallows before the walk." loading="lazy">
-    <figcaption>Dec 31 · 23:30</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/demo/midnight/lighthouse.jpg' | relative_url }}" width="619" height="619" alt="The lighthouse against a dark blue sky just before midnight." loading="lazy">
-    <figcaption>Dec 31 · 23:59</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/demo/midnight/gold.jpg' | relative_url }}" width="619" height="619" alt="Gold fireworks above the lighthouse. Start with this photo." loading="lazy">
-    <figcaption>Jan 1 · 00:01</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/demo/midnight/pink.jpg' | relative_url }}" width="619" height="619" alt="Three pink fireworks in the night sky." loading="lazy">
-    <figcaption>Jan 1 · 00:04</figcaption>
-  </figure>
-</div>
+{% include midnight-photos.html %}
 
 Check the capture times in [Recently Saved]({{ '/support/#saved-today' | relative_url }}) in Apple Photos. If all four show today’s date, try two of your own photos taken minutes apart.
 

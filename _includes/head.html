@@ -10,7 +10,7 @@
   {% endif %}
   {% if page.retired %}
   <meta name="robots" content="noindex">
-  {% elsif page.url == '/' or page.guide %}
+  {% elsif page.url == '/' or page.guide or page.video %}
   <meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}, affiliate-data={{ site.safari_banner_campaign | escape }}">
   {% else %}
   <meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}">
@@ -19,7 +19,7 @@
   <link rel="icon" href="{{ '/assets/icon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/icon.png' | relative_url }}">
   <meta property="og:site_name" content="PhotoSearcher">
-  <meta property="og:type" content="{% if page.guide %}article{% else %}website{% endif %}">
+  <meta property="og:type" content="{% if page.video %}video.other{% elsif page.guide %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ site.canonical_root }}{{ page.url }}">
   <meta property="og:title" content="{{ page.title | escape }} | PhotoSearcher">
   <meta property="og:description" content="{{ page.description | escape }}">
@@ -29,6 +29,24 @@
   <meta name="twitter:card" content="summary_large_image">
   {% endunless %}
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  {% if page.video %}
+  <link rel="stylesheet" href="{{ '/assets/watch/watch.css' | relative_url }}">
+  <meta property="og:video" content="{{ site.canonical_root }}{{ page.video }}">
+  <meta property="og:video:type" content="video/mp4">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "thumbnailUrl": {{ site.canonical_root | append: page.share_image | jsonify }},
+      "uploadDate": {{ page.published_at | jsonify }},
+      "duration": "PT31S",
+      "inLanguage": "en",
+      "contentUrl": {{ site.canonical_root | append: page.video | jsonify }}
+    }
+  </script>
+  {% endif %}
   {% if page.url == '/' %}
   <meta name="google-site-verification" content="KLRXqk7AGErZe1cmYQ3CxyuHLeyu1WlX0L5Lw9urnWA" />
   <script type="application/ld+json">
