@@ -21,6 +21,7 @@ The [published English website](https://wisonlin.github.io/photo-searcher/) uses
 - The Spanish screenshot guide uses the 2.8.9 simulator sequence in `assets/picker-289`. Its English counterpart links back to it. Keep the guide's default Apple campaign separate from the tagged Pinterest visit (`?ps_from=pin_recorte`).
 - Add English search guides to `_guides` using the existing front matter. Jekyll builds the guide links and sitemap from the collection.
 - The screenshots come from a simulator running the actual app with a curated demo library. Capture dates and locations were set for reproducible searches. Keep personal photos and private search data out of the site.
+- The Japanese guide and the English similarity example use the same 16-photo run in 2.8.10. Keep the complete first screen (`retriever-ranked.webp`) alongside the six-photo exercise so visitors can see the weaker matches. These are observations from one search.
 
 ## Local build
 

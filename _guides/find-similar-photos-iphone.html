@@ -49,7 +49,7 @@ matches:
         {% endfor %}
       </div>
       <p class="match-answer" role="status" aria-atomic="true">The photo with the tennis ball came second.</p>
-      <p class="match-credit">This replay uses 16 AI-generated sample photos. It never opens your library.</p>
+      <p class="match-credit">16 AI-generated sample photos. Your library stays closed. <a href="#ranked">What came after the dogs?</a></p>
     </figure>
     <div class="match-next">
       {% include download.html %}
@@ -75,6 +75,14 @@ matches:
           <li>Open a shot and tap <strong>More Like This</strong>, or choose <strong>By Photo</strong> from Library. Your starting photo stays out of the results.</li>
           <li>Press and hold a result to select it. Tap the other shots you want, then tap <strong>Share</strong>.</li>
         </ol>
+        <h2 id="ranked">Why did a palm tree come next?</h2>
+        <p><strong>More Like This</strong> ranks the other shots by visual similarity. Weak matches stay on the list. In this search the first six showed dogs, then came palm trees and a sailboat. Other searches can show unrelated shots sooner.</p>
+        <details class="ranked-example">
+          <summary>See the first 12 results on the phone</summary>
+          <img src="{{ '/assets/screens/retriever-ranked.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="The first two rows show dogs. The next two show palm trees, a sailboat, the coast, a pier, coffee and bicycles.">
+        </details>
+        <p>Looking for another shot from a few minutes later? Open a photo from that moment. Tap the calendar beside the date (<strong>View That Day</strong>), then <strong>± 30 min</strong>.</p>
+        <p><a lang="ja" hreflang="ja" href="{{ '/guides/iphone-photo-search-ja/' | relative_url }}">日本語で操作手順を見る</a></p>
         <p>Prefer to practice without personal photos? <a href="{{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}">Try it on your iPhone with two sample pictures</a>.</p>
         <h2>Looking for an older photo?</h2>
         <p>Free search covers the 500 most recent photos and videos you allow, counted together. If the trip was further back, unlock or restore Pro right from the results. Keep the search open as older photos finish indexing. You can also <a href="{{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}">search by date and place</a>.</p>

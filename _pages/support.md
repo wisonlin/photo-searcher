@@ -6,6 +6,8 @@ description: Get help with PhotoSearcher indexing, iCloud Photos, missing locati
 ---
 For help, email [{{ site.email_address }}](mailto:{{ site.email_address }}). Include your iOS version, PhotoSearcher version and the steps that led to the issue. You don’t need to send personal photos, private searches or exact addresses.
 
+[日本語ガイド · 似た写真の探し方と撮影時刻での絞り込み]({{ '/guides/iphone-photo-search-ja/' | relative_url }}){: lang="ja" hreflang="ja" }
+
 ## Can I search with a screenshot from a chat?
 
 Tap **Search by Photo** (or **By Photo**) and open **Screenshots**. Choose a screenshot and frame just the picture. Tap **Find Original** and compare the matches. The original must still be in your indexed library.
@@ -40,6 +42,16 @@ Yes. In version 2.8.5 or later, keep scrolling to see every match in your indexe
 ## How do I find another shot like one I have?
 
 Tap **Search by Photo** in your library, then pick a picture. If you already have the picture open in PhotoSearcher, tap **More Like This**. [Watch the nine-second demo]({{ '/guides/find-similar-photos-iphone/' | relative_url }}).
+
+## Why do unrelated photos show up?
+
+By default, **More Like This** ranks the other indexed items by visual similarity. Even weak matches can appear. [See where the dog photos stop in a sample search]({{ '/guides/find-similar-photos-iphone/#ranked' | relative_url }}).
+
+For another shot taken a few minutes apart, open a photo from that moment and tap the calendar beside the date (**View That Day**). Choose **± 30 min** to see the half hour on either side of the shot, or **All Day** for the full day.
+
+## Why is the app about 670 MB?
+
+In 2.8.10, about 658 MB of the uncompressed app consists of models and data for comparing images and interpreting search terms on your iPhone. The size shown on your device can vary. Your local photo index takes additional space.
 
 ## Can I search videos?
 

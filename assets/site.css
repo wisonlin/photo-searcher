@@ -133,6 +133,8 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .match-steps img{display:block;width:100%;height:auto;border-radius:14px}
 .match-steps figcaption{max-width:420px;text-align:center;margin-top:14px}
 .match-steps .copy h2:first-child{margin-top:0}
+.ranked-example summary{color:var(--rust);cursor:pointer;padding:10px 0;font-weight:600}
+.ranked-example img{max-width:336px;margin:12px auto}
 .match-steps .download{margin-top:25px}
 @media(max-width:760px){
  .match-demo{grid-template-columns:100%;padding:16px 0 28px;gap:22px;text-align:center;max-width:470px}
@@ -224,6 +226,10 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .walkthrough{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(318px,1fr);column-gap:6%;align-items:start}
 .walkthrough .copy{width:100%;margin:0}
 .walkthrough h2:first-child{margin-top:20px}
+html:lang(ja) .copy h1{font-size:clamp(28px,4vw,46px);letter-spacing:0;line-height:1.35}
+html:lang(ja) .copy h2{font-size:clamp(21px,2.4vw,26px);letter-spacing:0;line-height:1.45}
+html:lang(ja) .copy p,html:lang(ja) .copy li,html:lang(ja) figcaption{line-height:1.8}
+html:lang(ja) .get{white-space:nowrap}
 .walk-steps{grid-area:1/2/3/3;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;text-align:center;position:sticky;top:16px}
 .walk-steps input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
 .walk-steps label{padding:10px 14px;border-radius:28px;border:1px solid var(--line);font-size:14px;font-weight:590;cursor:pointer}
@@ -241,4 +247,9 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
  .walk-steps{position:static;margin:22px auto 32px}
  .walk-steps label{padding:10px}
  .walk-steps .phone{--width:min(232px,100%)}
+ html:lang(ja) .walkthrough{padding-top:8px}
+ html:lang(ja) .walkthrough h1{margin:8px 0 12px}
+ html:lang(ja) .walkthrough header p{font-size:16px;line-height:1.6}
+ html:lang(ja) .walk-steps{margin-top:14px}
+ html:lang(ja) .walk-steps .phone{--width:min(224px,100%,27vh)}
 }

@@ -22,3 +22,15 @@ es:
   contact: Contacto
   steps: Elige un paso de la demostración
   device: Simulador de iPhone
+ja:
+  skip: 本文へ移動
+  main: メインメニュー
+  guides: ガイド
+  support: サポート
+  get: App Store
+  more: 関連情報
+  news: 更新履歴
+  privacy: プライバシー
+  contact: お問い合わせ
+  steps: 画面を選んで操作を確認
+  device: iPhoneシミュレータ

@@ -7,6 +7,8 @@ layout: default
   <header class="copy">
     {% if page.translation %}
     <a class="eyebrow" href="{{ page.translation | relative_url }}" hreflang="en">Ver la guía en inglés →</a>
+    {% elsif language == 'ja' %}
+    <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← ガイド一覧</a>
     {% else %}
     <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
     {% endif %}
