@@ -257,6 +257,9 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .tram-proof a{color:var(--rust);font-size:15px;font-weight:600}
 .tram-proof img{display:block;width:100%;height:auto;margin-bottom:8px;border:1px solid var(--line);border-radius:12px}
 .tram-proof figcaption{grid-column:1/-1;max-width:340px;margin-top:12px}
+/* Show the lower left thumbnail at the same scale in both crops. Each link opens the full screen. */
+.grid-frame{display:block;aspect-ratio:1;overflow:hidden;border-radius:12px;margin-bottom:8px}
+.tram-proof .grid-frame img{width:270%;max-width:none;transform:translate(-12%,-49%);border:0;margin:0}
 .copy .tram-feedback{border-top:1px solid var(--line);margin-top:0;padding-top:20px}
 @media(min-width:840px) and (hover:hover) and (pointer:fine){
  .tram-desktop{display:block}

@@ -40,7 +40,7 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
         <h2 id="which-copy">Did you crop it yourself?</h2>
         <p>If you cropped this photo in Apple Photos, open it there and tap <strong>More (…)</strong>. Look for <a href="https://support.apple.com/guide/iphone/iph2413db0ab/ios">Revert to Original</a>. To keep your edits, close the menu without selecting it.</p>
         <h2>Have a separate copy?</h2>
-        <p>A crop saved from a message is its own file. PhotoSearcher uses it to look for a wider shot in the photos you’ve allowed on your iPhone. If the picture is still inside a <a href="#chat-photo">chat screenshot</a>, frame just the photo.</p>
+        <p>A crop saved from a message is its own file. PhotoSearcher uses it to look for a wider shot in the photos you’ve allowed on your iPhone. If the picture is still inside a <a href="#chat-photo">chat screenshot</a>, frame just the photo. If you see a grid, <a href="#one-photo">pick one square</a>.</p>
         <p>Tap <strong>By Photo</strong> (or <strong>Search by Photo</strong>) in PhotoSearcher. Choose the small copy from <strong>All Media</strong>. If it already shows just the picture, look through <strong>More Like This</strong>. There’s no need to crop it again.</p>
         <h2>How can you tell it’s the same shot?</h2>
         <p>Look for details that line up inside the crop. In this example, check where the tram sits against the buildings. Then look beyond the edges of the square.</p>
@@ -57,7 +57,7 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
   </section>
   <section class="wrap article copy" aria-labelledby="chat-photo">
     <h2 id="chat-photo" style="margin-top:0">What if the picture is inside a chat?</h2>
-    <p>Save a screenshot of the conversation. In PhotoSearcher, tap <strong>Search by Photo</strong> and open <strong>Screenshots</strong>. Pick the screenshot to open the crop frame.</p>
+    <p>Save a screenshot of the conversation. In PhotoSearcher, tap <strong>By Photo</strong> (or <strong>Search by Photo</strong>) and open <strong>Screenshots</strong>. Pick the screenshot to open the crop frame.</p>
     <p><strong>Can’t find it?</strong> This tab only shows images your iPhone marks as screenshots. Choose the saved image from <strong>All Media</strong>. If you see <strong>More Like This</strong>, tap <strong>Crop &amp; Search</strong>.</p>
     <p>Drag the corners around the picture, leaving out the chat bubbles. Tap <strong>Find Original</strong>. You can compare the results in <strong>Possible Originals</strong> without changing the screenshot.</p>
     <figure>
@@ -69,6 +69,37 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
       <figcaption style="max-width:none;margin-top:12px">Compare the December 21 and 25 crops on the right with the December 14 photo at the top left. You can see the dog’s paws in the wider shot. Tap any simulator screen to enlarge it.</figcaption>
     </figure>
     <p><a href="{{ '/assets/demo/find-original.mp4' | relative_url }}">Watch the 17-second beach demo</a> with AI-generated sample photos. We recorded it in the iPhone simulator with version 2.8.8, so the photo picker looks different.</p>
+    <h2 id="one-photo">How do I find one photo in a grid screenshot?</h2>
+    <p>In this AI-generated set, we wanted the dog on the grass. Our crop included waves from the photo above. The beach shot came first.</p>
+    <p>Open the screenshot with <strong>By Photo</strong>. If you see results, tap <strong>Crop &amp; Search</strong> or <strong>Adjust Crop</strong>. Drag the corners around one picture and tap <strong>Find Original</strong>.</p>
+    <figure class="tram-proof">
+      <a href="{{ '/assets/screens/grid-boxloose.webp' | relative_url }}">
+        <span class="grid-frame"><img src="{{ '/assets/screens/grid-boxloose.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="The frame around the bottom-left photo also catches the waves from the picture above."></span>
+        Waves at the top
+      </a>
+      <a href="{{ '/assets/screens/grid-boxtight.webp' | relative_url }}">
+        <span class="grid-frame"><img src="{{ '/assets/screens/grid-boxtight.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="The top edge now sits below the waves. Only the dog sitting on the grass is inside the frame."></span>
+        Just the garden
+      </a>
+      <figcaption>Moving the top edge down brought the garden photo from second to first. Tap either crop for the full screen.</figcaption>
+    </figure>
+    <div class="tram-check">
+      <details>
+        <summary>Compare the two searches</summary>
+        <figure class="tram-proof">
+          <a href="{{ '/assets/screens/grid-resultloose.webp' | relative_url }}">
+            <img src="{{ '/assets/screens/grid-resultloose.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="Possible Originals shows the dog running through the waves first and the garden photo second.">
+            Beach first
+          </a>
+          <a href="{{ '/assets/screens/grid-resulttight.webp' | relative_url }}">
+            <img src="{{ '/assets/screens/grid-resulttight.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="The garden photo is now at the top left with a Likely match label.">
+            Garden first
+          </a>
+        </figure>
+        <p>We used a screenshot of <a href="{{ '/guides/find-similar-photos-iphone/#try' | relative_url }}">these six photos</a> and 32 AI-generated pictures in PhotoSearcher 2.8.10 on an iPhone simulator. Your results may differ. Open a match to check the details.</p>
+      </details>
+    </div>
+    <p>The original must still be in the photos you allow. <a href="#try-the-tram">Practice with two sample photos</a> before using your own.</p>
     <h2>Still seeing the wrong photos?</h2>
     <ul>
       <li>Tap <strong>Adjust Crop</strong> to include more clues, like the dog’s red bandana. <strong>Search Full Photo</strong> searches with the entire image you selected, including any chat bubbles.</li>
