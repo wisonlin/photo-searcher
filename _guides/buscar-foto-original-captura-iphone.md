@@ -42,7 +42,7 @@ Antes de probar, comprueba que la app tenga acceso a la captura y a la foto que 
 2. Ajusta el marco a los bordes de la foto y toca **Find Original**. El archivo de la captura queda intacto.
 3. En **Possible Originals**, comprueba si coinciden detalles como la posición de la pelota. Mira qué hay fuera del recorte. Una foto parecida podría ser otra toma.
 
-Si prefieres la foto del salto, abre la de las 12:08 y toca **View That Day**. En esta prueba el perro saltó un minuto antes, a las 12:07.
+Si prefieres la foto del salto, abre la de las 12:08 y toca el **calendario** a la derecha de la fecha y elige **± 30 min**. En esta prueba el perro saltó un minuto antes, a las 12:07.
 
 ## Si no ves la foto completa
 

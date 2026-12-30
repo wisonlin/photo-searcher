@@ -118,6 +118,7 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .shore-practice{border-top:1px solid var(--line);padding-bottom:48px}
 #try-three{scroll-margin-top:22px}
 .shore-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px auto 0;max-width:610px}
+.midnight-set{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:430px}
 .shore-trio img{display:block;width:100%;height:auto;border-radius:12px}
 .shore-trio figcaption{margin:6px 0 0;text-align:center;font-size:15px;font-weight:600;color:var(--muted)}
 .match-sample{grid-column:2;grid-row:1/3;text-align:center;min-width:0}

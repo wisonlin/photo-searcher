@@ -20,6 +20,8 @@ You remember crossing a bridge in San Francisco in 2020. You don’t remember th
 
 Try the same pattern with something you shot recently, like **coffee in New York yesterday**. You can also start with **Last weekend** or one of the cities above the keyboard.
 
+If you’ve found one picture from the trip, tap the **calendar** beside its date. Choose **± 30 min** to [see what you took just before or after it]({{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}).
+
 ## When a picture is missing
 
 Drop one clue at a time. Try **bridge 2020** if the photo was taken outside the city or has no GPS data. Try **bridge in San Francisco** if the saved date might be different. The place filter uses where you stood, so a shot of San Francisco taken across the bay may fall outside the search area.

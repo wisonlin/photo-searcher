@@ -27,7 +27,7 @@ steps:
 
 ## What if the moment happens halfway through?
 
-Search checks the cover image only. It can miss the milk if the cover shows an empty cup. Try **coffee cup** or look for a still photo you took at the same table. Open that photo, tap **View That Day** and check the 30 minutes on either side.
+Search checks the cover image only. It can miss the milk if the cover shows an empty cup. Try **coffee cup** or look for a still photo you took at the same table. Open that photo, tap the **calendar** to the right of the date, then choose [**± 30 min**]({{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}).
 
 ## Remember the street but forgot the date?
 
@@ -35,4 +35,4 @@ Suppose you filmed a skating trick years ago. The cover shows an empty sidewalk.
 
 Try **Search by Address** with the street and city. Check the map pin against the spot where you stood. [Nearby results]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}) use the camera’s saved location, so the video needs GPS data to appear there.
 
-If only a photo from that session has a location, open it and tap **View That Day**. Check the 30 minutes before and after it, then the whole day. Look for a duration on the thumbnail. An iCloud video may need to download before it plays.
+If only a photo from that session has a location, open it and tap the **calendar**. Check **± 30 min**, then **All Day**. Look for a duration on the thumbnail. An iCloud video may need to download before it plays.

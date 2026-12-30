@@ -29,7 +29,7 @@ steps:
 ---
 ## Start with a smaller set
 
-In PhotoSearcher, open a photo and tap **View That Day** to work with one outing. Or touch and hold a photo in the grid, then tap others to select them. With at least two photos, tap the wand for **Smart Picks**.
+In PhotoSearcher, open a photo and tap the **calendar** next to the date to review other shots from that day. Or touch and hold a photo in the grid, then tap others to select them. With at least two photos, tap the wand for **Smart Picks**.
 
 You can review up to nine suggestions. A stack with a number means there are other shots to compare. You can uncheck any suggestion.
 
