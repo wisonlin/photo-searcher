@@ -88,6 +88,8 @@ Tap **Search by Photo** in your library, then pick a picture. If you already hav
 
 By default, **More Like This** ranks the other indexed items by visual similarity. Even weak matches can appear. [See where the dog photos stop in a sample search]({{ '/guides/find-similar-photos-iphone/#ranked' | relative_url }}).
 
+In 2.8.10, the full list stays on screen. [See when the Closest button appears in the 2.8.11 preview]({{ '/guides/find-similar-photos-iphone/#why-no-closest' | relative_url }}).
+
 For another shot taken a few minutes apart, open a photo from that moment and tap the calendar beside the date (**View That Day**). Choose **± 30 min** to see the half hour on either side of the shot, or **All Day** for the full day.
 
 <h2 id="why-is-the-app-about-670-mb">Why does PhotoSearcher take up this much space?</h2>

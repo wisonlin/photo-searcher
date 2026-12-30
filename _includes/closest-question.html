@@ -1,0 +1,32 @@
+{% assign scope_ja = false %}
+{% if page.lang == 'ja' %}{% assign scope_ja = true %}{% endif %}
+<details>
+  <summary>{% if scope_ja %}「Closest」が表示されないのはなぜ？{% else %}Why don’t I see a Closest button?{% endif %}</summary>
+  <div id="why-no-closest">
+    {% if scope_ja %}
+    <p>2.8.10 には「Closest」ボタンがありません。審査中の <strong>2.8.11</strong> でも、候補がすべて似ているときは表示されません。</p>
+    <p><a href="#try-three">犬の写真3枚</a>で試すと、顔のアップを除く<a href="{{ '/assets/screens/shore-all3.webp' | relative_url }}">残りの2枚</a>がどちらも近い候補でした。そこに<a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">路面電車の写真</a>を1枚加えて、もう一度同じ犬の顔から検索しました。</p>
+    <p><strong>Closest · 2</strong> をタップすると電車が隠れ、<strong>Show all · 3</strong> で元の3枚に戻りました。写真は削除されません。</p>
+    {% else %}
+    <p>Version 2.8.10 has no Closest button. In the <strong>2.8.11</strong> preview, the button stays hidden when every result is already a close match.</p>
+    <p>With <a href="#try-three">just the three dog photos</a>, we started from the close-up. <a href="{{ '/assets/screens/shore-all3.webp' | relative_url }}">Both other photos</a> were close matches. We added <a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">one tram photo</a> and searched from the same close-up again.</p>
+    <p>We tapped <strong>Closest · 2</strong> to hide the tram, then <strong>Show all · 3</strong> to bring it back. All four pictures stayed in the library.</p>
+    {% endif %}
+    <figure class="tram-proof">
+      <a href="{{ '/assets/screens/shore-all4.webp' | relative_url }}">
+        <img src="{{ '/assets/screens/shore-all4.webp' | relative_url }}" loading="lazy" width="1206" height="2622" alt="{% if scope_ja %}犬の写真2枚と、その下に電車の写真。右上に Closest · 2。{% else %}Two dog photos above a tram photo, with Closest · 2 at the top right.{% endif %}">
+        {% if scope_ja %}候補は3枚{% else %}Three results{% endif %}
+      </a>
+      <a href="{{ '/assets/screens/shore-closest.webp' | relative_url }}">
+        <img src="{{ '/assets/screens/shore-closest.webp' | relative_url }}" loading="lazy" width="1206" height="2622" alt="{% if scope_ja %}犬の写真2枚だけが残り、右上のボタンが Show all · 3 に変化。{% else %}The same two dog photos and a Show all · 3 button. The tram is hidden.{% endif %}">
+        {% if scope_ja %}2枚に絞った後{% else %}Two close matches{% endif %}
+      </a>
+      <figcaption>{% if scope_ja %}AIで作成した写真4枚を使い、iPhoneシミュレータで試しました。候補の数は検索ごとに変わります。{% else %}Four AI-generated photos on an iPhone simulator. Your counts can vary.{% endif %}</figcaption>
+    </figure>
+  </div>
+  {% if scope_ja %}
+  <p>電車の撮影日は2022年5月に設定しています。無料で検索できる最新500件に入らないときは、最近撮った犬以外の写真で試してみてください。</p>
+  {% else %}
+  <p>The tram photo is dated May 2022. If it falls outside your latest 500 searchable items, try a recent picture of something other than a dog.</p>
+  {% endif %}
+</details>

@@ -121,6 +121,7 @@ matches:
           <figcaption>PhotoSearcher 2.8.10 on an iPhone simulator with access to these three pictures.</figcaption>
         </figure>
       </details>
+      {% include closest-question.html %}
       <details>
         <summary>Already set up, or missing a picture?</summary>
         <p>Check that you can see all three pictures in Photos. If you use limited access, add the missing ones in <a href="{{ '/support/#selected-photos' | relative_url }}">your photo access settings</a>. Return to Library, wait for indexing to finish and start the search again.</p>
@@ -158,7 +159,7 @@ matches:
         <h2 id="closest">Can I hide the weaker matches?</h2>
         <p>In this preview of PhotoSearcher 2.8.11, <strong>Closest</strong> hides the nine results below the dogs. If your shot is missing, tap <strong>Show all</strong> to bring them back. Nothing is deleted.</p>
         {% include similar-scope.html %}
-        <p>These two simulator screens use the same 16 sample photos. The count changes with each search. <strong>No close match</strong> means you can still browse the full list. If all results look close, there's no need to switch views.</p>
+        <p>These two simulator screens use the same 16 sample photos. The count changes with each search. <strong>No close match</strong> means you can still browse the full list. If every result looks close, the button stays hidden. <a href="#why-no-closest">See what changes when we add a tram to three dog photos</a>.</p>
         <h2>What can I do in 2.8.10?</h2>
         <p>Looking for another shot from a few minutes later? Open a photo from that moment. Tap the calendar beside the date (<strong>View That Day</strong>), then <strong>± 30 min</strong>.</p>
         <p><a lang="ja" hreflang="ja" href="{{ '/guides/iphone-photo-search-ja/' | relative_url }}">日本語で操作手順を見る</a></p>
