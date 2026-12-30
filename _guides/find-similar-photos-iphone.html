@@ -2,7 +2,7 @@
 layout: default
 guide: 0
 title: How to find similar photos on iPhone
-description: Start with one photo in your iPhone library. Try picking the shot with the tennis ball from six real results, then watch the 9-second search.
+description: Find a similar photo in your own iPhone library. Try More Like This with three sample photos, or watch a 9-second search without sharing your photos.
 thumbnail: retriever
 share_image: /assets/demo/dog-results.jpg
 share_alt: Six dog photos returned by PhotoSearcher in a sample library, including the shot with the tennis ball
@@ -53,8 +53,64 @@ matches:
     </figure>
     <div class="match-next">
       {% include download.html %}
-      <a href="#recording">Watch the 9-second search ↓</a>
+      <div class="match-links">
+        <a href="#try-three">Try it with 3 photos</a>
+        <a href="#recording">Watch the 9-second search ↓</a>
+      </div>
     </div>
+  </section>
+  <section class="wrap copy shore-practice" aria-labelledby="try-three">
+    <h2 id="try-three">Find the tennis ball on your iPhone</h2>
+    <p>For a free test, allow just these three AI-generated pictures. In Safari, touch and hold each one and save it to Photos.</p>
+    <div class="tram-samples">
+      <div class="shore-trio">
+        <figure>
+          <img src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" alt="Retriever in a red bandana against the sky and sea.">
+          <figcaption>Close-up</figcaption>
+        </figure>
+        <figure>
+          <img src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" width="306" height="306" alt="Retriever carrying a yellow tennis ball at the beach.">
+          <figcaption>Ball</figcaption>
+        </figure>
+        <figure>
+          <img src="{{ '/assets/demo/shore/beach-08.jpg' | relative_url }}" width="306" height="306" alt="Retriever asleep on a white bed.">
+          <figcaption>Nap</figcaption>
+        </figure>
+      </div>
+      <figure class="tram-desktop tram-qr">
+        <img src="{{ '/assets/demo/shore-qr.svg' | relative_url }}" alt="QR code to open these three samples on an iPhone." width="147" height="147" loading="lazy">
+        <figcaption>Scan with your iPhone<br>to open these photos.</figcaption>
+      </figure>
+    </div>
+    <div class="tram-download">{% include download.html %}</div>
+    <ol>
+      <li>Open PhotoSearcher. Tap <strong>Choose Photo Access</strong> and allow just the three pictures.</li>
+      <li>Wait for <strong>3 items indexed</strong> in Library. Open the close-up with the blue sky.</li>
+      <li>Tap <strong>More Like This</strong>. Which shot comes first, the ball or the nap?</li>
+    </ol>
+    <div class="tram-check">
+      <details>
+        <summary>See our result and where to tap</summary>
+        <p>The ball came first, followed by the nap. The close-up stays above the results. In the 16-photo demo the ball came second. The order depends on the photos in the search.</p>
+        <figure class="tram-proof">
+          <a href="{{ '/assets/screens/shore-detail.webp' | relative_url }}">
+            <img src="{{ '/assets/screens/shore-detail.webp' | relative_url }}" width="603" height="1311" loading="lazy" alt="The close-up is open. More Like This sits just below the photo.">
+            Start here
+          </a>
+          <a href="{{ '/assets/screens/shore-result.webp' | relative_url }}">
+            <img src="{{ '/assets/screens/shore-result.webp' | relative_url }}" width="603" height="1311" loading="lazy" alt="The ball and the sleeping dog appear in that order under the starting photo.">
+            See both matches
+          </a>
+          <figcaption>PhotoSearcher 2.8.10 on an iPhone simulator with access to these three pictures.</figcaption>
+        </figure>
+      </details>
+      <details>
+        <summary>Already set up, or missing a picture?</summary>
+        <p>Check that you can see all three pictures in Photos. If you use limited access, add the missing ones in <a href="{{ '/support/#selected-photos' | relative_url }}">your photo access settings</a>. Return to Library, wait for indexing to finish and start the search again.</p>
+        <p>In our test, Photos kept the original date of December 14, 2026. With full access, these samples may fall outside the latest 500 items. You can try the same steps with three photos you took today.</p>
+      </details>
+    </div>
+    <p class="tram-feedback"><a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20%E2%80%94%20three%20dog%20photos">Tell the developer what you saw</a>. Did the ball or the nap come first? If you got stuck, which step was it? Please leave out photos and screenshots.</p>
   </section>
   <section class="examples" id="recording">
     <div class="wrap match-steps">
@@ -88,7 +144,7 @@ matches:
         <h2>What can I do in 2.8.10?</h2>
         <p>Looking for another shot from a few minutes later? Open a photo from that moment. Tap the calendar beside the date (<strong>View That Day</strong>), then <strong>± 30 min</strong>.</p>
         <p><a lang="ja" hreflang="ja" href="{{ '/guides/iphone-photo-search-ja/' | relative_url }}">日本語で操作手順を見る</a></p>
-        <p>Prefer to practice without personal photos? <a href="{{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}">Try it on your iPhone with two sample pictures</a>.</p>
+        <p><a href="#try-three">Try the dog photos yourself</a>. If you only have a crop, <a href="{{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}">find the full picture with two tram photos</a>.</p>
         <h2>Looking for an older photo?</h2>
         <p>Free search covers the 500 most recent photos and videos you allow, counted together. If the trip was further back, unlock or restore Pro right from the results. Keep the search open as older photos finish indexing. You can also <a href="{{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}">search by date and place</a>.</p>
         {% include download.html %}
@@ -121,7 +177,7 @@ matches:
   answer.textContent = 'The first six matches, in the order they appeared.';
   const recording = document.querySelector('#recording video');
   const playDemo = document.querySelector('.match-play');
-  document.querySelector('.match-next a[href="#recording"]').addEventListener('click', event => {
+  document.querySelector('.match-links a[href="#recording"]').addEventListener('click', event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     // Keep native anchor navigation and controls if inline playback is unavailable.
     if (recording.canPlayType('video/mp4')) recording.play().catch(() => {});

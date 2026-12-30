@@ -4,7 +4,7 @@ Have a small crop in a chat and want the wider shot? PhotoSearcher searches the 
 
 [Try the search with two sample photos](https://wisonlin.github.io/photo-searcher/guides/find-original-photo-from-crop-iphone/#try-the-tram). Save the square crop and the full street scene, then give PhotoSearcher access to just those two. Look for the blue tiles beside the yellow tram. Both samples fit in the free tier.
 
-You can also [look for another shot like one you have](https://wisonlin.github.io/photo-searcher/guides/find-similar-photos-iphone/) or [find a video by its cover](https://wisonlin.github.io/photo-searcher/guides/find-video-by-cover-iphone/).
+You can also [try More Like This with three dog photos](https://wisonlin.github.io/photo-searcher/guides/find-similar-photos-iphone/#try-three) or [find a video by its cover](https://wisonlin.github.io/photo-searcher/guides/find-video-by-cover-iphone/).
 
 ## Website source
 

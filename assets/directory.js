@@ -122,6 +122,7 @@
   campaigns.set('senden_help', 'ps_senden_help_20261230');
   // The sample QR opens the same guide on another device, without an identifier.
   campaigns.set('tram_qr', 'ps_tram_qr_20261230');
+  campaigns.set('shore_qr', 'ps_shore_qr_20261230');
   const params = new URLSearchParams(location.search);
   const tags = ['ps_from', 'ref', 'utm_source'].map(key => params.get(key));
   const name = tags.find(tag => campaigns.has(tag)) ||
