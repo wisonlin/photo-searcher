@@ -16,7 +16,7 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
       <h1 id="crop-title">Find the<br><em>uncropped photo.</em></h1>
       <p class="lead">A friend sends back a tiny square of a yellow tram. You want the whole street. If the wider shot is still in your iPhone library, you can search for it with that square.</p>
       {% include download.html %}
-      <a class="compare-link" href="#try-the-tram">Try it with two sample photos <span aria-hidden="true">↓</span></a>
+      <a class="compare-link" href="#try-the-tram">Try two sample photos on your iPhone <span aria-hidden="true">↓</span></a>
     </div>
     <fieldset class="crop-view">
       <legend>Compare the two photos</legend>
@@ -73,26 +73,35 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
       <li>Check that PhotoSearcher has access to both images. Let indexing finish. Photos stored in iCloud may need to download first.</li>
     </ul>
     <p>Free search covers the latest 500 photos and videos you allow, counted together. If the wider shot falls outside those 500, <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">see what Pro adds</a>. PhotoSearcher can’t restore a deleted file or fill in missing edges.</p>
-    <h2 id="try-the-tram">Try the tram search with just two photos</h2>
-    <p>Touch and hold each picture to save it to Photos. Both show the same AI-generated scene with different sample dates.</p>
-    <div class="tram-pair">
-      <figure>
-        <img src="{{ '/assets/demo/tram-crop.jpg' | relative_url }}" width="240" height="240" loading="lazy" alt="A tight square crop of the yellow tram.">
-        <figcaption><a href="{{ '/assets/demo/tram-crop.jpg' | relative_url }}">Open crop</a><br>Dec 2026</figcaption>
-      </figure>
-      <figure>
-        <img src="{{ '/assets/demo/tram-street.jpg' | relative_url }}" width="1536" height="1024" loading="lazy" alt="The wider shot with blue tiles and a balcony to the left of the tram.">
-        <figcaption><a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">Open full photo</a><br>May 2022</figcaption>
+    <h2 id="try-the-tram">Find the wider shot on your iPhone</h2>
+    <p class="tram-desktop">Scan the code with your iPhone camera and tap the link to open these samples.</p>
+    <p>Touch and hold each AI-generated sample to save it to Photos.</p>
+    <div class="tram-samples">
+      <div class="tram-pair">
+        <figure>
+          <img src="{{ '/assets/demo/tram-crop.jpg' | relative_url }}" width="240" height="240" loading="lazy" alt="A tight square crop of the yellow tram.">
+          <figcaption><a href="{{ '/assets/demo/tram-crop.jpg' | relative_url }}">Open crop</a><br>Dec 2026</figcaption>
+        </figure>
+        <figure>
+          <img src="{{ '/assets/demo/tram-street.jpg' | relative_url }}" width="1536" height="1024" loading="lazy" alt="The wider shot with blue tiles and a balcony to the left of the tram.">
+          <figcaption><a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">Open full photo</a><br>May 2022</figcaption>
+        </figure>
+      </div>
+      <figure class="tram-desktop tram-qr">
+        <img src="{{ '/assets/demo/tram-qr.svg' | relative_url }}" alt="QR code to open this two-photo exercise on an iPhone." width="159" height="159" loading="lazy">
+        <figcaption>Scan with your iPhone<br>wisonlin.github.io</figcaption>
       </figure>
     </div>
+    <p>You can try this free by giving PhotoSearcher access to just these two pictures.</p>
+    <div class="tram-download">{% include download.html %}</div>
     <ol>
       <li>On first open, tap <strong>Choose Photo Access</strong>. In the iPhone prompt, choose <strong>Select Photos</strong> for limited access. Select both tram pictures and confirm.</li>
       <li>Wait for <strong>2 items indexed</strong> in Library. Both thumbnails look square. Open the one where the tram looks bigger.</li>
       <li>Tap <strong>More Like This</strong>. Open the match to see the blue tiles to the left of the tram.</li>
     </ol>
+    <p><strong>Already using full access?</strong> The photo dated May 2022 may fall outside your latest 500 items. Try a photo you took today and a cropped copy instead.</p>
     <p>See <strong>No other items in this search</strong>? <a href="{{ '/support/#selected-photos' | relative_url }}">Check that both photos are selected</a>, then start a fresh search from Library.</p>
-    <p>With access to just this pair, you can try the steps for free. There’s only one other photo to match. With full access, the 2022 photo may fall outside the latest 500 photos and videos. In that case, try a photo you took today and a cropped copy.</p>
-    {% include download.html %}
+    <p>This two-photo exercise shows how the controls work. There’s only one other photo to match. In the <a href="{{ '/assets/screens/tram-results.webp' | relative_url }}">35-item example</a>, the wider shot also came up first. Your results depend on the pictures in your library.</p>
   </section>
 </article>
 {% include guides.html %}
