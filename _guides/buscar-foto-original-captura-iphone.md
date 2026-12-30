@@ -30,6 +30,12 @@ steps:
     caption: Fíjate en las patas del perro arriba a la izquierda. Toca «Captura» y «Recorte» para ver cómo llegamos aquí.
 ---
 
+## ¿Recortaste la foto en el iPhone?
+
+Abre la foto editada en la app Fotos y toca **Más (…)**. Comprueba si aparece [Volver al original](https://support.apple.com/es-es/guide/iphone/iph2413db0ab/ios). Si quieres conservar los cambios, cierra el menú sin seleccionar esa opción.
+
+Si guardaste una copia desde WhatsApp, el recorte es otro archivo. PhotoSearcher lo usa para buscar la foto completa entre las imágenes de tu fototeca a las que le diste acceso.
+
 ## ¿De qué día es la foto?
 
 La captura puede ser de hoy y la foto de hace años. En el ejemplo, las dos copias son del 21 y del 25 de diciembre. La foto completa es del **14 de diciembre**. Si recuerdas el día de playa, prueba primero con esa fecha en Fotos.
