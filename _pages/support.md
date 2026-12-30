@@ -4,7 +4,7 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
 title: PhotoSearcher support
 description: Get help with PhotoSearcher indexing, iCloud Photos, missing locations and restoring your one-time Pro purchase. Contact the developer for iPhone support.
 ---
-[日本語の使い方ガイド · 写真の探し方とアプリの容量]({{ '/guides/iphone-photo-search-ja/' | relative_url }}){: lang="ja" hreflang="ja" }
+<span lang="ja"><a hreflang="ja" href="{{ '/guides/iphone-photo-search-ja/' | relative_url }}">日本語ガイド</a> · <a hreflang="ja" href="{{ '/guides/iphone-photo-search-ja/#settings' | relative_url }}">写真が出てこないときの設定</a> · <a hreflang="ja" href="{{ '/guides/iphone-photo-search-ja/#size' | relative_url }}">アプリの容量</a></span>
 
 For help, email [{{ site.email_address }}](mailto:{{ site.email_address }}). Include your iOS version, PhotoSearcher version and the steps that led to the issue. You don’t need to send personal photos, private searches or exact addresses.
 
@@ -12,7 +12,7 @@ For help, email [{{ site.email_address }}](mailto:{{ site.email_address }}). Inc
 
 Tap **Search by Photo** (or **By Photo**) and open **Screenshots**. Choose a screenshot and frame just the picture. Tap **Find Original** and compare the matches. The original must still be in your indexed library.
 
-If the screenshot is missing, look in **All Media**. A saved copy from a friend may appear there. If it opens in **More Like This**, tap **Crop & Search**. Pick **Full Photo** to search with the entire image again.
+If the screenshot is missing, look in **All Media**. A saved copy from a friend may appear there. If it opens in **More Like This**, tap **Crop & Search**. After a crop search, tap **Search Full Photo** to use the entire image again.
 
 [See the screenshot walkthrough]({{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}).
 
@@ -23,7 +23,8 @@ The photo you start with doesn’t appear among its own matches. If it’s the o
 
 1. In iPhone **Settings**, open **Privacy & Security** → **Photos** → **PhotoSearcher**.
 2. If you use **Limited Access**, tap **Edit Selected Photos**. Keep the reference photo selected, add the original or other shots you want to search, then confirm.
-3. Return to **Library** in PhotoSearcher and let indexing finish. If the old results are still empty, open the reference photo again and tap **More Like This**.
+3. Return to **Library** in PhotoSearcher. Tap the gear, then **Search index status** to check progress. If automatic indexing is off, tap **Update search index** in the gear menu.
+4. Once indexing finishes, reopen the reference photo from **Library** and tap **More Like This**.
 
 You can [practice with two sample photos]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}) without giving the app full access. Pro can only search items you allow.
 

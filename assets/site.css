@@ -247,7 +247,7 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .walkthrough .copy{width:100%;margin:0}
 .walkthrough h2:first-child{margin-top:20px}
 html:lang(ja) .copy h1{font-size:clamp(28px,4vw,46px);letter-spacing:0;line-height:1.35}
-html:lang(ja) .copy h2{font-size:clamp(21px,2.4vw,26px);letter-spacing:0;line-height:1.45}
+html:lang(ja) .copy h2{scroll-margin-top:20px;font-size:clamp(21px,2.4vw,26px);letter-spacing:0;line-height:1.45}
 html:lang(ja) .copy p,html:lang(ja) .copy li,html:lang(ja) figcaption{line-height:1.8}
 html:lang(ja) .get{white-space:nowrap}
 .walk-steps{grid-area:1/2/3/3;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;text-align:center;position:sticky;top:16px}
