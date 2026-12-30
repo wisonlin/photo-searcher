@@ -16,6 +16,19 @@ If the screenshot is missing, look in **All Media**. A saved copy from a friend 
 
 [See the screenshot walkthrough]({{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}).
 
+## Where did the picture I took in PhotoSearcher go?
+{: #camera-reference }
+
+When you take a picture inside PhotoSearcher, the app uses it for that search without saving it to Photos. If you’ve allowed access to just one photo, that photo may come up even when it looks different.
+
+Here’s how to try it with a book you have nearby.
+
+1. Take a picture of a book with the **Camera** app on your iPhone. Open that picture in **Photos** and take a screenshot.
+2. Give PhotoSearcher [access to both the photo and its screenshot](#selected-photos). Open PhotoSearcher and wait for both to finish indexing.
+3. Tap **Search by Photo** or **By Photo**, open **Screenshots**, then choose the screenshot. Frame the cover and tap **Find Original**.
+
+Open the result and check the edges against the photo in **Photos**. If you’d rather use sample images, [try the two tram photos]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}).
+
 ## Where is the photo I just saved on my iPhone?
 {: #saved-today }
 
