@@ -49,9 +49,9 @@ By default, **More Like This** ranks the other indexed items by visual similarit
 
 For another shot taken a few minutes apart, open a photo from that moment and tap the calendar beside the date (**View That Day**). Choose **± 30 min** to see the half hour on either side of the shot, or **All Day** for the full day.
 
-## Why is the app about 670 MB?
+<h2 id="why-is-the-app-about-670-mb">Why does PhotoSearcher take up this much space?</h2>
 
-For version 2.8.10, Apple estimates a download of about **616 MB** and an installed size of about **669 MB** on iPhone. These describe the same app at different stages. The size shown on your device can vary.
+Apple estimates that PhotoSearcher **2.8.11** takes about **622 MB** to download and **679 MB** once installed on an iPhone. For 2.8.10, the estimates are **616 MB** and **669 MB**. These are two stages of the same installation. The estimates vary slightly by device.
 
 Most of that space goes to the models and data that compare images and interpret search terms on your iPhone. They account for about 658 MB in the uncompressed app bundle. Your local photo index takes additional space. [How PhotoSearcher handles your library]({{ '/privacypolicy/' | relative_url }}).
 

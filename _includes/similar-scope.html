@@ -1,0 +1,13 @@
+{% assign japanese = false %}
+{% if page.lang == 'ja' %}{% assign japanese = true %}{% endif %}
+<figure class="scope-example">
+  <figcaption>{% if japanese %}下のボタンで、表示の違いを試せます。{% else %}Try the button to switch views.{% endif %}</figcaption>
+  <details>
+    <summary>
+      <span class="scope-narrow">Closest · 6<span class="scope-hint">{% if japanese %}6枚に絞る{% else %}See just the closest six{% endif %}</span></span>
+      <span class="scope-restore">Show all · 15<span class="scope-hint">{% if japanese %}15枚に戻す{% else %}Bring all 15 back{% endif %}</span></span>
+    </summary>
+    <a href="{{ '/assets/screens/similar-closest.webp' | relative_url }}"><img src="{{ '/assets/screens/similar-closest.webp' | relative_url }}" loading="lazy" width="720" height="1566" alt="{% if japanese %}犬の写真6枚だけが表示され、右上が Show all · 15 に変わります。{% else %}Six dog photos remain. The button above them now reads Show all · 15.{% endif %}"></a>
+  </details>
+  <a href="{{ '/assets/screens/similar-all.webp' | relative_url }}"><img src="{{ '/assets/screens/similar-all.webp' | relative_url }}" loading="lazy" width="720" height="1566" alt="{% if japanese %}右上に Closest · 6。犬の写真6枚の下に、ほかの候補9枚が続きます。{% else %}The screen shows Closest · 6 above six dog photos. Nine more results follow, starting with palm trees.{% endif %}"></a>
+</figure>

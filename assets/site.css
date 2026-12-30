@@ -133,6 +133,15 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .match-steps img{display:block;width:100%;height:auto;border-radius:14px}
 .match-steps figcaption{max-width:420px;text-align:center;margin-top:14px}
 .match-steps .copy h2:first-child{margin-top:0}
+/* Keep both real simulator captures in the same position when toggled. */
+.scope-example{max-width:296px;margin:24px auto;text-align:center}
+.scope-example figcaption{max-width:none;margin:0 0 10px}
+.scope-example summary{display:block;list-style:none;cursor:pointer;background:var(--ink);color:white;font-weight:650;border-radius:14px;padding:10px 12px;margin:0 0 14px}
+.scope-example summary::-webkit-details-marker{display:none}
+.scope-example summary:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+.scope-example .scope-hint{display:block;font-size:14px;font-weight:450}
+.scope-example details:not([open]) .scope-restore,.scope-example details[open] .scope-narrow,.scope-example details[open]+a{display:none}
+.scope-example a,.scope-example img{display:block;width:100%;height:auto;border-radius:14px}
 .ranked-example summary{color:var(--rust);cursor:pointer;padding:10px 0;font-weight:600}
 .ranked-example img{max-width:336px;margin:12px auto}
 .match-steps .download{margin-top:25px}
