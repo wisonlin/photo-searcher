@@ -1,16 +1,34 @@
 {% assign scope_ja = false %}
 {% if page.lang == 'ja' %}{% assign scope_ja = true %}{% endif %}
-<details>
+<details data-exercise>
   <summary>{% if scope_ja %}「Closest」が表示されないのはなぜ？{% else %}Why don’t I see a Closest button?{% endif %}</summary>
   <div id="why-no-closest">
     {% if scope_ja %}
-    <p><strong>2.8.11</strong> では、候補がすべて似ているときは「Closest」ボタンが表示されません。2.8.10 をお使いの場合はアプリを更新してください。</p>
-    <p><a href="#try-three">犬の写真3枚</a>で試すと、顔のアップを除く<a href="{{ '/assets/screens/shore-all3.webp' | relative_url }}">残りの2枚</a>がどちらも近い候補でした。そこに<a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">路面電車の写真</a>を1枚加えて、もう一度同じ犬の顔から検索しました。</p>
-    <p><strong>Closest · 2</strong> をタップすると電車が隠れ、<strong>Show all · 3</strong> で元の3枚に戻りました。写真は削除されません。</p>
+    <p>候補がすべて似ていると、<strong>Closest</strong> は表示されません。<a href="#try-three">犬の写真3枚</a>で試すと、<a href="{{ '/assets/screens/shore-all3.webp' | relative_url }}">残りの2枚</a>はどちらも犬です。</p>
+    <p><strong>2.8.11 で電車だけを隠してみましょう。</strong> 犬の写真を保存済みなら、<a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">電車の写真だけ</a>を追加してください。</p>
     {% else %}
-    <p>In <strong>2.8.11</strong>, the button stays hidden when every result is already a close match. If you’re still using 2.8.10, update PhotoSearcher to get this option.</p>
-    <p>With <a href="#try-three">just the three dog photos</a>, we started from the close-up. <a href="{{ '/assets/screens/shore-all3.webp' | relative_url }}">Both other photos</a> were close matches. We added <a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">one tram photo</a> and searched from the same close-up again.</p>
-    <p>We tapped <strong>Closest · 2</strong> to hide the tram, then <strong>Show all · 3</strong> to bring it back. All four pictures stayed in the library.</p>
+    <p><strong>Closest</strong> stays hidden when every result is a close match. With <a href="#try-three">just the three dog photos</a>, <a href="{{ '/assets/screens/shore-all3.webp' | relative_url }}">both results</a> already match.</p>
+    <p><strong>Try hiding just the tram in 2.8.11.</strong> If you saved the dogs earlier, add <a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">only the tram</a>.</p>
+    {% endif %}
+    {% include save-samples.html count=4 hint="closest-save-hint" %}
+    <div class="shore-trio closest-samples" data-samples>
+      <img src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="{% if scope_ja %}最初に開く写真。青空を背にした犬の顔。{% else %}Start here. A dog's face against a blue sky.{% endif %}">
+      <img src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="{% if scope_ja %}ボールをくわえて走る犬。{% else %}The dog running with a tennis ball.{% endif %}">
+      <img src="{{ '/assets/demo/shore/beach-08.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="{% if scope_ja %}白いベッドで眠る犬。{% else %}The dog sleeping on a white bed.{% endif %}">
+      <img src="{{ '/assets/demo/tram-street.jpg' | relative_url }}" width="1536" height="1024" loading="lazy" alt="{% if scope_ja %}通りを走る路面電車。{% else %}A tram in the street.{% endif %}">
+    </div>
+    {% if scope_ja %}
+    <ol>
+      <li><a href="{{ page.appstore_link | escape }}">PhotoSearcher</a>でこの4枚だけにアクセスを許可します。追加するときは<a href="#settings">設定</a>を開いてください。</li>
+      <li>4枚の索引ができたら、左端の犬の顔をアプリで開き、<strong>More Like This</strong> をタップします。</li>
+      <li><strong>Closest · 2</strong> で電車が隠れ、<strong>Show all · 3</strong> で戻ります。写真は削除されません。</li>
+    </ol>
+    {% else %}
+    <ol>
+      <li>Give <a href="{{ page.appstore_link | escape }}">PhotoSearcher</a> access to just these four. Already using limited access? <a href="{{ '/support/#selected-photos' | relative_url }}">Add the tram in Settings</a>.</li>
+      <li>Wait for <strong>4 items indexed</strong>. Open the close-up with the blue sky in the app and tap <strong>More Like This</strong>.</li>
+      <li>Tap <strong>Closest · 2</strong> to hide the tram. Tap <strong>Show all · 3</strong> to bring it back. Nothing is deleted.</li>
+    </ol>
     {% endif %}
     <figure class="tram-proof">
       <a href="{{ '/assets/screens/shore-all4.webp' | relative_url }}">

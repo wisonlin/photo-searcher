@@ -62,26 +62,28 @@ matches:
   <section class="wrap copy shore-practice" aria-labelledby="try-three">
     <h2 id="try-three">Find the tennis ball on your iPhone</h2>
     <p>Try it free with just these three AI-generated photos.</p>
-    {% include save-samples.html count=3 %}
-    <div class="tram-samples">
-      <div class="shore-trio" data-samples>
-        <figure>
-          <img src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" alt="Retriever in a red bandana against the sky and sea.">
-          <figcaption>Close-up</figcaption>
-        </figure>
-        <figure>
-          <img src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" width="306" height="306" alt="Retriever carrying a yellow tennis ball at the beach.">
-          <figcaption>Ball</figcaption>
-        </figure>
-        <figure>
-          <img src="{{ '/assets/demo/shore/beach-08.jpg' | relative_url }}" width="306" height="306" alt="Retriever asleep on a white bed.">
-          <figcaption>Nap</figcaption>
+    <div data-exercise>
+      {% include save-samples.html count=3 %}
+      <div class="tram-samples">
+        <div class="shore-trio" data-samples>
+          <figure>
+            <img src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" alt="Retriever in a red bandana against the sky and sea.">
+            <figcaption>Close-up</figcaption>
+          </figure>
+          <figure>
+            <img src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" width="306" height="306" alt="Retriever carrying a yellow tennis ball at the beach.">
+            <figcaption>Ball</figcaption>
+          </figure>
+          <figure>
+            <img src="{{ '/assets/demo/shore/beach-08.jpg' | relative_url }}" width="306" height="306" alt="Retriever asleep on a white bed.">
+            <figcaption>Nap</figcaption>
+          </figure>
+        </div>
+        <figure class="tram-desktop tram-qr">
+          <img src="{{ '/assets/demo/shore-qr.svg' | relative_url }}" alt="QR code to open these three samples on an iPhone." width="147" height="147" loading="lazy">
+          <figcaption>Scan with your iPhone<br>to open these photos.</figcaption>
         </figure>
       </div>
-      <figure class="tram-desktop tram-qr">
-        <img src="{{ '/assets/demo/shore-qr.svg' | relative_url }}" alt="QR code to open these three samples on an iPhone." width="147" height="147" loading="lazy">
-        <figcaption>Scan with your iPhone<br>to open these photos.</figcaption>
-      </figure>
     </div>
     <p class="saved-tip"><a href="{{ '/support/#saved-today' | relative_url }}">Can’t find the photos you just saved?</a></p>
     <div class="tram-download">{% include download.html %}</div>
@@ -159,7 +161,7 @@ matches:
         <h2 id="closest">Can I hide the weaker matches?</h2>
         <p>Open one photo and tap <strong>More Like This</strong>. In PhotoSearcher 2.8.11, tap <strong>Closest</strong> at the top right if it appears. In this search, that leaves six dog photos out of 15 results. If the photo you want is missing, tap <strong>Show all</strong> to bring the other nine back. Nothing is deleted.</p>
         {% include similar-scope.html %}
-        <p>These two simulator screens use the same 16 sample photos. The count changes with each search. <strong>No close match</strong> means you can still browse the full list. If every result looks close, the button stays hidden. <a href="#why-no-closest">See what changes when we add a tram to three dog photos</a>.</p>
+        <p>These two simulator screens use the same 16 sample photos. The count changes with each search. <strong>No close match</strong> means you can still browse the full list. If every result looks close, the button stays hidden. <a href="#why-no-closest">Try Closest with three dog photos and a tram</a>.</p>
         <h2>What if I want a photo from the same outing?</h2>
         <p>Looking for another shot from a few minutes later? Open a photo from that moment. Tap the calendar beside the date (<strong>View That Day</strong>), then <strong>± 30 min</strong>.</p>
         <p><a lang="ja" hreflang="ja" href="{{ '/guides/iphone-photo-search-ja/' | relative_url }}">日本語で操作手順を見る</a></p>

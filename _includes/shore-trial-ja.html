@@ -1,20 +1,22 @@
 <section aria-labelledby="try-three">
   <h2 id="try-three">犬の写真3枚で試す</h2>
   <p>犬の顔を手がかりに、ボールをくわえた1枚を探します。初めて使うときは、AIで作成した次の3枚だけで無料で試せます。</p>
-  {% include save-samples.html count=3 handoff="shore-ja-qr" qr_size=147 %}
-  <div class="shore-trio" data-samples>
-    <figure>
-      <img src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" alt="青空と海を背に、赤いバンダナを着けた犬の顔。">
-      <figcaption>顔のアップ</figcaption>
-    </figure>
-    <figure>
-      <img src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" width="306" height="306" alt="黄色いテニスボールをくわえ、砂浜を走る犬。">
-      <figcaption>ボール</figcaption>
-    </figure>
-    <figure>
-      <img src="{{ '/assets/demo/shore/beach-08.jpg' | relative_url }}" width="306" height="306" alt="白いベッドの上で眠る犬。">
-      <figcaption>お昼寝</figcaption>
-    </figure>
+  <div data-exercise>
+    {% include save-samples.html count=3 handoff="shore-ja-qr" qr_size=147 %}
+    <div class="shore-trio" data-samples>
+      <figure>
+        <img src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" alt="青空と海を背に、赤いバンダナを着けた犬の顔。">
+        <figcaption>顔のアップ</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" width="306" height="306" alt="黄色いテニスボールをくわえ、砂浜を走る犬。">
+        <figcaption>ボール</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/assets/demo/shore/beach-08.jpg' | relative_url }}" width="306" height="306" alt="白いベッドの上で眠る犬。">
+        <figcaption>お昼寝</figcaption>
+      </figure>
+    </div>
   </div>
   <div class="tram-download">{% include download.html %}</div>
   <ol>
