@@ -100,6 +100,10 @@ We wanted to send three photos from our beach day. The wand opened on December 1
 2. Uncheck the shots you want to leave out. We stopped at **Share 3**.
 3. If you tap another date after editing, **Cancel** keeps your selection. **Change dates** starts a fresh selection. All 32 originals were still there when we reopened the app. The dates and suggestions you see depend on the photos available to you.
 
+## Saving one favorite from each year?
+
+In the search results, touch and hold a photo and tap the square with the down arrow before you move to the next year. [See how to put three Decembers in one Apple Photos album]({{ '/guides/iphone-photos-by-month/#album' | relative_url }}).
+
 ## Start with a smaller set
 
 In PhotoSearcher, open a photo and tap the **calendar** next to the date to review other shots from that day. Or touch and hold a photo in the grid, then tap others to select them. With at least two photos, tap the wand for **Smart Picks**.

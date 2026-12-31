@@ -50,7 +50,9 @@ samples:
     <h1>It was December. <em>Which year?</em></h1>
     <p class="lead">You remember a dog carrying a yellow ball out of the sea. Try <strong>dog in December</strong> in PhotoSearcher. Leave the year out to search across years.</p>
   </header>
-{% include query-comparison.html folder="month" title="Compare five searches" legend="Choose a search to see the result from the same eight photos." caption="PhotoSearcher 2.8.12 · iPhone simulator" jump="Try the eight photos on your iPhone ↓" %}  <div class="month-actions">{% include download.html %}</div>
+{% include query-comparison.html folder="month" title="Compare five searches" legend="Choose a search to see the result from the same eight photos." caption="PhotoSearcher 2.8.12 · iPhone simulator" jump="Try the eight photos on your iPhone ↓" %}  <div class="month-actions">{% include download.html %}
+    <a class="month-jump" href="#album">Keep one photo from each December in one album ↓</a>
+  </div>
   <section class="month-method">
     <h2>Try it with your own photos</h2>
     <ol>
@@ -75,6 +77,43 @@ samples:
       <li>Once indexed, search <strong>dog in December 2026</strong>. Try again without <strong>2026</strong>. Look for the yellow ball.</li>
     </ol>
     <p>With just these eight selected you can do the exercise for free. Other photos, or samples saved with different dates, can change the results.</p>
+  </section>
+  <section class="month-album" id="album" aria-labelledby="album-title">
+    <div class="album-story">
+      <p class="eyebrow">A year-by-year photo album</p>
+      <h2 id="album-title">One photo from each December</h2>
+      <div class="album-photos">
+        <figure>
+          <img src="{{ '/assets/demo/month/sample-7.jpg' | relative_url }}" alt="Puppy in a red bandana" width="306" height="306" loading="lazy">
+          <figcaption>Dec 5, 2024</figcaption>
+        </figure>
+        <figure>
+          <img src="{{ '/assets/demo/month/sample-4.jpg' | relative_url }}" alt="Dog with a yellow ball" width="306" height="306" loading="lazy">
+          <figcaption>Dec 16, 2025</figcaption>
+        </figure>
+        <figure>
+          <img src="{{ '/assets/demo/month/sample-2.jpg' | relative_url }}" alt="Sleeping retriever" width="306" height="306" loading="lazy">
+          <figcaption>Dec 17, 2026</figcaption>
+        </figure>
+      </div>
+      <p>Want to send all three together? Add each pick to an album before you change the search. Starting a new search clears the checkmarks.</p>
+      <ol>
+        <li>In PhotoSearcher, type <strong>December 2024</strong>. Touch and hold the puppy until you see <strong>1 selected</strong>.</li>
+        <li>Tap the <strong>square with the down arrow</strong> at the bottom. Wait for the album name to appear. The bookmark at the top saves your search.</li>
+        <li>Close the search with the back arrow. Repeat for the ball in <strong>December 2025</strong> and the sleeping dog in <strong>December 2026</strong>.</li>
+        <li>In Apple Photos, open <a href="https://support.apple.com/guide/iphone/create-and-work-with-photo-albums-iphc0fc668ab/ios">Collections → Albums</a> and look for <strong>PhotoSearcher</strong>. All three picks are there together.</li>
+      </ol>
+    </div>
+    <figure class="album-screen">
+      <a class="phone" href="{{ '/assets/demo/month/album.webp' | relative_url }}">
+        <img src="{{ '/assets/demo/month/album.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="PhotoSearcher with the ball photo checked. The square with the down arrow is immediately left of the X on the bottom bar.">
+      </a>
+      <figcaption>The second pick · December 2025</figcaption>
+    </figure>
+    <div class="album-proof">
+      <p>We tried this in PhotoSearcher 2.8.12 on an iPhone simulator with access to all <a href="#practice">eight sample images</a>. The album held the three picks. All eight originals stayed in the library. Your earlier picks may already be in this album.</p>
+      {% include download.html %}
+    </div>
   </section>
 </article>
 {% include guides.html %}

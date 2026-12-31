@@ -137,6 +137,12 @@ Yes. Describe the thumbnail you remember. PhotoSearcher compares the cover image
 
 PhotoSearcher matches visual content. It can’t look up the exact text in a picture. Try describing the scene in your language and tap the globe to choose how to interpret the search.
 
+## Where did my selected photos go? {#saved-album}
+
+The bookmark at the top saves a search. To keep photos from several searches together, touch and hold a result, then tap the square with the **down arrow** at the bottom. Look in Apple Photos under **Collections → Albums → PhotoSearcher**. In the Chinese interface the album is called **智慧搜图**.
+
+Add your picks before starting the next search. [See the buttons and three picks from different years]({{ '/guides/iphone-photos-by-month/#album' | relative_url }}).
+
 ## Will Smart Picks delete the other photos?
 
 No. The wand suggests up to nine photos. Compare similar shots, replace a suggestion or uncheck it. All originals stay in your library. [Choose one day or browse All dates]({{ '/guides/choose-photos-to-share-iphone/#choose-day' | relative_url }}) before you start editing your picks. [See how to change one pick]({{ '/guides/choose-photos-to-share-iphone/' | relative_url }}).
