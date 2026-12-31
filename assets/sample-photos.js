@@ -16,6 +16,7 @@
     ['shore/beach-00.jpg', 'shore/beach-03.jpg', 'shore/beach-08.jpg', 'tram-street.jpg'],
     ['shore/beach-03.jpg', 'shore/beach-08.jpg', 'shore/beach-15.jpg'],
     ['seattle/sample-wheel.jpg', 'seattle/sample-coffee.jpg', 'seattle/sample-barista.jpg', 'seattle/sample-flowers.jpg', 'seattle/sample-sunflowers.jpg', 'seattle/sample-pastries.jpg'],
+    Array.from({ length: 8 }, (_, i) => 'month/sample-' + (i + 1) + '.jpg'),
     ['midnight/cocoa.jpg', 'midnight/lighthouse.jpg', 'midnight/gold.jpg', 'midnight/pink.jpg']
   ];
   const matched = groups.find(group => group.length === pictures.length &&

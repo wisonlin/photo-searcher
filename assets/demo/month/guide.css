@@ -1,0 +1,56 @@
+.month-guide{position:relative;display:grid;grid-template-columns:1.08fr 1fr;gap:0 7%;padding:44px 0 86px}
+@media(min-width:761px){
+ .month-guide::before{content:"";grid-column:2;grid-row:1 / 4;min-height:calc(clamp(280px,24vw,316px) * 2.175 + 92px)}
+ .month-method{grid-row:4;grid-column:1}
+ .month-practice{grid-row:4;grid-column:2}
+}
+.month-guide header,.month-demo,.month-actions{grid-column:1}
+.month-guide h1{font-size:clamp(53px,5vw,76px)}
+.month-guide h1 em{display:block}
+.month-guide .lead{margin:18px 0 26px;max-width:48ch;font-size:19px}
+.month-guide .eyebrow{margin-bottom:14px}
+.month-demo h2{font-size:22px;letter-spacing:-.03em}
+.month-demo fieldset{border:none;padding:0;margin:0;min-width:0}
+.month-demo legend{padding:6px 0 10px;font-size:16px;color:var(--muted)}
+.month-demo input{position:absolute;clip-path:inset(50%);width:1px;height:1px;margin:0}
+.month-demo label{display:inline-block;vertical-align:middle;border-radius:50px;padding:8px 15px;background:#ffffffa8;min-height:44px;border:1px solid #a1aaa7;margin:0 2px 8px 0;cursor:pointer;font-weight:550;font-size:16px}
+.month-demo input:checked+label{background:var(--ink);color:white;border-color:var(--ink)}
+.month-demo label:hover{border-color:var(--ink)}
+.month-demo input:focus-visible+label{outline:3px solid var(--rust);outline-offset:3px}
+.month-note,.month-demo figure{display:none}
+.month-demo fieldset{display:flex;flex-wrap:wrap;column-gap:5px}
+.month-demo input:checked+label+.month-note{display:block;order:1;flex-basis:100%;margin:8px 0 12px;min-height:7.2em;color:var(--muted)}
+.month-note strong{display:block;color:var(--ink);font-size:19px;letter-spacing:-.018em;margin-bottom:3px}
+.month-demo input:checked+label+p+figure{display:flex;align-items:center;flex-direction:column;order:2;position:absolute;right:0;top:48px;width:43%}
+.month-demo .phone{display:block;--width:clamp(280px,24vw,316px)}
+.month-demo figcaption{margin:18px 0 0;text-align:center;font-size:14px;color:var(--muted)}
+.month-jump{display:inline-block;color:var(--rust);font-weight:600;padding:4px 0}
+.month-actions{margin:22px 0 72px}
+.month-method,.month-practice{border-top:1px solid var(--line);padding-top:38px}
+.month-guide h2:not(#try-queries){font-size:clamp(34px,3vw,45px);margin-bottom:24px}
+.month-guide ol{margin:20px 0;padding-left:1.3em}
+.month-guide li{padding-left:5px;margin:12px 0}
+.month-guide li::marker{color:var(--rust);font-weight:600}
+.month-guide section>p{color:var(--muted)}
+.month-guide [data-samples]{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:20px 0}
+.month-guide [data-samples] img{width:100%;height:auto;display:block;border-radius:7px}
+.month-practice .sample-save p,.month-practice .save-individually{font-size:16px;margin-top:8px}
+@media(min-width:761px) and (max-width:970px){
+ .month-guide{gap:0 4%;grid-template-columns:1.22fr 1fr}
+ .month-demo .phone{--width:min(270px,33vw)}
+ .month-guide .download{align-items:flex-start;flex-direction:column;gap:6px}
+ .month-guide .sample-handoff{gap:12px}
+}
+@media(max-width:760px){
+ .month-guide{display:block;max-width:540px;padding:20px 0 52px}
+ .month-guide h1{font-size:clamp(37px,11.3vw,58px)}
+ .month-guide .lead{font-size:17px;margin:14px 0 20px}
+ .month-demo label{font-size:15px;padding:9px 11px;margin-right:0}
+ .month-demo input:checked+label+p+figure{position:static;width:100%;margin:7px auto 12px}
+ .month-demo .phone{--width:min(280px,85%)}
+ .month-demo input:checked+label+.month-note{font-size:16px;min-height:0}
+ .month-note strong{font-size:18px}
+ .month-actions{margin:16px 0 36px}
+ .month-method,.month-practice{padding-top:30px;margin-top:34px}
+ .month-guide .download{justify-content:flex-start}
+}

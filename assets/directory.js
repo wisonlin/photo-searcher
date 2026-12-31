@@ -125,6 +125,7 @@
   campaigns.set('th_five', 'ps_th_five_20261230');
   campaigns.set('th_ball', 'ps_th_ball_20261230');
   campaigns.set('th_jp_picks', 'ps_th_jp_picks_20261231');
+  campaigns.set('th_month', 'ps_th_month_20261231');
   campaigns.set('th_closest', 'ps_th_closest_20261231');
   campaigns.set('th_bison', 'ps_th_bison_20261231');
   campaigns.set('pin_shore', 'ps_pin_shore_20261230');
@@ -146,6 +147,7 @@
   campaigns.set('tram_qr', 'ps_tram_qr_20261230');
   campaigns.set('shore_qr', 'ps_shore_qr_20261230');
   campaigns.set('shore_ja_qr', 'ps_shore_ja_qr_20261231');
+  campaigns.set('month_qr', 'ps_month_qr_20261231');
   campaigns.set('midguide_qr', 'ps_midguide_qr_20261230');
   campaigns.set('midja_qr', 'ps_midja_qr_20261231');
   campaigns.set('midfilm_qr', 'ps_midfilm_qr_20261230');

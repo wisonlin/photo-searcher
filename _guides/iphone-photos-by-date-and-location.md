@@ -65,6 +65,8 @@ If you’ve found one picture from the trip, tap the **calendar** beside its dat
 
 Drop one clue at a time. Try **bridge 2020** if the photo was taken outside the city or has no GPS data. Try **bridge in San Francisco** if the saved date might be different. The place filter uses where you stood, so a shot of San Francisco taken across the bay may fall outside the search area.
 
+Only remember the month? [Compare three Decembers]({{ '/guides/iphone-photos-by-month/' | relative_url }}) by leaving the year out of **dog in December**.
+
 The free index covers the latest 500 photos and videos you allow, counted together by capture date. An older trip may require the one-time Pro unlock and time for the rest of your library to finish indexing. [Compare the same bridge search on Free and Pro]({{ '/guides/search-older-iphone-photos/' | relative_url }}).
 
 If you know the exact spot, try [finding photos near an address]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}).

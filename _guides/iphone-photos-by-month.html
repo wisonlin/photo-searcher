@@ -1,0 +1,98 @@
+---
+layout: default
+guide: 1.1
+title: How to search iPhone photos by month across years
+description: "Remember December but forgot the year? Search by month in Photos, then compare five searches in PhotoSearcher to find the dog with the yellow ball."
+thumbnail: retriever
+month_practice: true
+share_image: /assets/demo/month/sample-4.jpg
+share_alt: A golden retriever carrying a yellow ball out of the surf.
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_month_web_20261231&mt=8"
+searches:
+  - key: anyyear
+    query: dog in December
+    result: Three Decembers, three dog photos
+    detail: The dog with the ball comes first. The date under it reads Dec 16, 2025. The other three photos sit under “More results”.
+    alt: The dog carrying a yellow ball ranks first, followed by a sleeping dog and a puppy. Three more results appear below.
+  - key: fixed
+    query: dog in December 2026
+    result: The wrong year hides the photo
+    detail: Only two photos were taken that month in 2026. The sleeping dog ranks ahead of the coffee. Drop the year to bring back the beach shot.
+    alt: The December 2026 results show a sleeping dog and a cup of coffee.
+  - key: month
+    query: in December
+    result: Six photos in date order
+    detail: Leave out the subject to browse every December in the sample. The beach shot moves to third, after the two photos from 2026.
+    alt: Six December photos from 2026, 2025 and 2024 are in reverse date order. The dog carrying a ball is third.
+  - key: dogs
+    query: dog
+    result: Two more dog photos outside December
+    detail: Remove the month and five dog photos rise to the top. Now you can see the November swim and the January jump too.
+    alt: The results include five dogs from several months and three more pictures with no dogs.
+  - key: pair
+    query: December 2025
+    result: What else happened that month?
+    detail: Now that you have the year, try it without the word “dog”. The photo of the palm trees was taken the day before.
+    alt: The yellow ball photo on December 16 and the palm trees on December 15, both in 2025.
+samples:
+  - Coffee outside
+  - Sleeping retriever
+  - Dog running in the surf
+  - Dog carrying a yellow ball
+  - Palm trees
+  - Dog jumping for a ball
+  - Puppy in a red bandana
+  - Ferris wheel
+---
+<article class="month-guide wrap">
+  <header>
+    <p class="eyebrow">Search by month · iPhone</p>
+    <h1>It was December. <em>Which year?</em></h1>
+    <p class="lead">You remember a dog carrying a yellow ball out of the sea. Try <strong>dog in December</strong> in PhotoSearcher. Leave the year out to search across years.</p>
+  </header>
+  <section aria-labelledby="try-queries" class="month-demo">
+    <h2 id="try-queries">Compare five searches</h2>
+    <fieldset>
+      <legend>Choose a search to see the result from the same eight photos.</legend>
+      {% for item in page.searches %}
+      <input type="radio" id="show-{{ item.key }}" name="search" aria-describedby="note-{{ item.key }}"{% if forloop.first %} checked{% endif %}>
+      <label for="show-{{ item.key }}">{{ item.query }}</label>
+      <p id="note-{{ item.key }}" class="month-note"><strong>{{ item.result }}</strong> {{ item.detail }}</p>
+      <figure>
+        <a class="phone" href="{{ '/assets/demo/month/' | append: item.key | append: '.webp' | relative_url }}">
+          <img width="768" height="1670" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} src="{{ '/assets/demo/month/' | append: item.key | append: '.webp' | relative_url }}" alt="{{ item.alt }}">
+        </a>
+        <figcaption>PhotoSearcher 2.8.12 · iPhone simulator</figcaption>
+      </figure>
+      {% endfor %}
+    </fieldset>
+    <a href="#practice" class="month-jump">Try the eight photos on your iPhone ↓</a>
+  </section>
+  <div class="month-actions">{% include download.html %}</div>
+  <section class="month-method">
+    <h2>Try it with your own photos</h2>
+    <ol>
+      <li>Start in <a href="https://support.apple.com/guide/iphone/search-for-photos-and-videos-iph392d77d5f/ios">Apple Photos</a>. Tap Search and type the month. If you already see the picture, you’re done.</li>
+      <li>To rank that month’s photos by what’s in them, open PhotoSearcher. Type a subject and a month, like <strong>dog in December</strong>. Check that the month appears under the heading.</li>
+      <li>If the picture is missing, search for the subject alone. A saved copy can have a different date. If you remember the city, try <a href="{{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}">a place instead</a>.</li>
+    </ol>
+    <p>PhotoSearcher searches the photos and videos you allow. Free covers the latest 500 combined by capture date. For <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">older items</a>, indexing the full library takes a one-time purchase. Results depend on your photos.</p>
+  </section>
+  <section class="month-practice" id="practice" data-exercise>
+    <h2>Try the same eight photos</h2>
+    <p>These are AI-generated samples with dates set for this exercise. This page only shows recorded searches. It can’t see your library.</p>
+    <div data-samples>
+      {% for name in page.samples %}
+      <img src="{{ '/assets/demo/month/sample-' | append: forloop.index | append: '.jpg' | relative_url }}" width="306" height="306" alt="{{ name }}" loading="lazy">
+      {% endfor %}
+    </div>
+    {% include save-samples.html count=8 handoff="month-qr" qr_size=147 %}
+    <ol>
+      <li>Save the eight images. In Apple Photos, check that the dog with the ball shows <strong>Dec 16, 2025</strong>. A screenshot would use today’s date.</li>
+      <li>On first launch, choose limited access. <a href="{{ '/support/#sort-by-added' | relative_url }}">Sort by Added</a> if available and select just these eight. Already set up? To change your selection, use <a href="{{ '/support/#picker' | relative_url }}">iPhone Settings</a>.</li>
+      <li>Once indexed, search <strong>dog in December 2026</strong>. Try again without <strong>2026</strong>. Look for the yellow ball.</li>
+    </ol>
+    <p>With just these eight selected you can do the exercise for free. Other photos, or samples saved with different dates, can change the results.</p>
+  </section>
+</article>
+{% include guides.html %}
