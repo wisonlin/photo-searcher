@@ -17,8 +17,8 @@
   screen: similar-closest
   thumbnail: retriever
   alt: Six close matches for the dog portrait, with the ball in the middle of the first row.
-  guide: /guides/find-similar-photos-iphone/#closest
-  action: Compare the closest matches
+  guide: /guides/find-similar-photos-iphone/?ps_from=home_similar#try
+  action: Find the tennis ball in six photos
 - name: Video covers
   summary: Have the photo but can’t find the video? We used a bison photo to find a six-second clip with a similar cover.
   screen_path: /assets/from-still/en-graze.webp
@@ -27,12 +27,12 @@
   guide: /guides/find-video-by-cover-iphone/?ps_from=home_video#watch
   action: Watch the 24-second demo
 - name: Same shoot
-  summary: Open the 30-minute view on the 12:01 a.m. fireworks photo to find the lighthouse two minutes earlier.
+  summary: You took a fireworks photo at 12:01 a.m. Can you find the shot you took two minutes earlier?
   screen: midnight-near
   thumbnail: fireworks
   alt: The 30-minute view includes the lighthouse from December 31 and fireworks from January 1.
-  guide: /guides/find-photos-taken-minutes-apart-iphone/
-  action: See what you shot minutes apart
+  guide: /guides/find-photos-taken-minutes-apart-iphone/?ps_from=home_midnight
+  action: Find the lighthouse at 11:59 p.m.
 - name: Pick photos
   summary: One beach day, 16 photos. Smart Picks suggested nine. We kept the flowers, the coffee and the dog. Which three would you send?
   screen: picks-en-three
