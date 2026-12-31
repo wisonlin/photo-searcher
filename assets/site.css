@@ -40,6 +40,14 @@ h2{font-size:clamp(36px,4.1vw,55px);font-weight:630}
 .query{min-height:46px;font-weight:600;letter-spacing:-.02em;gap:9px;padding:9px 18px;border-radius:40px;background:#fff;box-shadow:0 3px 14px #0f2f3020;font-size:16px;line-height:1.4;text-decoration:none}
 .query svg{color:var(--rust)}
 .explore .download p{text-wrap:balance}
+.download .store-code,.scan-hint{display:none}
+@media screen and (min-width:1080px) and (pointer:fine){
+ .explore .download{max-width:500px;gap:14px;justify-content:space-between}
+ .explore .download a{flex:none}
+ .explore .download p{font-size:13px;text-wrap:pretty}
+ .download .store-code{display:block;flex:none;margin:-12px 0 -16px;border-radius:8px;outline:1px solid var(--line)}
+ .scan-hint{display:block;color:var(--ink);font-weight:600;margin-top:4px}
+}
 .explore .lead{margin:20px 0 24px;text-wrap:pretty}
 .explore .stage{margin-bottom:30px}
 .explore h1{font-size:clamp(45px,5.65vw,76px)}

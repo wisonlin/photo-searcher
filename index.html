@@ -11,7 +11,7 @@ description: Describe a scene, add a place or year, or find photos like one you 
     <p class="eyebrow">On-device photo search for iPhone</p>
     <h1 id="headline">Find the photo<br><em>you remember.</em></h1>
     <p class="lead">Describe a scene, add a place or year, or start with one photo to find others like it in your library.</p>
-    {% include download.html %}
+    {% include download.html scan=true %}
     <div class="choices-list" role="group" aria-label="Explore PhotoSearcher examples">
       {% for example in site.data.examples %}
         {% assign screen = '/assets/screens/' | append: example.screen | append: '.webp' %}
