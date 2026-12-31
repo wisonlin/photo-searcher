@@ -131,7 +131,9 @@ Most of that space goes to the models and data that compare images and interpret
 
 ## Can I search videos?
 
-Yes. Describe the thumbnail you remember. PhotoSearcher compares the cover image on your iPhone. A scene that only appears later in the clip can be missed. [See the 12-second coffee example]({{ '/guides/find-video-by-cover-iphone/' | relative_url }}).
+Yes. Open a photo from the same scene, tap **More Like This**, then use the sliders to choose **Media Type** → **Videos**. PhotoSearcher compares video covers, so it can miss a scene that only appears later. [Watch the 24-second demo]({{ '/guides/find-video-by-cover-iphone/' | relative_url }}).
+
+If you remember the thumbnail, you can also describe it in the search box. [See the 12-second coffee example]({{ '/guides/find-video-by-cover-iphone/#coffee' | relative_url }}).
 
 ## Can I search for words printed in a picture?
 

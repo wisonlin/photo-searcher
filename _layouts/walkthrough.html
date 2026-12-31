@@ -16,6 +16,21 @@ layout: default
     <p>{{ page.lead | escape }}</p>
     {% if page.trial %}<p><a href="#{{ page.trial_anchor | default: 'try-three' | escape }}">{{ page.trial | escape }} ↓</a></p>{% endif %}
   </header>
+  {% if page.walk_video %}
+  {% assign film = page.walk_video | relative_url %}
+  <figure class="walk-steps cover-movie" id="watch">
+    <video controls playsinline muted preload="none" width="540" height="960" poster="{{ film }}.webp"
+           aria-label="Find a video using a photo of a bison in tall grass">
+      <source src="{{ film }}.mp4" type="video/mp4">
+      <track kind="captions" src="{{ film }}.vtt" srclang="en" label="English">
+    </video>
+    <figcaption>
+      <a href="{{ film }}.mp4">Open the 24-second recording</a><br>
+      PhotoSearcher 2.8.12 · iPhone simulator<br>
+      Yellowstone footage · NPS/Neal Herbert
+    </figcaption>
+  </figure>
+  {% else %}
   <div class="walk-steps{% if page.wide %} wide{% endif %}" role="group" aria-label="{{ labels.steps }}">
     {% assign start_step = page.start_step | default: 1 %}
     {% for step in page.steps %}
@@ -32,9 +47,10 @@ layout: default
     {% endfor %}
     <small>PhotoSearcher {{ page.demo_version | default: '2.8.10' }} · {{ labels.device }}<br>{{ page.credit | escape }}</small>
   </div>
+  {% endif %}
   <div class="copy">
     {{ content }}
-    {% include download.html %}
+    {% unless page.walk_video %}{% include download.html %}{% endunless %}
   </div>
 </article>
 {% if page.still_video %}{% include from-still.html %}{% endif %}

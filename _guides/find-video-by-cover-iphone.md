@@ -3,47 +3,41 @@ layout: walkthrough
 still_video: true
 guide: 0.6
 title: How to find an iPhone video by its cover
-description: Describe a video cover, filter iPhone search results to show only videos and play the clip. Try it with three Yellowstone videos and three look-alike photos.
+description: Find a video in your iPhone library using a photo from the same scene. Watch the 24-second demo, then try it with three photos and three short clips.
 thumbnail: latte
 share_image: /assets/yellowstone/mixed.webp
 share_alt: A still photo and an eight-second video appear together in a search for bison in snow.
-trial: Try finding the snowy bison video
-trial_anchor: bison
+trial: Try the six sample files
+trial_anchor: from-still
+walk_video: /assets/from-still/cover
 clip_practice: true
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_cover_web_20261229&mt=8"
-lead: You remember milk swirling into a cup. Was it a photo or a video? Describe what you saw. PhotoSearcher shows photos and video covers together.
-credit: 32 AI-generated photos and a 12-second clip made from a still photo
-steps:
-  - label: Search results
-    file: coffee-search
-    alt: The middle result in the top row shows milk pouring into a cup. The video badge reads 0:12.
-    caption: Look between the barista and the blue cup. The play symbol and 0:12 mark the video.
-  - label: Open video
-    file: coffee-video
-    alt: The coffee video is open with a play button and the capture time below.
-    caption: In the app, tap play to confirm. This sample clip holds the same picture for 12 seconds.
+lead: Found the photo but can’t find the video? Start with the photo. PhotoSearcher looks for videos in your iPhone library with a similar cover.
 ---
-[Have a photo from the same trip? Find the video without typing.](#from-still)
+## Start with a photo
 
-## How to see only videos
+1. Let PhotoSearcher index the photos and videos you allow. Open a photo from the same scene and tap **More Like This**.
+2. Tap the **sliders** at the top right, then choose **Media Type** → **Videos**. On the [iPhone Duo cover screen](#duo), use the side toolbar.
+3. Tap a result with a duration and press play. In our six-file test, five results narrowed to three clips. The first one, **0:06**, showed the bison grazing.
 
-To browse all your videos, open [Apple Photos](https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27) on iPhone and filter your library to **Videos**.
-
-To narrow a search in PhotoSearcher, tap the **sliders**, then **Media Type** → **Videos**. Look at the top right of the results or in the [side toolbar on the iPhone Duo cover screen](#duo). Choose **All Media** to bring the photos back.
-
-## Start with the thumbnail
-
-1. In PhotoSearcher, allow access to the clip or a group of recent photos and videos. Let indexing finish.
-2. Describe the cover. We typed **pouring milk into coffee**. A photo of the barista came up first. The 12-second clip was right beside it.
-3. Look for the **0:12** badge in our example. Choose **Open video** above to see the next screen. In your library, tap any result with a duration and press play.
+{% include download.html %}
 
 ## What if the moment happens halfway through?
 
-Search checks the cover image only. It can miss the milk if the cover shows an empty cup. Try **coffee cup** or look for a still photo you took at the same table. Open that photo, tap the **calendar** to the right of the date, then choose [**± 30 min**]({{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}).
+PhotoSearcher compares the cover image. A trick on a skateboard can be easy to miss if the cover only shows an empty sidewalk. If you took a photo around the same time, open the photo, tap the **calendar** next to the date, then choose [**± 30 min**]({{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}).
+
+## No photo to start from?
+{: #coffee}
+
+Describe the cover in the search box. When we typed **pouring milk into coffee**, [a photo came first and a 0:12 clip came second]({{ '/assets/screens/coffee-search.webp' | relative_url }}). The [playback screen]({{ '/assets/screens/coffee-video.webp' | relative_url }}) shows the cup. This earlier test used PhotoSearcher 2.8.10, 32 AI-generated photos and a clip made from one still image.
+
+To browse every video without searching, filter your library to **Videos** in [Apple Photos](https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27). To bring photos back into PhotoSearcher results, choose **All Media**.
+
+[Try filtering the snowy bison results here](#bison).
 
 ## Remember the street but forgot the date?
 
-Suppose you filmed a skating trick years ago. The cover shows an empty sidewalk. If the video is still in your library, check [which years your index covers]({{ '/guides/search-older-iphone-photos/' | relative_url }}) first. The latest 500 photos and videos you allow are free to search. Older items require a one-time purchase.
+If the clip is years old, check [which years your index covers]({{ '/guides/search-older-iphone-photos/' | relative_url }}) first. The latest 500 photos and videos you allow are free to search. Older items require a one-time purchase.
 
 Try **Search by Address** with the street and city. Check the map pin against the spot where you stood. [Nearby results]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}) use the camera’s saved location, so the video needs GPS data to appear there.
 
