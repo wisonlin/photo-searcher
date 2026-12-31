@@ -34,6 +34,10 @@ The [published English website](https://wisonlin.github.io/photo-searcher/) uses
 
 The date and location guide uses four screens from a six-photo test in PhotoSearcher 2.8.12. Seattle returned five photos at 35 km, two at 1 km and four at 5 km. Searching for May 2024 showed all six, including the pastries without GPS. The AI-generated scenes have simulated dates and coordinates. Keep the four screen names in sync with the radio controls in `assets/seattle/practice.css`. The smaller mobile preview links to the complete screenshot. Keep the original bridge links, anchors and guide campaign.
 
+The optional phone exercise opens at `#seattle-samples`. The JPEGs in `assets/demo/seattle/` have the same image content as six café samples, with simulated May 2024 dates and five example locations. The pastries deliberately have no coordinates. Keep the order in `seattle_samples` and the allowed file group in `assets/sample-photos.js` identical. Rebuilding the images without their metadata breaks the test. Only the six public files go to the share sheet, on a tap. The guide cannot check what a visitor saved.
+
+Keep `/support/#selected-photos` as the general photo access instructions for all exercises. The separate `#more-like-this` answer explains why a single allowed item has no other matches.
+
 ## Local build
 
 Run `bundle install` and `bundle exec jekyll build --baseurl /photo-searcher`. GitHub Pages supplies the repository path in production. The canonical URL is set separately so alternate hosts point to the same public site.

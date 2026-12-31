@@ -71,17 +71,21 @@ In PhotoSearcher, tap **Choose Photo Access** → **Select Photos** on first lau
 
 **Added** changes the order in this picker only. PhotoSearcher still counts your latest 500 allowed photos and videos by capture date. If you’ve already granted limited access, [edit your selection in Settings](#selected-photos).
 
-## Why does More Like This say “No other items in this search”?
+## How do I choose which photos the app can search?
 {: #selected-photos }
 
-The photo you start with doesn’t appear among its own matches. If it’s the only one you’ve allowed, PhotoSearcher has nothing else to compare it with.
+- **First time?** Tap **Choose Photo Access**, then **Select Photos**. [Sort by Added](#sort-by-added) if available, select the pictures you need and confirm.
+- **Already using Limited Access?** Tap the gear in PhotoSearcher, then **Manage Selected Photos**. Keep the ones you want, add any missing photos and confirm.
+- **Photo access is off?** Tap **Open System Settings** in PhotoSearcher. You can also go to iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher** to change access.
 
-1. With **Limited Access**, tap the gear in PhotoSearcher, then **Manage Selected Photos**. If you allowed just one item, you can also add photos from the search results.
-2. Keep the first photo selected. Add the original or other shots you want to compare and confirm. You can also change access in iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**.
-3. Return to **Library** in PhotoSearcher. Tap the gear, then **Search index status** to check progress. If automatic indexing is off, tap **Update search index** in the gear menu.
-4. Once indexing finishes, reopen the reference photo from **Library** and tap **More Like This**.
+In PhotoSearcher, tap the gear, then **Search index status** to check progress. If automatic indexing is off, tap **Update search index** in the gear menu. Even with Pro, the app can only search photos and videos you allow.
 
-You can [practice with two sample photos]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}) without giving the app full access. Pro can only search items you allow.
+## Why does More Like This say “No other items in this search”?
+{: #more-like-this }
+
+The reference photo is left out of its own results. If it’s the only item you’ve allowed, add more photos from the results screen. Keep the first photo selected and add the original or another shot you want to compare. You can also [change your selection in Settings](#selected-photos).
+
+Once indexing finishes, reopen the reference photo from **Library** and tap **More Like This**. You can [practice with two sample photos]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}) without giving the app full access.
 
 ## Why can’t I find an older photo?
 

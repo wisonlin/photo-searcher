@@ -31,6 +31,25 @@
       </ol>
       <p>Distances start at the app’s reference point for the city. Your current location and the city limits don’t affect that circle. The available distances vary by city.</p>
     </details>
+    <details class="place-samples" data-exercise>
+      <summary>Try these six photos on your iPhone</summary>
+      <p id="seattle-samples">These six AI-generated photos are dated <strong>May 2024</strong>. Five have simulated locations in Seattle. The pastries have no location.</p>
+      {% include save-samples.html count=6 hint="seattle-save-hint" %}
+      <div class="shore-trio" data-samples>
+        {% for photo in page.seattle_samples %}
+        <figure>
+          <img src="{{ '/assets/demo/seattle/' | append: photo.file | relative_url }}" width="306" height="306" loading="lazy" alt="{{ photo.alt | escape }}">
+          <figcaption>{{ photo.name }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+      <ol>
+        <li><a href="{{ '/support/#selected-photos' | relative_url }}">Allow just these six photos</a> for a free test. In the picker, <a href="{{ '/support/#sort-by-added' | relative_url }}">sort by Added</a> if available. If you allow more than 500 items, these older photos may fall outside the free selection.</li>
+        <li>Once indexed, search for <strong>Seattle</strong>. Tap the crosshair and choose <strong>1 km</strong>. Look for the wheel and the iced coffee.</li>
+        <li>Clear the city and search for <strong>May 2024</strong>. Can you spot the pastries?</li>
+      </ol>
+      <p>Different results? In Photos, swipe up on a sample to check its date and map. You can remove the six samples after the test.</p>
+    </details>
     {% include download.html %}
   </div>
 </section>

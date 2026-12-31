@@ -25,6 +25,25 @@ place_practice:
     title: All 6 photos, pastries included
     detail: Look at the bottom right. The pastry photo has a date but no GPS location. Searching by month brings it back.
     alt: All six photos taken in May 2024. The pastries at bottom right show only a date.
+seattle_samples:
+  - file: sample-wheel.jpg
+    name: Wheel
+    alt: Ferris wheel by the water
+  - file: sample-coffee.jpg
+    name: Coffee
+    alt: Glass of iced coffee
+  - file: sample-barista.jpg
+    name: Barista
+    alt: Barista making coffee
+  - file: sample-flowers.jpg
+    name: Flowers
+    alt: Bouquet on the café counter
+  - file: sample-sunflowers.jpg
+    name: Sunflowers
+    alt: Yellow sunflowers
+  - file: sample-pastries.jpg
+    name: Pastries
+    alt: Pastries in the bakery
 thumbnail: bridge
 screen: bridge
 alt: A bridge search filtered to San Francisco and 2020 in PhotoSearcher
