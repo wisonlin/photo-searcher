@@ -53,9 +53,9 @@
   </dialog>
 </div>
 {% if ja %}
-<p><a href="{{ page.appstore_link | escape }}">iPhoneで写真を選んでみる ↗</a><br><small>許可した写真と動画のうち最新500件まで無料。それ以前は買い切りです。おすすめの対象は写真のみです。</small></p>
+<p><a href="{{ page.appstore_link | escape }}">iPhoneで写真を選んでみる ↗</a><br><small>許可した写真と動画のうち最新500件まで無料。それ以前は買い切りです。おすすめの対象は写真のみです。<br><a href="#wand">杖のアイコンが見つからないとき</a></small></p>
 {% else %}
-<p><a href="{{ page.appstore_link | escape }}">Try Smart Picks on iPhone ↗</a><br><small>The latest 500 photos and videos you allow are free. One purchase unlocks older items. Smart Picks uses photos only.</small></p>
+<p><a href="{{ page.appstore_link | escape }}">Try Smart Picks on iPhone ↗</a><br><small>The latest 500 photos and videos you allow are free. One purchase unlocks older items. Smart Picks uses photos only.<br><a href="#wand">Can’t see the wand?</a></small></p>
 {% endif %}
 <p data-coast-note>{{ page.coast.first.note }}</p>
 {% if ja %}
