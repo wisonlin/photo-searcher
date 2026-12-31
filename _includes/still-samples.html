@@ -1,0 +1,22 @@
+<details class="still-files">
+  <summary>{% if language == 'ja' %}写真3枚と動画3本で試す{% else %}Try the three photos and three clips{% endif %}</summary>
+  <div data-wildlife-files>
+    {% if language == 'ja' %}
+    <p>6点を「写真」に保存します。PhotoSearcherにはこの6点だけアクセスを許可できます。準備が終わったら、上で選んだ写真を開きます。</p>
+    <button type="button" hidden>6点の共有メニューを開く</button>
+    <p role="status" data-ready="共有メニューで保存するか、下のリンクから1点ずつ保存できます。">写真や動画を1点ずつ開いて、共有メニューから保存できます。</p>
+    {% else %}
+    <p>Save the six files to Photos. You can give PhotoSearcher access to just these six. Once indexing finishes, start with the photo you picked above.</p>
+    <button type="button" hidden>Open share sheet for all six</button>
+    <p role="status" data-ready="Choose the save option in the share sheet, or open the files individually.">Open each file and use the share menu to save it to Photos.</p>
+    {% endif %}
+    {% for scene in site.data.from_still %}
+    <div class="still-pair" data-scene="{{ scene.id }}">
+      <strong>{{ scene[language] }}</strong>
+      <a href="{{ park }}{{ scene.id }}.jpg" aria-label="{{ scene[language] }} · JPG">JPG</a>
+      <a href="{{ park }}{{ scene.id }}.mp4" aria-label="{{ scene[language] }} · MP4 · {{ scene.seconds }}s">MP4 · {{ scene.seconds }}s</a>
+    </div>
+    {% endfor %}
+  </div>
+</details>
+<script defer src="{{ '/assets/press/samples.js' | relative_url }}"></script>

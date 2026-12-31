@@ -33,6 +33,17 @@ html:lang(ja) #from-still h2 {line-height: 1.45; font-size: clamp(22px, 3vw, 36p
 .still-play {grid-row: 3; color: var(--rust); padding: 10px 0; font-weight: 600}
 .still-play span {display: inline-block; font-size: .78em; margin-right: 4px}
 .still-steps {grid-row: 4}
+.still-files {margin: 12px 0; border: 1px solid var(--line); border-radius: 14px; font-size: 16px}
+.still-files summary {cursor: pointer; min-height: 44px; padding: 10px 14px; font-weight: 600}
+.still-files [data-wildlife-files] {padding: 0 12px 12px}
+#from-still .still-files p {font-size: 16px; margin: 0 0 10px}
+#from-still .still-files [role=status] {font-size: 14px; color: var(--muted)}
+.still-files button {min-height: 44px; border: 0; border-radius: 12px; padding: 8px 14px; color: white; background: var(--ink); font: inherit; font-weight: 600; cursor: pointer; margin-bottom: 8px}
+.still-pair {display: grid; grid-template-columns: minmax(0,1fr) auto auto; align-items: center; padding-left: 8px; border-radius: 8px; font-size: 15px}
+.still-pair a {display: grid; align-items: center; min-height: 44px; padding: 0 10px; color: var(--rust)}
+#from-still:has(#still-graze:checked) [data-scene=graze],
+#from-still:has(#still-bison:checked) [data-scene=bison],
+#from-still:has(#still-snow:checked) [data-scene=snow] {background: #e2ede6}
 #from-still h3 {margin: 5px 0}
 #from-still ol {margin-top: 10px}
 #from-still .download {margin: 20px 0}

@@ -1,6 +1,6 @@
 // The six public sample files are the entire payload. No picker or upload.
 (() => {
-  const panel = document.querySelector('#bison-samples .files');
+  const panel = document.querySelector('#bison-samples .files, [data-wildlife-files]');
   if (!panel || !navigator.canShare || !navigator.share || !window.IntersectionObserver) return;
   const base = new URL('../yellowstone/', document.currentScript.src);
   if (base.origin !== location.origin) return;
@@ -35,13 +35,26 @@
         button.disabled = false;
       }
     });
-    hint.textContent = 'Choose the save option in the share sheet, or open the files individually.';
+    hint.textContent = hint.dataset.ready || 'Choose the save option in the share sheet, or open the files individually.';
     button.hidden = false;
+  }
+  const load = () => prepare().catch(() => { /* Individual links still work. */ });
+  const disclosure = panel.closest('details');
+  if (disclosure) {
+    // Don't fetch the clips until the reader asks for the sample set.
+    function onOpen() {
+      if (!disclosure.open) return;
+      disclosure.removeEventListener('toggle', onOpen);
+      load();
+    }
+    disclosure.addEventListener('toggle', onOpen);
+    onOpen();
+    return;
   }
   const observer = new IntersectionObserver(entries => {
     if (!entries.some(e => e.isIntersecting)) return;
     observer.disconnect();
-    prepare().catch(() => { /* Individual links work without the share sheet. */ });
+    load();
   });
   observer.observe(panel);
 })();

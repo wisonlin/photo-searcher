@@ -9,6 +9,7 @@
     ['appnews.com', 'appnews', '20261231'],
     ['appbank.net', 'appbank', '20261231'],
     ['macdailynews.com', 'macdaily', '20270101'],
+    ['creatorandtools.com', 'ctools', '20270101'],
     // The original Spotlight entry also has a separate direct-to-store URL.
     ['applescoop.org', 'scoop_web', '20270101'],
     ['upstartapps.com', 'upstartapps', '20261231'],

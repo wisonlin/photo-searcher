@@ -40,20 +40,22 @@
   <div class="copy still-steps">
     {% if language == 'ja' %}
     <h3>自分のiPhoneで試す</h3>
+    {% include still-samples.html %}
     <ol>
       <li>PhotoSearcherで写真を開き、<a href="{{ shots }}start.webp">「似た写真を探す」</a>をタップします。</li>
       <li>右上のスライダーをタップし、<a href="{{ shots }}filter.webp">「メディアの種類」→「ビデオ」</a>を選びます。</li>
       <li>動画を開いて再生します。検索に使うのはサムネイルだけです。途中の場面は検索できません。</li>
     </ol>
-    <p class="still-note"><a href="{{ '/press/#bison-samples' | relative_url }}" hreflang="en">サンプル写真3枚と動画3本を入手（英語）</a>。各ペアの写真は、元の映像のうち短い動画に含まれない場面から切り出しました。検索順位はライブラリによって変わります。</p>
+    <p class="still-note">写真は同じ映像のうち、各クリップに含まれない場面から切り出しました。検索順位はライブラリによって変わります。<a href="{{ '/press/#bison-samples' | relative_url }}" hreflang="en">同じ素材を言葉で探す例（英語）</a></p>
     {% else %}
     <h3>Try it on your iPhone</h3>
+    {% include still-samples.html %}
     <ol>
       <li>In PhotoSearcher, open a photo and tap <a href="{{ shots }}start.webp">More Like This</a>.</li>
       <li>Tap the sliders at the top right, then <a href="{{ shots }}filter.webp">Media Type → Videos</a>. The same photo stays selected.</li>
       <li>Open a clip and press play. Search checks only the cover. It can miss a scene that happens later.</li>
     </ol>
-    <p class="still-note"><a href="{{ '/press/#bison-samples' | relative_url }}">Get the three photos and three clips</a>. Each photo comes from the same recording as its clip, at a moment outside the clip. These results come from that six-item library. Yours will vary.</p>
+    <p class="still-note">Each photo shows a moment outside the short clip, from the same recording. We searched just these six items. Your results will vary. <a href="{{ '/press/#bison-samples' | relative_url }}">Try the same files with a text search.</a></p>
     {% endif %}
     {% include download.html %}
     <small>{% if language == 'ja' %}映像と写真{% else %}Footage and stills{% endif %} · NPS/Neal Herbert · {% if language == 'ja' %}パブリックドメイン{% else %}Public domain{% endif %}</small>
