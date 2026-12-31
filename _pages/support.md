@@ -133,6 +133,8 @@ Most of that space goes to the models and data that compare images and interpret
 
 Yes. Open a photo from the same scene, tap **More Like This**, then use the sliders to choose **Media Type** → **Videos**. PhotoSearcher compares video covers, so it can miss a scene that only appears later. [Watch the 24-second demo]({{ '/guides/find-video-by-cover-iphone/' | relative_url }}).
 
+If you remember the month, enter it with the year, choose **Videos**, then tap the sliders again and choose **Oldest**. [See which December clip comes first]({{ '/guides/find-iphone-videos-by-month/' | relative_url }}).
+
 If you remember the thumbnail, you can also describe it in the search box. [See the 12-second coffee example]({{ '/guides/find-video-by-cover-iphone/#coffee' | relative_url }}).
 
 ## Can I search for words printed in a picture?

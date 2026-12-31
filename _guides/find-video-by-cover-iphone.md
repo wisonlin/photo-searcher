@@ -26,6 +26,8 @@ lead: Found the photo but can’t find the video? Start with the photo. PhotoSea
 
 PhotoSearcher compares the cover image. A trick on a skateboard can be easy to miss if the cover only shows an empty sidewalk. If you took a photo around the same time, open the photo, tap the **calendar** next to the date, then choose [**± 30 min**]({{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}).
 
+Remember the month instead? [Find the first video you took that month]({{ '/guides/find-iphone-videos-by-month/' | relative_url }}) by sorting the clips from oldest to newest.
+
 ## No photo to start from?
 {: #coffee}
 
