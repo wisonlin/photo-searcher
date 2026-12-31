@@ -5,6 +5,10 @@ description: Four ways to try PhotoSearcher on iPhone. Download full-resolution 
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_press_web_20261231&mt=8"
 share_image: /assets/press/og.jpg
 share_alt: Four PhotoSearcher examples showing a dog search, a travel selection, a wildlife clip and a city search.
+wildlife:
+  - { key: snow, label: Bison in snow, time: "0:08" }
+  - { key: graze, label: Bison grazing, time: "0:06" }
+  - { key: bison, label: Bison herd, time: "0:10" }
 examples:
   - asset: 01-scene
     key: scene
@@ -28,8 +32,8 @@ examples:
     task: Spot the video
     alt: A snowy bison photo beside a similar video with an eight-second duration badge.
     step: Search for “bison in snow”. Look for the eight-second badge or filter by Videos. Search uses the cover image. Play the clip to see what happens next.
-    path: /guides/find-video-by-cover-iphone/#bison
-    action: Try the video filter
+    path: "#bison-samples"
+    action: Get the photos and clips
   - asset: 04-city
     key: place
     label: Place
@@ -77,13 +81,40 @@ examples:
       <a href="{{ '/assets/demo/ball/jump.jpg' | relative_url }}"><img loading="lazy" src="{{ '/assets/demo/ball/jump.jpg' | relative_url }}" alt="Golden retriever jumping for the ball against a blue sky">Open the second photo</a>
     </div>
   </section>
+  <section class="wildlife" id="bison-samples" aria-labelledby="bison-heading">
+    <div>
+      <p class="eyebrow">Yellowstone · Three photos and three clips</p>
+      <h2 id="bison-heading">Which bison moves?</h2>
+      <p>Save the samples to Photos. You can give PhotoSearcher <a href="{{ '/support/#selected-photos' | relative_url }}">access to just these six items</a>. Once indexing finishes, search for <strong>bison in snow</strong>.</p>
+      <p>In our test, a still came first. Tap the sliders, then <strong>Media Type → Videos</strong>. Play the eight-second clip to see the bison push snow aside. Search matches the cover only.</p>
+      <a href="{{ '/guides/find-video-by-cover-iphone/#bison' | relative_url }}">Try it in your browser instead <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="files">
+      {% assign park = '/assets/yellowstone/' | relative_url %}
+      {% for item in page.wildlife %}
+        <div class="pair">
+          <img loading="lazy" width="620" height="349" src="{{ park }}{{ item.key }}-still.webp" alt="">
+          <div>
+            <strong>{{ item.label }}</strong>
+            <a href="{{ park }}{{ item.key }}.jpg">Photo <span class="format">JPG</span><span class="press-sr"> · {{ item.label }}</span></a>
+            <a href="{{ park }}{{ item.key }}.mp4">Video {{ item.time }}<span class="press-sr"> · {{ item.label }}</span></a>
+          </div>
+        </div>
+      {% endfor %}
+      <button type="button" hidden>Open share sheet for all six</button>
+      <p class="file-note" role="status">Open each photo or video and use the share menu to save it to Photos.</p>
+      <p class="file-note">Silent clips and stills from <a href="{{ '/guides/find-video-by-cover-iphone/#bison-sources' | relative_url }}">NPS/Neal Herbert</a> · Public domain</p>
+    </div>
+    {% include download.html %}
+  </section>
+  <script defer src="{{ '/assets/press/samples.js' | relative_url }}"></script>
   <section class="notes" aria-labelledby="review-notes">
     <h2 id="review-notes">Review notes</h2>
     <dl>
       <dt>Availability</dt><dd>iPhone, App Store ID 6450878015. The app interface is available in English, Japanese and Simplified Chinese.</dd>
       <dt>Pricing</dt><dd>Free for the most recent 500 photos and videos combined that you allow, by capture date. A one-time purchase unlocks older items ($1.99 in the US). No subscription.</dd>
       <dt>Photo access</dt><dd>Indexing and visual matching run on the iPhone. iCloud may download items on demand. Some location searches use Apple Maps. <a href="{{ '/privacypolicy/' | relative_url }}">Privacy details</a></dd>
-      <dt>Image sources</dt><dd>Each JPG shows the app in the iPhone simulator at 1206 × 2622 pixels. The beach and travel samples are AI-generated, with example dates and locations. The <a href="{{ '/guides/find-video-by-cover-iphone/#bison' | relative_url }}">wildlife clips</a> are public-domain footage by NPS/Neal Herbert.</dd>
+      <dt>Image sources</dt><dd>The four app screenshots show the iPhone simulator at 1206 × 2622 pixels. The beach and travel samples are AI-generated, with example dates and locations. The <a href="{{ '/guides/find-video-by-cover-iphone/#bison-sources' | relative_url }}">wildlife samples</a> use public-domain footage by NPS/Neal Herbert.</dd>
       <dt>Contact</dt><dd><a href="mailto:{{ site.email_address }}">{{ site.email_address }}</a> &nbsp;·&nbsp; <a href="{{ '/changelog/' | relative_url }}">Version history</a></dd>
     </dl>
   </section>
