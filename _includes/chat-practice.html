@@ -46,6 +46,17 @@
 {% endif %}
 <div class="tram-check">
   <details>
+    {% if spanish %}
+    <summary>¿Solo aparece la captura en PhotoSearcher?</summary>
+    <p>Para este ejemplo, mantén seleccionada la captura del día 21 y añade las dos fotos de la playa del día 14. Con la versión 2.8.12, hazlo desde <strong>Ajustes → Privacidad y seguridad → Fotos → PhotoSearcher</strong> en el iPhone. Vuelve a la app y espera a que termine la indexación.</p>
+    <p>Si buscas una foto tuya y no sabes cuál elegir, prueba con varias de la misma salida. Puedes mantener el acceso limitado. La original tiene que estar entre las fotos que la app puede buscar.</p>
+    {% else %}
+    <summary>Only seeing the screenshot in PhotoSearcher?</summary>
+    <p>For version 2.8.12, open <a href="{{ '/support/#picker' | relative_url }}">iPhone Settings</a> → <strong>Privacy &amp; Security → Photos → PhotoSearcher</strong>. Keep the chat from the 21st selected and add both beach photos from the 14th. Reopen the app and wait for indexing to finish.</p>
+    <p>Trying this with your own photos? If you’re unsure which shot to add, select a few from the same outing. You can keep access limited. The original needs to be among the photos the app can search.</p>
+    {% endif %}
+  </details>
+  <details>
     <summary>{% if spanish %}Ver la respuesta en el iPhone{% else %}Check the answer on the iPhone screens{% endif %}</summary>
     <figure class="tram-proof">
       <a href="{{ '/assets/screens/chat-ball.webp' | relative_url }}">

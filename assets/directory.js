@@ -15,6 +15,7 @@
     ['yourtechmakeover.com', 'ytm', '20270101'],
     ['iphoneography.ca', 'ipcast', '20270101'],
     ['macobserver.com', 'tmo', '20270101'],
+    ['gadgetlistings.com', 'gadget_web', '20270101'],
     // Keep both Spotlight referrals distinct from the submitted App Store URLs.
     ['devscope.love', 'devscope_web', '20270101'],
     ['applescoop.org', 'scoop_web', '20270101'],

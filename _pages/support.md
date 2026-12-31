@@ -78,6 +78,8 @@ On first launch, tap **Choose Photo Access**, then choose limited access or **Se
 - **Already using Limited Access?** Open iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**. Edit the selection and confirm. You can keep access limited.
 - **Photo access is off?** Tap **Open System Settings** in PhotoSearcher. You can also go to iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher** to change access.
 
+**What if I don’t know which photo to allow?** Start with a small group from the trip or event you remember. If you’re using a screenshot as a reference, include it too. A screenshot alone gives the app nothing else to compare it with. You can [try this with three sample images]({{ '/guides/find-original-photo-from-crop-iphone/#try-chat' | relative_url }}) and keep your own pictures private.
+
 In PhotoSearcher, tap the gear, then **Search index status** to check progress. If automatic indexing is off, tap **Update search index** in the gear menu. Even with Pro, the app can only search photos and videos you allow.
 
 ## What if PhotoSearcher closes when I try to add photos?
