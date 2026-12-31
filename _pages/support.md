@@ -21,7 +21,7 @@ If you can copy the image, tap **By Photo**, then the **clipboard icon** beside 
 ## Where did the picture I took in PhotoSearcher go?
 {: #camera-reference }
 
-When you take a picture inside PhotoSearcher, the app uses it for that search without saving it to Photos. If you crop the image and the only photo available for comparison is a weak match, version 2.8.12 shows **No close match**. Check that the original is in Photos and that PhotoSearcher can access it.
+When you take a picture inside PhotoSearcher, the app uses it for that search without saving it to Photos. If you crop the image and the only photo available for comparison is a weak match, PhotoSearcher shows **No close match**. Check that the original is in Photos and that PhotoSearcher can access it.
 
 Here’s how to try it with a book you have nearby.
 
@@ -75,7 +75,7 @@ On first launch, tap **Choose Photo Access**, then choose limited access or **Se
 {: #selected-photos }
 
 - **First time?** Tap **Choose Photo Access**, then choose limited access or **Select Photos**, depending on your iOS version. [Sort by Added](#sort-by-added) if available, select the pictures you need and confirm.
-- **Already using Limited Access?** Open iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**. Edit the selection and confirm. You can keep access limited.
+- **Already using Limited Access?** In PhotoSearcher 2.8.13, open **Settings** → **Manage Selected Photos**. Keep the pictures you still need selected, add the others and confirm. If the library is empty, you can open the picker there too. [Still on 2.8.12?](#picker)
 - **Photo access is off?** Tap **Open System Settings** in PhotoSearcher. You can also go to iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher** to change access.
 
 **What if I don’t know which photo to allow?** Start with a small group from the trip or event you remember. If you’re using a screenshot as a reference, include it too. A screenshot alone gives the app nothing else to compare it with. You can [try this with three sample images]({{ '/guides/find-original-photo-from-crop-iphone/#try-chat' | relative_url }}) and keep your own pictures private.
@@ -85,14 +85,14 @@ In PhotoSearcher, tap the gear, then **Search index status** to check progress. 
 ## What if PhotoSearcher closes when I try to add photos?
 {: #picker }
 
-In version 2.8.12, you can change your selection outside the app. Open iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**. Keep your first photo selected, add the other one and confirm. Then reopen PhotoSearcher and wait for the library count to update.
+[Update PhotoSearcher]({{ page.appstore_link }}) to version 2.8.13 or later. We fixed a crash that could occur when you changed your selection inside the app. You can keep access limited.
 
-This works whether you started from an empty library, a search result or the gear menu. Removing a photo from the selection leaves it in Apple Photos.
+If you’re still on 2.8.12, use iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**. Edit your selection, confirm and reopen PhotoSearcher. Removing an item from your selection leaves it in Apple Photos. It will disappear from PhotoSearcher’s search results.
 
 ## Why does More Like This say “No other items in this search”?
 {: #more-like-this }
 
-The reference photo is left out of its own results. If it’s the only item you’ve allowed, [edit your selection in iPhone Settings](#selected-photos). Keep the first photo selected and add the original or another shot you want to compare.
+The reference photo is left out of its own results. If it’s the only item you’ve allowed, [add another photo in PhotoSearcher](#selected-photos). Keep the first photo selected and add the original or another shot you want to compare.
 
 Once indexing finishes, reopen the reference photo from **Library** and tap **More Like This**. You can [practice with two sample photos]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}) without giving the app full access.
 

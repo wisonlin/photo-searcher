@@ -1,8 +1,12 @@
 ---
 layout: page
 title: What’s new in PhotoSearcher
-description: Choose a day for Smart Picks, add selected photos from Settings and use PhotoSearcher in Japanese.
+description: Update to PhotoSearcher 2.8.13 to change which photos and videos you allow without giving access to your entire library.
 ---
+## Version 2.8.13 · December 31, 2026
+
+Fixed a crash that could occur when you changed your selection with Limited Access. Open **Settings** → **Manage Selected Photos** in PhotoSearcher to [choose which photos and videos to include]({{ '/support/#selected-photos' | relative_url }}). Removing them from the selection keeps them in Apple Photos.
+
 ## Version 2.8.12 · December 31, 2026
 
 - [Choose a recent day in Smart Picks]({{ '/guides/choose-photos-to-share-iphone/#choose-day' | relative_url }}) or tap **All dates** for a wider selection.

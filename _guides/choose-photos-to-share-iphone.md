@@ -104,7 +104,7 @@ We wanted to send three photos from our beach day. The wand opened on December 1
 
 Look for the wand at the top of **Library** once at least two photos appear. One photo and a video won’t bring it up. To try picking three, start with a few different shots from your trip, like a view, a meal and a portrait.
 
-Using Limited Access? In iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**, keep the first photo selected and add the others. You can keep access limited. [Check the search index if a photo is missing]({{ '/support/#selected-photos' | relative_url }}).
+Using Limited Access? In PhotoSearcher 2.8.13, tap **Settings** → **Manage Selected Photos**. Keep the first photo selected and add the others. You can keep access limited. [Check the search index if a photo is missing]({{ '/support/#selected-photos' | relative_url }}).
 
 ## Saving one favorite from each year?
 
