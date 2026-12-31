@@ -94,6 +94,11 @@ The reference photo is left out of its own results. If it’s the only item you�
 
 Once indexing finishes, reopen the reference photo from **Library** and tap **More Like This**. You can [practice with two sample photos]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}) without giving the app full access.
 
+## Why didn’t “last night” find a photo I took after midnight?
+{: #last-night }
+
+In PhotoSearcher, **last night** covers yesterday from 5 p.m. through 11:59 p.m. A photo taken at 12:01 a.m. belongs to today. Try **last 2 days** to browse both dates, or add a subject such as **fireworks last 2 days**. [Compare the two searches]({{ '/guides/find-photos-taken-minutes-apart-iphone/#last-night' | relative_url }}).
+
 ## Why can’t I find an older photo?
 
 Check photo access in iPhone Settings, then open PhotoSearcher settings to check indexing progress. Free search covers the most recent 500 photos and videos you allow, counted together by capture date. If you use iCloud Photos, some items may need to download before indexing can finish.

@@ -59,6 +59,8 @@ You remember crossing a bridge in San Francisco in 2020. You don’t remember th
 
 Try the same pattern with something you shot recently, like **coffee in New York yesterday**. You can also start with **Last weekend** or one of the cities above the keyboard.
 
+Did the party go past midnight? The next morning, try **fireworks last 2 days**. [See what “last night” leaves out]({{ '/guides/find-photos-taken-minutes-apart-iphone/#last-night' | relative_url }}).
+
 If you’ve found one picture from the trip, tap the **calendar** beside its date. Choose **± 30 min** to [see what you took just before or after it]({{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}).
 
 ## When a picture is missing

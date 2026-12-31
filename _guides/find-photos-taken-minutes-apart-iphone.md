@@ -27,6 +27,8 @@ steps:
     alt: The half-hour view shows both the lighthouse from December 31 on the left and pink fireworks from January 1 on the right.
     caption: Tap 00:01 ± 30 min. Both dates appear at the top. The lighthouse is on the left. Tap it and check the time below the photo.
 ---
+Still looking for the fireworks? [Compare two searches for last night’s photos](#last-night).
+
 ## How far back can you go?
 
 You took a photo of your hot chocolate at 11:30 p.m. That’s **31 minutes** before the gold fireworks, just outside the half-hour view.
@@ -39,15 +41,39 @@ The hot chocolate is now just **29 minutes** away. When you have a string of pho
 
 [Watch the 31-second demo]({{ '/watch/before-midnight/' | relative_url }}) to see the first jump. The video uses 2.8.10, which shows only the starting date in the heading. The screens here show both dates in 2.8.12.
 
+## Why didn’t “last night” find the fireworks? {#last-night}
+
+It’s January 1. Your 12:01 a.m. photo counts as today. Try **fireworks last 2 days** in PhotoSearcher to include yesterday and today.
+
+**Last night** covers yesterday from 5 p.m. through 11:59 p.m. In our example, the only pictures left to rank are a lighthouse and a cup of hot chocolate.
+
+<figure class="scope-example" id="compare-nights">
+  <figcaption><strong>Compare the two searches</strong></figcaption>
+  <details>
+    <summary>
+      <span class="scope-narrow">Try “fireworks last night”</span>
+      <span class="scope-restore">Back to “fireworks last 2 days”</span>
+    </summary>
+    <a href="{{ '/assets/screens/after-night.webp' | relative_url }}"><img src="{{ '/assets/screens/after-night.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="The December 31 evening search shows the lighthouse and the hot chocolate. Neither fireworks photo falls in that time range."></a>
+  </details>
+  <a href="{{ '/assets/screens/after-both.webp' | relative_url }}"><img src="{{ '/assets/screens/after-both.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="With December 31 and January 1 included, pink fireworks at 12:04 a.m. come first, followed by the gold fireworks at 12:01 a.m."></a>
+  <div class="scope-links">
+    <a href="#try-midnight">Try the sample photos</a>
+    <a href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
+  </div>
+</figure>
+
+We tried this on January 1, 2027 with six AI-generated photos and example dates on an iPhone simulator. For an older celebration, search by the date you took the photo.
+
 ## Try the midnight example {#try-midnight}
 
 Save these four AI-generated photos to try [PhotoSearcher for iPhone]({{ page.appstore_link }}).
 
 {% include midnight-photos.html handoff="midguide-qr" qr_size=159 %}
 
-Check the capture times in [Recently Saved]({{ '/support/#saved-today' | relative_url }}) in Apple Photos. If all four show today’s date, try two of your own photos taken minutes apart.
+Check the capture times in [Recently Saved]({{ '/support/#saved-today' | relative_url }}) in Apple Photos. These downloads are dated December 31, 2025 and January 1, 2026. If all four show today’s date, try two of your own photos taken minutes apart.
 
-[Allow access to just these four pictures]({{ '/support/#selected-photos' | relative_url }}). If they’re far apart in the iPhone picker, [sort by Added]({{ '/support/#sort-by-added' | relative_url }}). Open the **gold fireworks** and try both views. Can you find the lighthouse first, then all three pictures around it?
+[Allow access to just these four pictures]({{ '/support/#selected-photos' | relative_url }}). If they’re far apart in the iPhone picker, [sort by Added]({{ '/support/#sort-by-added' | relative_url }}). Once indexing finishes, search for **fireworks January 1, 2026**. Open the **gold fireworks** and try both views. Can you find the lighthouse first, then all three pictures around it?
 
 The free search covers your latest 500 allowed photos and videos combined. [Older items]({{ '/guides/search-older-iphone-photos/' | relative_url }}) may need the one-time unlock. If you remember the city and year instead, try [searching by date and place]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).
 
