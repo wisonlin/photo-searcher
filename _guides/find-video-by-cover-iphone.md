@@ -29,7 +29,7 @@ steps:
 
 To browse all your videos, open [Apple Photos](https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27) on iPhone and filter your library to **Videos**.
 
-To narrow a search in PhotoSearcher, tap the **sliders** at the top right of the results, then **Media Type** → **Videos**. Your search stays in place. Choose **All Media** to bring the photos back.
+To narrow a search in PhotoSearcher, tap the **sliders**, then **Media Type** → **Videos**. Look at the top right of the results or in the [side toolbar on the iPhone Duo cover screen](#duo). Choose **All Media** to bring the photos back.
 
 ## Start with the thumbnail
 

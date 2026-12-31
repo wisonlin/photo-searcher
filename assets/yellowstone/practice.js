@@ -5,7 +5,7 @@
   const video = dialog.querySelector('video');
   if (!dialog.showModal || !video.canPlayType('video/mp4')) return;
 
-  document.querySelectorAll('#bison .clip-grid a, #from-still .still-play').forEach(link => {
+  document.querySelectorAll('#bison .clip-grid a, #from-still .still-play, #duo a[data-frame]').forEach(link => {
     link.addEventListener('click', event => {
       if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();

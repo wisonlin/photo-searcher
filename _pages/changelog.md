@@ -76,7 +76,7 @@ If **More Like This** gives you too many photos, tap **Closest** to narrow the l
 
 ## Version 2.7
 
-- Browse photos across the cover and unfolded displays of iPhone Duo. The grid adapts as the available width changes.
+- Browse photos across the cover and unfolded displays of iPhone Duo. [See how to search on the cover screen and play a video on the inner screen in version 2.8.12]({{ '/guides/find-video-by-cover-iphone/#duo' | relative_url }}).
 
 ## Version 2.6
 
