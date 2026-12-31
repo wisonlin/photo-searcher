@@ -43,11 +43,11 @@
 #bison:has(#bison-videos:checked) .phone + .phone {display: block}
 #bison .clip-note, .clip-credit {color: var(--muted); font-size: 14px; line-height: 1.5}
 .clip-credit {grid-column: 1/-1; max-width: 74ch}
-#bison dialog {background: var(--ink); color: white; padding: 0; border: 0; width: min(90vw,760px); border-radius: 16px}
-#bison dialog::backdrop {background: #051513c7}
-#bison dialog form {display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 10px 14px; line-height: 1.3}
-#bison dialog button {font: inherit; background: var(--paper); color: var(--ink); border-radius: 24px; border: none; min-height: 44px; padding: 6px 16px; cursor: pointer}
-#bison video {display: block; width: 100%; height: auto; max-height: 68vh; background: #000}
+dialog.clip-viewer {background: var(--ink); color: white; padding: 0; border: 0; width: min(90vw,760px); border-radius: 16px}
+dialog.clip-viewer::backdrop {background: #051513c7}
+dialog.clip-viewer form {display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 10px 14px; line-height: 1.3}
+dialog.clip-viewer button {font: inherit; background: var(--paper); color: var(--ink); border-radius: 24px; border: none; min-height: 44px; padding: 6px 16px; cursor: pointer}
+.clip-viewer video {display: block; width: 100%; height: auto; max-height: 68vh; background: #000}
 @media(max-width:760px) {
   #bison {grid-template-columns: minmax(0,1fr); padding-top: 18px; gap: 14px}
   #bison .copy > p:not(.clip-note) {font-size: 16px}

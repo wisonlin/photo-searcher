@@ -1,0 +1,62 @@
+{% assign shots = '/assets/from-still/' | append: language | append: '-' | relative_url %}
+{% assign park = '/assets/yellowstone/' | relative_url %}
+<section class="wrap article" id="from-still" aria-labelledby="still-title">
+  <div class="copy still-intro">
+    {% if language == 'ja' %}
+    <span class="eyebrow" lang="en">Yellowstone · PhotoSearcher 2.8.12</span>
+    <h2 id="still-title">写真はある。動画はどこ？</h2>
+    <p>旅先で撮った写真はあるのに、あの動画が見当たらない。写真を手がかりに、iPhoneの中からサムネイルが似ている動画を探せます。</p>
+    <p id="still-prompt">写真を1枚選ぶと、アプリでの検索結果が切り替わります。</p>
+    {% else %}
+    <span class="eyebrow">Yellowstone · PhotoSearcher 2.8.12</span>
+    <h2 id="still-title">I have the photo. Where’s the video?</h2>
+    <p>You took both on the same trip. Start with the photo you found and look for a video in your iPhone library with a similar cover.</p>
+    <p id="still-prompt">Pick a photo to see the results we got in the app.</p>
+    {% endif %}
+  </div>
+  <div class="still-choices" role="group" aria-labelledby="still-prompt">
+    {% for scene in site.data.from_still %}
+    <input type="radio" id="still-{{ scene.id }}" name="scene" aria-controls="found-{{ scene.id }}"{% if forloop.first %} checked{% endif %}>
+    <label for="still-{{ scene.id }}">
+      <img loading="lazy" width="620" height="349" src="{{ park }}{{ scene.id }}-still.webp" alt="">
+      {{ scene[language] }}
+    </label>
+    <div id="found-{{ scene.id }}" class="still-match">
+      <a class="still-play" data-frame="{{ park }}{{ scene.id }}-frame.webp"
+         data-title="{% if language == 'ja' %}{{ scene.ja }} · {{ scene.seconds }}秒{% else %}{{ scene[language] }} · {{ scene.seconds }} seconds{% endif %}" href="{{ park }}{{ scene.id }}.mp4">
+        <span aria-hidden="true">▶</span>
+        {% if language == 'ja' %}最初の候補を再生（{{ scene.seconds }}秒・音声なし）{% else %}Play the first match · {{ scene.seconds }} seconds, silent{% endif %}
+      </a>
+      <figure>
+        <a class="phone" href="{{ shots }}{{ scene.id }}.webp">
+          <img loading="lazy" width="603" height="1311" src="{{ shots }}{{ scene.id }}.webp"
+            alt="{% if language == 'ja' %}「{{ scene.ja }}」の写真で探した結果。動画3本のうち、最初の候補は{{ scene.seconds }}秒。{% else %}{{ scene[language] }}. The {{ scene.seconds }}-second clip appears first among three videos.{% endif %}">
+        </a>
+        <figcaption>{% if language == 'ja' %}iPhoneシミュレータでの検索結果{% else %}Search results on an iPhone simulator{% endif %}</figcaption>
+      </figure>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="copy still-steps">
+    {% if language == 'ja' %}
+    <h3>自分のiPhoneで試す</h3>
+    <ol>
+      <li>PhotoSearcherで写真を開き、<a href="{{ shots }}start.webp">「似た写真を探す」</a>をタップします。</li>
+      <li>右上のスライダーをタップし、<a href="{{ shots }}filter.webp">「メディアの種類」→「ビデオ」</a>を選びます。</li>
+      <li>動画を開いて再生します。検索に使うのはサムネイルだけです。途中の場面は検索できません。</li>
+    </ol>
+    <p class="still-note"><a href="{{ '/press/#bison-samples' | relative_url }}" hreflang="en">サンプル写真3枚と動画3本を入手（英語）</a>。各ペアの写真は、元の映像のうち短い動画に含まれない場面から切り出しました。検索順位はライブラリによって変わります。</p>
+    {% else %}
+    <h3>Try it on your iPhone</h3>
+    <ol>
+      <li>In PhotoSearcher, open a photo and tap <a href="{{ shots }}start.webp">More Like This</a>.</li>
+      <li>Tap the sliders at the top right, then <a href="{{ shots }}filter.webp">Media Type → Videos</a>. The same photo stays selected.</li>
+      <li>Open a clip and press play. Search checks only the cover. It can miss a scene that happens later.</li>
+    </ol>
+    <p class="still-note"><a href="{{ '/press/#bison-samples' | relative_url }}">Get the three photos and three clips</a>. Each photo comes from the same recording as its clip, at a moment outside the clip. These results come from that six-item library. Yours will vary.</p>
+    {% endif %}
+    {% include download.html %}
+    <small>{% if language == 'ja' %}映像と写真{% else %}Footage and stills{% endif %} · NPS/Neal Herbert · {% if language == 'ja' %}パブリックドメイン{% else %}Public domain{% endif %}</small>
+  </div>
+  {% unless page.clip_practice %}{% include clip-player.html %}{% endunless %}
+</section>

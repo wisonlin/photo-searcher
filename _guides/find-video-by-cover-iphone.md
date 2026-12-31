@@ -1,5 +1,6 @@
 ---
 layout: walkthrough
+still_video: true
 guide: 0.6
 title: How to find an iPhone video by its cover
 description: Describe a video cover, filter iPhone search results to show only videos and play the clip. Try it with three Yellowstone videos and three look-alike photos.
@@ -22,6 +23,8 @@ steps:
     alt: The coffee video is open with a play button and the capture time below.
     caption: In the app, tap play to confirm. This sample clip holds the same picture for 12 seconds.
 ---
+[Have a photo from the same trip? Find the video without typing.](#from-still)
+
 ## How to see only videos
 
 To browse all your videos, open [Apple Photos](https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27) on iPhone and filter your library to **Videos**.

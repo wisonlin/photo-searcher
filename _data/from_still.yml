@@ -1,0 +1,12 @@
+- id: graze
+  seconds: 6
+  en: Tall grass
+  ja: 草むら
+- id: bison
+  seconds: 10
+  en: The herd
+  ja: 群れ
+- id: snow
+  seconds: 8
+  en: Snow
+  ja: 雪の中

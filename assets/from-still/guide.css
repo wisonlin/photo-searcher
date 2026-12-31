@@ -1,0 +1,48 @@
+#from-still {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(310px, 38%);
+  gap: 12px;
+  border-top: 1px solid var(--line);
+  padding: 38px 0 56px;
+  align-items: start;
+}
+#from-still .copy, .still-play {grid-column: 1 / 4; width: 100%}
+#from-still h2 {margin: 8px 0 18px; font-size: clamp(29px, 3.3vw, 43px); line-height: 1.1}
+html:lang(ja) #from-still h2 {line-height: 1.45; font-size: clamp(22px, 3vw, 36px)}
+#still-prompt {margin-bottom: 5px; font-weight: 600}
+.still-choices, .still-choices input:checked + label + .still-match {display: contents}
+.still-choices input {position: absolute; width: 1px; height: 1px; clip-path: inset(50%)}
+.still-choices label {
+  grid-row: 2;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  font-size: 15px;
+  text-align: center;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+.still-choices img {display: block; width: 100%; height: auto}
+.still-choices label img {margin-bottom: 5px}
+.still-choices input:checked + label {background: var(--ink); color: #fff; border-color: var(--ink); box-shadow: 0 0 0 2px var(--ink)}
+.still-choices input:focus-visible + label, .still-choices label:hover {outline: 3px solid var(--rust); outline-offset: 3px}
+.still-match {display: none}
+.still-match figure {grid-area: 1 / 4 / 5 / 5; align-self: center; text-align: center}
+.still-match .phone {display: block; --width: min(274px, 91%); margin: auto}
+.still-play {grid-row: 3; color: var(--rust); padding: 10px 0; font-weight: 600}
+.still-play span {display: inline-block; font-size: .78em; margin-right: 4px}
+.still-steps {grid-row: 4}
+#from-still h3 {margin: 5px 0}
+#from-still ol {margin-top: 10px}
+#from-still .download {margin: 20px 0}
+#from-still .still-note, #from-still small, .still-match figcaption {font-size: 15px; color: var(--muted)}
+.still-match figcaption {margin-top: 22px}
+@media (max-width: 800px) {
+  #from-still {grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 580px; gap: 8px; padding: 26px 0 40px}
+  .still-match figure {grid-area: 4 / 1 / 5 / 4; margin-bottom: 14px}
+  .still-match .phone {--width: min(226px, 100%, 27vh)}
+  .still-steps {grid-row: 5}
+  .still-choices label {font-size: 14px}
+  .still-play {font-size: 15px}
+}

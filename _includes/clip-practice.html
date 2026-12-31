@@ -48,9 +48,5 @@
     <a href="https://www.nps.gov/media/video/view.htm?id=FDC8AC8C-155D-451F-6709D7392955B151">Bison Grazing</a> ·
     <a href="https://www.nps.gov/media/video/view.htm?id=FD5CDC9C-155D-451F-67CEF3254947F134">Bison Herd</a>
   </p>
-  <dialog aria-labelledby="clip-title">
-    <form method="dialog"><strong id="clip-title"></strong><button autofocus>Close</button></form>
-    <video controls playsinline muted preload="none" width="960" height="540" aria-labelledby="clip-title"></video>
-  </dialog>
+  {% include clip-player.html %}
 </section>
-<script defer src="{{ park }}practice.js"></script>

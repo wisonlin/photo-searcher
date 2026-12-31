@@ -1,5 +1,6 @@
 ---
 layout: walkthrough
+still_video: true
 lang: ja
 guide: 1.5
 trial: 自分のiPhoneで3枚だけ試す
@@ -22,7 +23,7 @@ steps:
     alt: ボールをくわえた犬の写真は2番目。3段目からはヤシの木やヨットなど、犬が写っていない写真も並んでいる。
     caption: ボールをくわえた犬は上段の中央にいます。3段目からは犬の写っていない写真が続きます。
 ---
-[似ていない写真を隠す](#closest) · [写真が出てこないときの設定](#settings) · [アプリの容量](#size)
+[写真から動画を探す](#from-still) · [似ていない写真を隠す](#closest) · [写真が出てこないときの設定](#settings) · [アプリの容量](#size)
 
 {% include shore-trial-ja.html %}
 

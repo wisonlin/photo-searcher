@@ -1,0 +1,5 @@
+  <dialog class="clip-viewer" aria-labelledby="clip-title">
+    <form method="dialog"><strong id="clip-title"></strong><button autofocus>{% if language == 'ja' %}閉じる{% else %}Close{% endif %}</button></form>
+    <video controls playsinline muted preload="none" width="960" height="540" aria-labelledby="clip-title"></video>
+  </dialog>
+<script defer src="{{ park }}practice.js"></script>
