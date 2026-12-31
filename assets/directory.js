@@ -8,6 +8,7 @@
     ['bestiphoneduo.com', 'bestduo', '20261231'],
     ['appnews.com', 'appnews', '20261231'],
     ['appbank.net', 'appbank', '20261231'],
+    ['upstartapps.com', 'upstartapps', '20261231'],
     ['suzaku.or.jp', 'suzaku', '20261231'],
     ['techtools.cz', 'techtools', '20261221'],
     ['startupbase.io', 'startupbase'],
