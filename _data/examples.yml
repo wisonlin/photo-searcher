@@ -33,10 +33,10 @@
   alt: The 30-minute view includes the lighthouse from December 31 and fireworks from January 1.
   guide: /guides/find-photos-taken-minutes-apart-iphone/
   action: See what you shot minutes apart
-- name: Smart Picks
-  summary: Start with up to nine suggestions from a weekend away. Swap in a favorite and share just three, keeping every original.
-  screen: nine-of-32
+- name: Pick photos
+  summary: One beach day, 16 photos. Smart Picks suggested nine. We kept the flowers, the coffee and the dog. Which three would you send?
+  screen: picks-en-three
   thumbnail: sunset
-  alt: Smart Picks suggests nine shots from 32 travel photos, ready to review before sharing.
-  guide: /guides/choose-photos-to-share-iphone/#pick-three
-  action: Choose three travel photos
+  alt: In Smart Picks for Dec 14, three of 16 photos are checked. The button reads Share 3.
+  guide: /guides/choose-photos-to-share-iphone/?ps_from=home_picks#choose-day
+  action: Pick your own three

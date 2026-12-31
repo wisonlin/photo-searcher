@@ -115,6 +115,11 @@ description: Describe a scene, add a place or year, or find photos like one you 
       summary.textContent = link.dataset.summary;
       guide.href = link.href;
       guide.textContent = link.dataset.action;
+      // Show the new action without scrolling the selected button off screen.
+      const bottom = guide.getBoundingClientRect().bottom;
+      if (bottom > innerHeight && bottom - button.getBoundingClientRect().top + 16 <= innerHeight) {
+        guide.scrollIntoView({block: 'nearest', inline: 'nearest'});
+      }
     });
     link.replaceWith(button);
     return button;
