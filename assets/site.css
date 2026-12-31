@@ -450,4 +450,7 @@ html:lang(ja) .match-date strong{white-space:nowrap}
 .file-pair span{font-size:clamp(14px,4vw,17px);font-variant-numeric:tabular-nums}
 .file-pair input:checked+label span{color:var(--rust);font-weight:700}
 .file-pair small{color:var(--muted);font-size:13px}
-#road-first:checked~label .river-leads,#road-first:not(:checked)~label .road-leads{display:none}
+.test-jpegs{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.test-jpegs a{display:grid;place-items:center;min-height:44px;font-size:clamp(14px,4vw,17px);color:var(--rust);text-decoration:underline}
+#road-first:checked~label .river-leads,#road-first:not(:checked)~label .road-leads,
+#road-first:checked~.river-leads,#river-first:checked~.road-leads{display:none}

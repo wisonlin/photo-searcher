@@ -33,7 +33,7 @@ steps:
 ---
 ## Which photo should go first? {#order}
 
-Tap a photo to give it the first number. This preview changes the names on this page only.
+Tap the photo you want on page one of a trip report. Open either JPEG below to check its number.
 
 <fieldset class="file-pair">
   <legend>Start with the road or the river</legend>
@@ -53,9 +53,17 @@ Tap a photo to give it the first number. This preview changes the names on this 
     <span class="river-leads">Teton-001.jpg</span>
     <small>1600 × 1067 px</small>
   </label>
+  <div class="test-jpegs road-leads">
+    <a href="{{ '/assets/teton/Teton-001.jpg' | relative_url }}" aria-label="Open road JPEG, Teton-001.jpg">Open road JPEG</a>
+    <a href="{{ '/assets/teton/Teton-002.jpg' | relative_url }}" aria-label="Open river JPEG, Teton-002.jpg">Open river JPEG</a>
+  </div>
+  <div class="test-jpegs river-leads">
+    <a href="{{ '/assets/teton/river-first/Teton-002.jpg' | relative_url }}" aria-label="Open road JPEG, Teton-002.jpg">Open road JPEG</a>
+    <a href="{{ '/assets/teton/river-first/Teton-001.jpg' | relative_url }}" aria-label="Open river JPEG, Teton-001.jpg">Open river JPEG</a>
+  </div>
 </fieldset>
 
-The number changes with your selection order. The size follows the shape of the photo. With a 1,600 px limit, the portrait is 1,600 pixels tall and the landscape is 1,600 pixels wide. Smaller photos stay at their original size.
+These are the files we made in PhotoSearcher 2.8.12 on the iPhone simulator. We exported twice, once with the older road photo first and once with the newer river photo first. **Photo 1** in the selection list got **001** both times.
 
 ## Save numbered JPEGs to Files
 
@@ -66,12 +74,12 @@ The number changes with your selection order. The size follows the shape of the 
 
 **Can’t see them in Recents?** That happened in our test. Open **Files** → **Browse** and go to the folder you chose. Sort by **Name** to see the numbers in order.
 
-## Open the files from our test
+## How small were the copies?
 
-We picked the road first in PhotoSearcher 2.8.12 on the iPhone simulator. Open either JPEG to check the exported copy.
+We used a 1,600 px limit. It applies to the longer side. Smaller photos stay at their original size.
 
-- [Teton-001.jpg · Road · 591 KB]({{ '/assets/teton/Teton-001.jpg' | relative_url }}) · original 3648 × 5472 px
-- [Teton-002.jpg · River · 699 KB]({{ '/assets/teton/Teton-002.jpg' | relative_url }}) · original 3504 × 2336 px
+- **Road** went from 3648 × 5472 to 1067 × 1600 px (591 KB).
+- **River** went from 3504 × 2336 to 1600 × 1067 px (699 KB).
 
 Both originals stayed in Apple Photos at their original dimensions. Keep them for full resolution and camera details. File sizes vary, even with the same pixel limit.
 
@@ -79,6 +87,6 @@ Photos courtesy of the National Park Service via Wikimedia Commons. [Teton Park 
 
 ## Try two photos of your own
 
-Choose two recent photos and select the newer one last. Did the older photo get 001? [Tell the developers where you got stuck](mailto:{{ site.email_address }}?subject=PhotoSearcher%20numbered%20copies). A few words are enough. Keep your pictures and filenames private.
+Pick two recent photos, starting with the one you want first. Could you tell which one would get 001 before tapping **Generate copies**? [Tell the developers what you saw](mailto:{{ site.email_address }}?subject=PhotoSearcher%20numbered%20copies). A few words are enough. Keep your pictures and filenames private.
 
 Still choosing what to send? [Compare similar shots and pick your favorites]({{ '/guides/choose-photos-to-share-iphone/#compare-shots' | relative_url }}).
