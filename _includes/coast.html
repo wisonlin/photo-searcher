@@ -30,16 +30,18 @@
     <button type="button" data-example-picks>{% if ja %}選んだ例{% else %}Show our 3{% endif %}</button>
     <button type="button" data-reset-picks>{% if ja %}リセット{% else %}Reset{% endif %}</button>
   </div>
-  <small data-trio-hint hidden>{% if ja %}3枚を選ぶと、その組み合わせのリンクをコピーできます。{% else %}Keep three to get a link you can open on your iPhone.{% endif %}</small>
+  <small data-trio-hint hidden></small>
   <div class="coast-trio" hidden>
     <div class="coast-row">
       <strong>{% if ja %}選んだ3枚{% else %}Your three photos{% endif %}</strong>
-      <button type="button" data-copy-trio>{% if ja %}リンクをコピー{% else %}Copy link to these 3{% endif %}</button>
+      <button type="button" data-copy-trio>{% if ja %}この3枚のリンクをコピー{% else %}Copy link to these 3{% endif %}</button>
     </div>
-    <div class="coast-strip"></div>
+    <div class="coast-preview">
+      <div class="coast-strip"></div>
+      <p>{% if ja %}長押しで1枚ずつ保存できます。{% else %}Touch and hold a photo to save it on iPhone.{% endif %}</p>
+    </div>
     <span role="status"></span>
     <input type="text" readonly hidden aria-label="{% if ja %}選んだ3枚のリンク{% else %}Link to your three sample photos{% endif %}">
-    <p>{% if ja %}同じ3枚を選んだ状態で開くリンクです。iPhoneに保存するには、上の写真を1枚ずつ長押ししてください。{% else %}The link opens this set with your three picks checked. To save them on iPhone, touch and hold each preview above.{% endif %}</p>
   </div>
   <dialog aria-labelledby="change-title">
     <strong id="change-title">{% if ja %}今の選択をやり直しますか？{% else %}Replace your picks?{% endif %}</strong>

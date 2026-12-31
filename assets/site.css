@@ -380,7 +380,12 @@ html:lang(ja) .get{white-space:nowrap}
 .coast-trio{margin-top:16px;border-block:1px solid var(--line);padding:10px 0 14px}
 .coast [data-trio-hint]:not([hidden]){display:block;margin-top:10px;color:var(--muted);font-size:15px}
 .coast-trio .coast-row button{color:var(--rust);border:none;padding:0;text-decoration:underline;text-underline-offset:3px}
-.coast-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0 10px}
+.coast-preview{display:grid;grid-template-columns:3fr 2fr;align-items:center;gap:12px;margin-top:4px}
+.coast-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+@media(max-width:360px){
+ .coast-preview{grid-template-columns:1fr;gap:6px}
+ .coast-strip{max-width:220px}
+}
 .coast-strip img{width:100%;height:auto;border-radius:10%;display:block}
 .coast-trio span,.copy .coast-trio p{font-size:15px;line-height:1.42;color:var(--muted);margin:0}
 .coast-trio span:not(:empty){display:block;color:var(--ink);font-weight:600;margin:6px 0}

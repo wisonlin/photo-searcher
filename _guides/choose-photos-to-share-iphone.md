@@ -76,7 +76,7 @@ steps:
 
 ## Pick three photos {#choose-day}
 
-<p id="pick-three">Uncheck six. Keep a place, an action and a detail. Nothing is sent.</p>
+<p id="pick-three">Tap the six photos you’d leave out. Nothing is sent.</p>
 
 {% include coast.html %}
 

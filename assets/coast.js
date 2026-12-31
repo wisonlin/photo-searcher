@@ -15,7 +15,16 @@
     fallback.value = '';
     selectedURL = null;
     trio.hidden = picks.length !== 3;
-    sample.querySelector('[data-trio-hint]').hidden = !trio.hidden;
+    const hint = sample.querySelector('[data-trio-hint]');
+    const extra = picks.length - 3;
+    hint.hidden = !trio.hidden;
+    if (extra > 0) {
+      hint.textContent = ja ? 'あと' + extra + '枚のチェックを外すと、3枚になります。'
+        : 'Uncheck ' + extra + ' more to keep three.';
+    } else if (extra < 0) {
+      hint.textContent = ja ? 'あと' + (-extra) + '枚選ぶと、3枚になります。'
+        : 'Choose ' + (-extra) + ' more to make three.';
+    }
     const strip = trio.querySelector('.coast-strip');
     strip.replaceChildren();
     if (trio.hidden) return;
