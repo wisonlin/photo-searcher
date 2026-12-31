@@ -1,21 +1,44 @@
-<section id="guides" class="wrap guides">
-  <p class="eyebrow">PhotoSearcher guides</p>
-  <h2>{% if page.guide %}Keep exploring{% else %}What do you remember?{% endif %}</h2>
-  <div class="guide-list">
-    {% assign guides = site.guides | sort: "guide" %}
-    {% for item in guides %}{% unless item.retired or item.guide_variant or page.url == item.url %}
-      <a href="{{ item.url | relative_url }}"{% if item.lang %} lang="{{ item.lang }}" hreflang="{{ item.lang }}"{% endif %}>
-        <img src="{{ '/assets/photos/' | append: item.thumbnail | append: '.webp' | relative_url }}" width="72" height="72" loading="lazy" alt="">
-        <span>{{ item.title | escape }}</span><span aria-hidden="true">↗</span>
-      </a>
-    {% endunless %}{% endfor %}
-  </div>
-  {% if page.url == '/' %}
-  <nav class="shore-languages" aria-label="More languages for the similar photo guide">
-    <span>Find similar photos</span>
-    {% for item in guides %}{% if item.guide_variant %}
-    <a href="{{ item.url | relative_url }}" lang="{{ item.lang }}" hreflang="{{ item.lang }}">{{ item.shore_language }}</a>
-    {% endif %}{% endfor %}
+{% assign available = site.guides | where_exp: "item", "item.retired != true" | where_exp: "item", "item.url != page.url" %}
+{% assign listed = site.data.guide_topics | map: "items" | join: "|" | split: "|" %}
+{% capture extra %}
+  {% for item in available %}
+    {% unless listed contains item.slug %}{% include guide-link.html %}{% endunless %}
+  {% endfor %}
+{% endcapture %}
+{% assign extra = extra | strip %}
+<section id="guides" class="wrap guides" aria-labelledby="guides-title">
+  <h2 id="guides-title">{% if page.guide %}More guides{% else %}PhotoSearcher guides{% endif %}</h2>
+  <nav class="guide-topics" aria-label="Guide topics">
+    {% for topic in site.data.guide_topics %}
+      {% assign matches = available | where_exp: "item", "topic.items contains item.slug" %}
+      {% if matches.size > 0 %}<a href="#{{ topic.id }}">{{ topic.label | escape }}</a>{% endif %}
+    {% endfor %}
+    {% if extra != empty %}<a href="#guide-other">More</a>{% endif %}
   </nav>
+  {% for topic in site.data.guide_topics %}
+    {% assign matches = available | where_exp: "item", "topic.items contains item.slug" %}
+    {% if matches.size > 0 %}
+    <section id="{{ topic.id }}" class="guide-group" aria-labelledby="{{ topic.id }}-title">
+      <div class="guide-heading">
+        <h3 id="{{ topic.id }}-title">{{ topic.title | escape }}</h3>
+        <a href="#guides">Topics <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="guide-list">
+        {% for slug in topic.items %}
+          {% assign item = matches | where: "slug", slug | first %}
+          {% if item %}{% include guide-link.html %}{% endif %}
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  {% endfor %}
+  {% if extra != empty %}
+    <section id="guide-other" class="guide-group" aria-labelledby="guide-other-title">
+      <div class="guide-heading">
+        <h3 id="guide-other-title">Other guides</h3>
+        <a href="#guides">Topics <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="guide-list">{{ extra }}</div>
+    </section>
   {% endif %}
 </section>

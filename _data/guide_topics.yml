@@ -1,0 +1,51 @@
+- id: guide-dates
+  label: Date or time
+  title: Search by date or time
+  items:
+    - iphone-photos-by-date-and-location
+    - iphone-photos-by-month
+    - find-photos-taken-minutes-apart-iphone
+- id: guide-places
+  label: Place or scene
+  title: Start with a place or a scene
+  items:
+    - find-job-photos-by-address
+    - iphone-photos-near-an-address
+    - search-camera-roll-with-ai
+- id: guide-images
+  label: Photo or crop
+  title: Start with a photo or screenshot
+  items:
+    - find-similar-photos-iphone
+    - find-original-photo-from-crop-iphone
+    - search-iphone-photos-with-copied-image
+- id: guide-videos
+  label: Videos
+  title: Find a video
+  items:
+    - find-video-by-cover-iphone
+    - find-iphone-videos-by-month
+    - find-iphone-video-without-location
+- id: guide-share
+  label: Pick & share
+  title: Choose photos and export copies
+  items:
+    - choose-photos-to-share-iphone
+    - batch-resize-iphone-photos
+- id: guide-access
+  label: Access & privacy
+  title: Check what the app can search
+  items:
+    - private-photo-search-iphone
+    - search-older-iphone-photos
+- id: guide-languages
+  label: Languages
+  title: Guides in other languages
+  items:
+    - iphone-photo-search-ja
+    - choose-photos-to-share-iphone-ja
+    - midnight-iphone-ja
+    - buscar-foto-original-captura-iphone
+    - recherche-photo-iphone
+    - aehnliche-fotos-iphone
+    - hitta-liknande-bilder-iphone
