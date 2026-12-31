@@ -2,9 +2,9 @@
 (() => {
   // Each include prepares its own files, even when two exercises share a guide.
   const scope = document.currentScript.closest('[data-exercise]') || document;
-  const panel = scope.querySelector('.sample-save');
+  const panel = scope.querySelector('.sample-save:not([data-copy-chat])');
   const pictures = scope.querySelectorAll('[data-samples] img');
-  if (!panel || !navigator.share || !navigator.canShare) return;
+  if (!panel) return;
   const base = new URL('demo/', document.currentScript.src);
   const groups = [
     ['tram-crop.jpg', 'tram-street.jpg'],
@@ -31,9 +31,49 @@
     return new File([image], url.pathname.split('/').pop(), { type });
   }
 
+  // Copy only the published mock chat. Safari needs a PNG and the write
+  // has to run inside the tap. Prepare locally without reading the clipboard.
+  async function prepareCopy(control, file) {
+    const image = await createImageBitmap(file);
+    const canvas = document.createElement('canvas');
+    canvas.width = image.width;
+    canvas.height = image.height;
+    try {
+      canvas.getContext('2d').drawImage(image, 0, 0);
+    } finally {
+      image.close();
+    }
+    const png = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
+    if (!png || png.type !== 'image/png') return;
+    const button = control.querySelector('button');
+    const hint = control.querySelector('[role="status"]');
+    button.addEventListener('click', async () => {
+      if (button.disabled) return;
+      button.disabled = true;
+      try {
+        await navigator.clipboard.write([new ClipboardItem({ 'image/png': png })]);
+        hint.textContent = 'Copied. In PhotoSearcher, tap By Photo, then the clipboard.';
+      } catch {
+        hint.textContent = panel.hidden
+          ? 'Couldn’t copy directly. Touch and hold the picture and choose Copy.'
+          : 'Couldn’t copy directly. Try the share sheet below.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+    panel.querySelector('button').textContent = 'Or use the share sheet';
+    control.hidden = false;
+  }
+
   async function enable() {
+    const direct = matched.length === 1 && matched[0] === 'ball/message.jpg' &&
+      window.isSecureContext && window.ClipboardItem && navigator.clipboard?.write &&
+      scope.querySelector('[data-copy-chat]');
+    const share = navigator.share && navigator.canShare;
+    if (!direct && !share) return;
     const files = await Promise.all(matched.map(prepare));
-    if (!navigator.canShare({ files })) return;
+    if (direct) prepareCopy(direct, files[0]).catch(() => { direct.hidden = true; });
+    if (!share || !navigator.canShare({ files })) return;
     const button = panel.querySelector('button');
     const hint = panel.querySelector('[role="status"]');
     const original = Array.from(hint.childNodes);

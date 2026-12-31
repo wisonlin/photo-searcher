@@ -56,21 +56,31 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
       </div>
       <p>Browsing by date? Look under <strong>December 14, 2026</strong>. Both photos kept that date when we saved them from Safari.</p>
       <p>Open PhotoSearcher. On first use, choose limited access, select both beach photos and wait for <strong>2 items indexed</strong>. Already using the app? Check that both pictures appear in its library.</p>
+      <div class="tram-check">
+        <details>
+          <summary>Still seeing 0 items indexed?</summary>
+          <p>If your iPhone asks again, tap <strong>Select More Photos</strong>. Otherwise, <a href="{{ '/support/#selected-photos' | relative_url }}">check your selection in Settings</a>. Look for a checkmark on each beach photo, then confirm. You can keep access limited to those two pictures.</p>
+        </details>
+      </div>
     </section>
 
     <section id="copy" data-exercise aria-labelledby="copy-one">
       <h2 id="copy-one">Now copy the chat image</h2>
-      <p>Return here in Safari. Use the share sheet to <strong>Copy</strong> the mock chat. You can leave it out of Photos.</p>
+      <p>Come back to this page in Safari on your iPhone. Copy the mock chat below without saving it to Photos.</p>
       <div class="copy-chat">
         <div data-samples>
           <img src="{{ '/assets/demo/ball/message.jpg' | relative_url }}" width="600" height="1060" alt="A mock chat asking for the full photo of the dog with the ball.">
         </div>
         <div>
-          <div class="sample-save" data-error="The share sheet couldn’t open. Try copying the picture directly." hidden>
+          <div class="sample-save" data-copy-chat hidden>
+            <button type="button" aria-describedby="direct-copy-hint">Copy chat image</button>
+            <p id="direct-copy-hint" role="status">This replaces what’s on your clipboard.</p>
+          </div>
+          <div class="sample-save" data-error="The share sheet couldn’t open. Touch and hold the picture and choose Copy." hidden>
             <button type="button" aria-describedby="chat-copy-hint">Open the chat image</button>
             <p id="chat-copy-hint" role="status">Choose <strong>Copy</strong> in the share sheet.</p>
           </div>
-          <p class="save-individually">If you don’t see the button, touch and hold the picture and look for <strong>Copy</strong>.</p>
+          <p class="save-individually">Touch and hold the picture and choose <strong>Copy</strong>.</p>
         </div>
       </div>
       <script defer src="{{ '/assets/sample-photos.js' | relative_url }}"></script>

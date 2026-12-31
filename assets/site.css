@@ -258,6 +258,8 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 .paste-guide .tram-pair{grid-template-columns:1fr 1fr;max-width:480px}
 .paste-guide .copy-chat{display:grid;grid-template-columns:min(34%,160px) minmax(0,1fr);align-items:center;gap:5%;margin:22px 0}
 .copy-chat img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+.copy-chat [data-copy-chat]:not([hidden])+.sample-save{margin-top:12px}
+.copy-chat [data-copy-chat]:not([hidden])+.sample-save button{padding:6px 0;min-height:44px;background:none;color:var(--rust);font-size:16px;text-decoration:underline;text-underline-offset:3px}
 .paste-guide .copy-chat .sample-save:not([hidden])+.save-individually{display:none}
 .paste-guide section{scroll-margin-top:24px}
 .tram-desktop{display:none}
