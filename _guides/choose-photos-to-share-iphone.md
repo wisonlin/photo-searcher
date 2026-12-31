@@ -76,7 +76,7 @@ steps:
 
 ## Pick three photos {#choose-day}
 
-<p id="pick-three">Tap the six photos you’d leave out. Nothing is sent.</p>
+<p id="pick-three">Tap a photo to leave it out. Tap again to bring it back. You’re choosing from samples here, so your library stays untouched.</p>
 
 {% include coast.html %}
 

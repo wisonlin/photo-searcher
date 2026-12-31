@@ -381,6 +381,8 @@ html:lang(ja) .get{white-space:nowrap}
 .coast [data-trio-hint]:not([hidden]){display:block;margin-top:10px;color:var(--muted);font-size:15px}
 .coast-trio .coast-row button{color:var(--rust);border:none;padding:0;text-decoration:underline;text-underline-offset:3px}
 .coast-preview{display:grid;grid-template-columns:3fr 2fr;align-items:center;gap:12px;margin-top:4px}
+.coast-preview [data-save-three] button{font:inherit;font-size:15px;font-weight:650;color:var(--rust);line-height:1.25;text-align:left;text-decoration:underline;text-underline-offset:3px;border:0;padding:5px 0;background:none;cursor:pointer;min-height:44px}
+.coast-preview [data-save-three] button:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
 .coast-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
 @media(max-width:360px){
  .coast-preview{grid-template-columns:1fr;gap:6px}

@@ -29,15 +29,15 @@ steps:
 ---
 Still looking for the fireworks? [Compare two searches for last night’s photos](#last-night).
 
-## How far back can you go?
+## What if the photo was 31 minutes earlier? {#how-far-back-can-you-go}
 
-You took a photo of your hot chocolate at 11:30 p.m. That’s **31 minutes** before the gold fireworks, just outside the half-hour view.
+Start with the **12:01 a.m. fireworks** in PhotoSearcher. Tap the calendar, then **00:01 ± 30 min**. The lighthouse at 11:59 p.m. appears, but the hot chocolate at 11:30 p.m. misses the window by one minute.
 
-Open the lighthouse photo. Tap the calendar (**View That Day** in VoiceOver) again, then **23:59 ± 30 min**.
+Open the **lighthouse**. Tap the calendar (**View That Day** in VoiceOver) again, then **23:59 ± 30 min**. Now the hot chocolate is just 29 minutes away. Try the switch below.
 
 {% include midnight-window.html %}
 
-The hot chocolate is now just **29 minutes** away. When you have a string of photos from the same outing, you can keep going this way. The time window starts from the photo you open.
+The window moves with the photo you open. On a longer night out, you can use another shot to go further back. The pictures need to be in the part of your library PhotoSearcher can search.
 
 [Watch the 31-second demo]({{ '/watch/before-midnight/' | relative_url }}) to see the first jump. The video uses 2.8.10, which shows only the starting date in the heading. The screens here show both dates in 2.8.12.
 

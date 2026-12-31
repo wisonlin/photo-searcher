@@ -38,7 +38,11 @@
     </div>
     <div class="coast-preview">
       <div class="coast-strip"></div>
-      <p>{% if ja %}長押しで1枚ずつ保存できます。{% else %}Touch and hold a photo to save it on iPhone.{% endif %}</p>
+      <p data-save-one>{% if ja %}長押しで1枚ずつ保存できます。{% else %}Touch and hold a photo to save it on iPhone.{% endif %}</p>
+      <div data-save-three hidden>
+        <button type="button" aria-describedby="save-three-hint">{% if ja %}3枚の共有メニューを開く{% else %}Share 3 samples…{% endif %}</button>
+        <p id="save-three-hint">{% if ja %}iPhoneでは「3枚の画像を保存」を選べます。{% else %}On iPhone, choose Save 3 Images.{% endif %}</p>
+      </div>
     </div>
     <span role="status"></span>
     <input type="text" readonly hidden aria-label="{% if ja %}選んだ3枚のリンク{% else %}Link to your three sample photos{% endif %}">

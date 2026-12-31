@@ -8,8 +8,49 @@
   const fallback = trio?.querySelector('input');
   let selectedURL;
 
+  // Use the original JPEGs from the static exercise, never the incoming URL.
+  const demo = new URL('demo/', document.currentScript.src);
+  const saveOne = trio?.querySelector('[data-save-one]');
+  const saveThree = trio?.querySelector('[data-save-three]');
+  const share = saveThree?.querySelector('button');
+  let ready;
+  async function prepareTrio(picks, url) {
+    if (!share || !navigator.share || !navigator.canShare || demo.origin !== location.origin) return;
+    const urls = picks.map(item => item.nextElementSibling.src);
+    if (new Set(urls).size !== 3 || !urls.every(src =>
+      src.startsWith(demo.href) && /^(coast|shore)\/(beach|cafe)-\d{2}\.jpg$/.test(src.slice(demo.href.length)))) return;
+    const files = await Promise.all(urls.map(async src => {
+      const res = await fetch(src, { mode: 'same-origin', cache: 'force-cache', redirect: 'error' });
+      const image = await res.blob();
+      if (!res.ok || !image.size || image.type !== 'image/jpeg') throw new Error('Invalid sample');
+      return new File([image], src.split('/').pop(), { type: image.type });
+    }));
+    if (selectedURL !== url || !navigator.canShare({ files })) return;
+    ready = files;
+    saveThree.hidden = false;
+    saveOne.hidden = true;
+  }
+  share?.addEventListener('click', async () => {
+    if (!ready || share.disabled) return;
+    const files = ready;
+    share.disabled = true;
+    try {
+      await navigator.share({ files });
+    } catch (error) {
+      if (ready === files && error.name !== 'AbortError') {
+        saveThree.hidden = true;
+        saveOne.hidden = false;
+      }
+    } finally {
+      share.disabled = false;
+    }
+  });
+
   function showTrio(picks) {
     if (!trio) return;
+    ready = null;
+    if (saveThree) saveThree.hidden = true;
+    if (saveOne) saveOne.hidden = false;
     status.textContent = '';
     fallback.hidden = true;
     fallback.value = '';
@@ -41,6 +82,8 @@
       preview.alt = item.getAttribute('aria-label');
       strip.append(preview);
     }
+    // Preparing files can fail offline. Individual long-press saving still works.
+    prepareTrio(picks, selectedURL).catch(() => {});
   }
 
   trio?.querySelector('[data-copy-trio]').addEventListener('click', async () => {
