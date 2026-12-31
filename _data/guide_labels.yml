@@ -1,4 +1,5 @@
 en:
+  languages: Read this guide in another language
   skip: Skip to content
   main: Main
   guides: Guides
@@ -23,6 +24,7 @@ es:
   steps: Elige un paso de la demostración
   device: Simulador de iPhone
 ja:
+  languages: 他の言語で読む
   skip: 本文へ移動
   main: メインメニュー
   guides: ガイド
@@ -34,3 +36,25 @@ ja:
   contact: お問い合わせ
   steps: 画面を選んで操作を確認
   device: iPhoneシミュレータ
+de:
+  skip: Zum Inhalt
+  main: Hauptmenü
+  guides: Anleitungen (EN)
+  support: Hilfe
+  get: App Store
+  more: Weitere Links
+  news: Neuigkeiten
+  privacy: Datenschutz
+  contact: Kontakt
+  languages: Anleitung in anderen Sprachen
+sv:
+  skip: Till innehållet
+  main: Huvudmeny
+  guides: Guider (EN)
+  support: Hjälp
+  get: App Store
+  more: Fler länkar
+  news: Nyheter
+  privacy: Integritet
+  contact: Kontakt
+  languages: Läs guiden på andra språk

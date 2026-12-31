@@ -3,11 +3,19 @@
   <h2>{% if page.guide %}Keep exploring{% else %}What do you remember?{% endif %}</h2>
   <div class="guide-list">
     {% assign guides = site.guides | sort: "guide" %}
-    {% for item in guides %}{% unless item.retired or page.url == item.url %}
+    {% for item in guides %}{% unless item.retired or item.guide_variant or page.url == item.url %}
       <a href="{{ item.url | relative_url }}"{% if item.lang %} lang="{{ item.lang }}" hreflang="{{ item.lang }}"{% endif %}>
         <img src="{{ '/assets/photos/' | append: item.thumbnail | append: '.webp' | relative_url }}" width="72" height="72" loading="lazy" alt="">
         <span>{{ item.title | escape }}</span><span aria-hidden="true">↗</span>
       </a>
     {% endunless %}{% endfor %}
   </div>
+  {% if page.url == '/' %}
+  <nav class="shore-languages" aria-label="More languages for the similar photo guide">
+    <span>Find similar photos</span>
+    {% for item in guides %}{% if item.guide_variant %}
+    <a href="{{ item.url | relative_url }}" lang="{{ item.lang }}" hreflang="{{ item.lang }}">{{ item.shore_language }}</a>
+    {% endif %}{% endfor %}
+  </nav>
+  {% endif %}
 </section>

@@ -1,0 +1,35 @@
+<figcaption id="match-task" data-task="{{ page.task | escape }}">{{ page.fallback | escape }}</figcaption>
+<div class="match-tiles" role="group" aria-labelledby="match-task">
+  {% for match in site.data.shore.matches %}
+  {% assign hint = page.hints[match.file] %}
+  <a href="{{ '/assets/demo/shore/' | append: match.file | append: '.jpg' | relative_url }}" data-hint="{{ hint[1] | default: match.hint | escape }}"{% if match.found %} data-found{% endif %}>
+    <img src="{{ '/assets/demo/shore/' | append: match.file | append: '.jpg' | relative_url }}" width="306" height="306" alt="{{ hint[0] | default: match.alt | escape }}">
+  </a>
+  {% endfor %}
+</div>
+<p class="match-answer" role="status" aria-atomic="true" data-initial="{{ page.initial | escape }}">{{ page.solution | escape }}</p>
+<script>
+(() => {
+  // Replay one recorded result set. The page never reads a visitor's photos.
+  const task = document.querySelector('#match-task');
+  const answer = document.querySelector('.match-answer');
+  const tiles = document.querySelector('.match-tiles');
+  const choices = Array.from(tiles.querySelectorAll('a'), link => {
+    const choice = document.createElement('button');
+    choice.type = 'button';
+    choice.setAttribute('aria-pressed', 'false');
+    choice.append(link.querySelector('img'));
+    choice.addEventListener('click', () => {
+      choices.forEach(item => item.setAttribute('aria-pressed', String(item === choice)));
+      const found = link.hasAttribute('data-found');
+      choice.classList.toggle('found', found);
+      answer.classList.toggle('found', found);
+      answer.textContent = link.dataset.hint;
+    });
+    link.replaceWith(choice);
+    return choice;
+  });
+  task.textContent = task.dataset.task;
+  answer.textContent = answer.dataset.initial;
+})();
+</script>

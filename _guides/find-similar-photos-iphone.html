@@ -7,27 +7,11 @@ thumbnail: retriever
 share_image: /assets/demo/dog-results.jpg
 share_alt: Six dog photos returned by PhotoSearcher in a sample library, including the shot with the tennis ball
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_similar_web_20261221&mt=8"
-# In order from the 16-photo beach run in PhotoSearcher 2.8.10.
-matches:
-  - file: beach-13
-    alt: The retriever splashing through the waves
-    hint: Close! Look for a yellow ball between the dog's teeth.
-  - file: beach-03
-    alt: The retriever running with a yellow tennis ball
-    found: true
-    hint: Found it! The photo with the ball was the second match.
-  - file: beach-10
-    alt: The retriever looking out to sea
-    hint: Right beach. Look for the dog running toward you.
-  - file: beach-05
-    alt: The retriever sitting in the garden
-    hint: Same red bandana. Look for the dog on the wet sand.
-  - file: beach-15
-    alt: A puppy in a red bandana sitting on grass
-    hint: This one is a puppy. Try a photo taken by the water.
-  - file: beach-08
-    alt: The retriever sleeping on a white bed
-    hint: Fast asleep. Look for the dog running on the beach.
+shore_language: English
+task: Tap the shot with the tennis ball.
+initial: The first six matches, in the order they appeared.
+fallback: The first six matches
+solution: The photo with the tennis ball came second.
 ---
 <article>
   <section class="wrap match-demo" id="try">
@@ -40,15 +24,7 @@ matches:
       </div>
     </div>
     <figure class="match-sample">
-      <figcaption id="match-task">The first six matches</figcaption>
-      <div class="match-tiles" role="group" aria-labelledby="match-task">
-        {% for match in page.matches %}
-        <a href="{{ '/assets/demo/shore/' | append: match.file | append: '.jpg' | relative_url }}" data-hint="{{ match.hint | escape }}"{% if match.found %} data-found{% endif %}>
-          <img src="{{ '/assets/demo/shore/' | append: match.file | append: '.jpg' | relative_url }}" width="306" height="306" alt="{{ match.alt | escape }}">
-        </a>
-        {% endfor %}
-      </div>
-      <p class="match-answer" role="status" aria-atomic="true">The photo with the tennis ball came second.</p>
+      {% include shore-matches.html %}
       <p class="match-credit">16 AI-generated sample photos. Your library stays closed. <a href="#closest">How do I hide unrelated photos?</a></p>
     </figure>
     <div class="match-next">
@@ -59,6 +35,7 @@ matches:
       </div>
     </div>
   </section>
+  {% include shore-languages.html %}
   <section class="wrap copy shore-practice" aria-labelledby="try-three">
     <h2 id="try-three">Find the tennis ball on your iPhone</h2>
     <p>Try it free with just these three AI-generated photos.</p>
@@ -166,7 +143,6 @@ matches:
         <p>Yes. Tap <strong>More Like This</strong>, open the sliders and select <strong>Media Type → Videos</strong>. The app compares your photo with video covers. <a href="{{ '/guides/find-video-by-cover-iphone/#from-still' | relative_url }}">Try three photos from Yellowstone</a>.</p>
         <h2>What if I want a photo from the same outing?</h2>
         <p>Looking for another shot from a few minutes later? Open a photo from that moment. Tap the calendar beside the date (<strong>View That Day</strong>), then <strong>± 30 min</strong>.</p>
-        <p><a lang="ja" hreflang="ja" href="{{ '/guides/iphone-photo-search-ja/' | relative_url }}">日本語で操作手順を見る</a></p>
         <p><a href="#try-three">Try the dog photos yourself</a>. If you only have a crop, <a href="{{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}">find the full picture with two tram photos</a>.</p>
         <h2>Looking for an older photo?</h2>
         <p>Free search covers the 500 most recent photos and videos you allow, counted together. If the trip was further back, unlock or restore Pro right from the results. Keep the search open as older photos finish indexing. You can also <a href="{{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}">search by date and place</a>.</p>
@@ -177,27 +153,6 @@ matches:
 </article>
 {% include guides.html %}
 <script>
-  // Replay one recorded result set. The page never reads a visitor's photos.
-  const task = document.querySelector('#match-task');
-  const answer = document.querySelector('.match-answer');
-  const tiles = document.querySelector('.match-tiles');
-  const choices = Array.from(tiles.querySelectorAll('a'), link => {
-    const choice = document.createElement('button');
-    choice.type = 'button';
-    choice.setAttribute('aria-pressed', 'false');
-    choice.append(link.querySelector('img'));
-    choice.addEventListener('click', () => {
-      choices.forEach(item => item.setAttribute('aria-pressed', String(item === choice)));
-      const found = link.hasAttribute('data-found');
-      choice.classList.toggle('found', found);
-      answer.classList.toggle('found', found);
-      answer.textContent = link.dataset.hint;
-    });
-    link.replaceWith(choice);
-    return choice;
-  });
-  task.textContent = 'Tap the shot with the tennis ball.';
-  answer.textContent = 'The first six matches, in the order they appeared.';
   const recording = document.querySelector('#recording video');
   const playDemo = document.querySelector('.match-play');
   document.querySelector('.match-links a[href="#recording"]').addEventListener('click', event => {

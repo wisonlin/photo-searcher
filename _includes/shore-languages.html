@@ -1,0 +1,7 @@
+{% assign shore_lang = page.lang | default: "en" %}
+<nav class="wrap shore-languages" aria-label="{{ site.data.guide_labels[shore_lang].languages }}">
+  {% assign editions = site.guides | sort: 'guide' %}
+  {% for edition in editions %}{% if edition.shore_language and edition.url != page.url %}
+  <a href="{{ edition.url | relative_url }}" lang="{{ edition.lang | default: 'en' }}" hreflang="{{ edition.lang | default: 'en' }}">{{ edition.shore_language }}</a>
+  {% endif %}{% endfor %}
+</nav>

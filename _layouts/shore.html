@@ -1,0 +1,48 @@
+---
+layout: default
+---
+<article class="shore-local">
+  <section class="wrap match-demo" id="try">
+    <div class="match-intro">
+      <h1>{{ page.heading | escape }} <em>{{ page.emphasis | escape }}</em></h1>
+      <div class="match-origin">
+        <img src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" alt="{{ page.reference_alt | escape }}">
+        <p>{{ page.lead | escape }} <strong lang="en">More Like This</strong>.</p>
+      </div>
+    </div>
+    <figure class="match-sample">
+      {% include shore-matches.html %}
+      <p class="match-credit">{{ page.credit | escape }}</p>
+    </figure>
+    <div class="match-next">
+      <a class="get" href="#try-three">{{ page.action | escape }} <span aria-hidden="true">↓</span></a>
+      <p>{{ page.language_note | escape }}</p>
+    </div>
+  </section>
+  {% include shore-languages.html %}
+  <section class="wrap copy" id="try-three">
+    <h2>{{ page.trial | escape }}</h2>
+    <p>{{ page.free | escape }}</p>
+    <div data-exercise>
+      <div class="shore-trio" data-samples>
+        {% for photo in page.samples %}
+        <figure>
+          <img src="{{ '/assets/demo/shore/' | append: photo[0] | append: '.jpg' | relative_url }}" width="306" height="306" alt="{{ photo[1] | escape }}">
+          <figcaption>{{ photo[2] | escape }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+      <div class="sample-save" hidden data-error="{{ page.save_error | escape }}">
+        <button type="button" aria-describedby="sample-save-hint">{{ page.save | escape }}</button>
+        <p id="sample-save-hint" role="status">{{ page.hint | escape }}</p>
+      </div>
+      <p class="save-individually">{{ page.manual | escape }}</p>
+      <script defer src="{{ '/assets/sample-photos.js' | relative_url }}"></script>
+    </div>
+    {{ content }}
+    <div class="download">
+      <a class="get" href="{{ page.appstore_link | escape }}">PhotoSearcher · App Store <span aria-hidden="true">↗</span></a>
+      <p>{{ page.language_note | escape }}</p>
+    </div>
+  </section>
+</article>

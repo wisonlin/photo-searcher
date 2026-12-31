@@ -4,6 +4,11 @@
   <title>{{ page.title | escape }} | PhotoSearcher</title>
   <meta name="description" content="{{ page.description | escape }}">
   <link rel="canonical" href="{{ site.canonical_root }}{{ page.url }}">
+  {% if page.shore_language %}
+  {% for edition in site.guides %}{% if edition.shore_language %}
+  <link rel="alternate" hreflang="{{ edition.lang | default: 'en' }}" href="{{ site.canonical_root }}{{ edition.url }}">
+  {% endif %}{% endfor %}
+  {% endif %}
   {% if page.translation %}
   <link rel="alternate" hreflang="en" href="{{ site.canonical_root }}{% if language == 'en' %}{{ page.url }}{% else %}{{ page.translation }}{% endif %}">
   <link rel="alternate" hreflang="es" href="{{ site.canonical_root }}{% if language == 'es' %}{{ page.url }}{% else %}{{ page.translation }}{% endif %}">

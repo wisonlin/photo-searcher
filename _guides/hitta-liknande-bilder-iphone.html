@@ -1,0 +1,66 @@
+---
+layout: shore
+lang: sv
+guide: 0.2
+guide_variant: true
+shore_language: Svenska
+title: Hitta liknande bilder på iPhone utan att radera något
+description: Utgå från ett foto i ditt eget bildbibliotek och hitta en annan bild från stranden. Prova med tre exempelbilder i PhotoSearcher utan att ge appen tillgång till hela biblioteket.
+heading: Hitta liknande bilder
+emphasis: på din iPhone
+thumbnail: retriever
+share_image: /assets/demo/dog-results.jpg
+share_alt: Sex hundbilder i PhotoSearcher. Hunden med tennisbollen syns i mitten på översta raden.
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_similar_sv_web_20261231&mt=8"
+reference_alt: Närbild av en retriever med röd halsduk vid havet
+lead: Du har en bild från stranden men minns inte datumet. Öppna bilden i PhotoSearcher och tryck på
+fallback: De sex första träffarna
+solution: På den andra bilden har hunden tennisbollen i munnen.
+task: På vilken bild har hunden bollen?
+initial: Tryck på en bild. Träffarna visas i samma ordning som i appen.
+credit: 16 AI-genererade bilder i en iPhone-simulator med PhotoSearcher 2.8.10. Webbplatsen har inte åtkomst till dina bilder.
+hints:
+  beach-13: [Hund som springer i vågorna, Nästan! Leta efter en gul tennisboll i munnen.]
+  beach-03: [Hund med gul tennisboll på stranden, Rätt! Bilden med bollen kom på andra plats.]
+  beach-10: [Hund som tittar ut över havet, Rätt strand. På bilden du letar efter springer hunden mot dig.]
+  beach-05: [Hund med röd halsduk i trädgården, Samma röda halsduk. Leta efter stranden.]
+  beach-15: [Valp i gräset, Det här är en valp. Titta på bilderna vid havet.]
+  beach-08: [Sovande hund i en vit säng, Den här hunden sover. Leta efter en hund som springer.]
+action: Prova med tre bilder
+language_note: Appen finns på engelska, japanska och kinesiska.
+trial: En bild att utgå från och två att jämföra
+free: Gratisversionen söker bland de 500 senaste objekten som du ger appen tillgång till. Bilder och videor räknas tillsammans. Du kan låsa upp äldre material med ett engångsköp.
+samples:
+  - [beach-00, Hund mot blå himmel vid havet, Närbild]
+  - [beach-03, Hund med en tennisboll, Boll]
+  - [beach-08, Hund som sover, Tupplur]
+save: Öppna delningsmenyn med tre bilder
+hint: Välj att spara de tre bilderna i menyn.
+manual: I Safari kan du också hålla fingret på en bild i taget och spara den i Bilder.
+save_error: Menyn gick inte att öppna. Håll fingret på en bild i taget och spara den i Bilder.
+---
+<ol>
+  <li>Spara de tre exempelbilderna på din iPhone. När du öppnar PhotoSearcher för första gången kan du ge appen tillgång till bara de här tre bilderna.</li>
+  <li>Vänta tills alla tre bilderna går att söka efter. Öppna närbilden med blå himmel och tryck på <strong lang="en">More Like This</strong>.</li>
+  <li>Närbilden ligger kvar överst. Vilken av de andra bilderna kommer först?</li>
+</ol>
+<div class="tram-check">
+  <details>
+    <summary>Se resultatet och var du ska trycka</summary>
+    <p>Med tre bilder i biblioteket kom bilden med bollen först och den sovande hunden sedan. I exemplet med 16 bilder kom bollen på andra plats. Ordningen beror på vilka bilder du söker bland.</p>
+    {% include shore-proof.html %}
+  </details>
+  <details>
+    <summary>Varför syns inte knappen ”Closest”?</summary>
+    <p>I testet med tre bilder var båda träffarna lika nog för att visas. När knappen <strong lang="en">Closest</strong> dyker upp kan du trycka på den för att dölja mindre lika bilder. Tryck på <strong lang="en">Show all</strong> för att visa dem igen. Alla original finns kvar.</p>
+  </details>
+  <details>
+    <summary>Var finns bilderna jag nyss sparade?</summary>
+    <p>Bilderna kan ha kvar sitt ursprungliga fotograferingsdatum. Om du kan ändra sorteringen när du väljer bilder på iPhone, sortera efter när bilderna lades till. <a href="{{ '/support/#sort-by-added' | relative_url }}" hreflang="en">Se menyn på engelska</a></p>
+  </details>
+  <details>
+    <summary>Hur hittar jag fler bilder från samma stund?</summary>
+    <p>Öppna strandbilden och tryck på kalendern bredvid datumet. Välj <strong>± 30 min</strong> för att se bilder tagna en halvtimme före och efter, även om de visar något helt annat.</p>
+    <p>Saknas en bild? Kontrollera att den finns kvar i Bilder. Om du har begränsat åtkomsten kan du välja fler bilder i PhotoSearcher under <strong lang="en">Settings → Manage Selected Photos</strong>. Bilder i iCloud kan behöva hämtas först.</p>
+  </details>
+</div>

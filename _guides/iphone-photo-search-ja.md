@@ -2,6 +2,7 @@
 layout: walkthrough
 still_video: true
 lang: ja
+shore_language: 日本語
 guide: 1.5
 trial: 自分のiPhoneで3枚だけ試す
 title: iPhoneで似た写真を探すには
@@ -24,6 +25,8 @@ steps:
     caption: ボールをくわえた犬は上段の中央にいます。3段目からは犬の写っていない写真が続きます。
 ---
 [写真から動画を探す](#from-still) · [似ていない写真を隠す](#closest) · [写真が出てこないときの設定](#settings) · [アプリの容量](#size)
+
+{% include shore-languages.html %}
 
 {% include shore-trial-ja.html %}
 

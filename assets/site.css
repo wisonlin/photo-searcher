@@ -382,3 +382,17 @@ html:lang(ja) .get{white-space:nowrap}
  .copy #pick-three+p,.copy p#pick-three,html:lang(ja) .copy #pick-three+p{font-size:16px;line-height:1.4}
  .coast-row button{padding:8px 10px}
 }
+
+/* The same sample search in four languages. */
+.shore-languages{justify-content:center;flex-wrap:wrap;gap:0 22px;font-size:15px}
+.shore-languages a{padding:12px 0;text-decoration:underline}
+.shore-local .match-demo{padding-bottom:32px}
+.shore-local .match-next .get,.shore-local .download .get{display:inline-flex;text-decoration:none;font-size:16px;padding:13px 20px}
+.shore-local .match-next p,.shore-local .copy .download p{font-size:14px;line-height:1.45;color:var(--muted);text-wrap:balance}
+.shore-local .match-next p{margin-top:12px}
+.shore-local .sample-save{margin-top:24px}
+.shore-local .download{gap:16px;flex-wrap:wrap;justify-content:center;text-align:center;padding:16px 0 52px}
+.shore-local .copy .download p{max-width:260px;margin:0}
+.shore-local .tram-proof img{border-radius:22px}
+.shore-local .copy{scroll-margin-top:26px}
+.shore-local .match-demo h1{hyphens:auto}
