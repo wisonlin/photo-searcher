@@ -6,12 +6,12 @@
   guide: /guides/iphone-photos-by-date-and-location/
   action: Combine a scene, place and date
 - name: By address
-  summary: Remember the café but not the date? Enter its address to see geotagged shots taken within 300 meters.
-  screen: nearby
+  summary: Three visits to the same café. Start with its address and use the time on a barista photo to find a shot with no GPS.
+  screen_path: /assets/visit/distance.webp
   thumbnail: coffee
-  alt: Coffee photos taken within 300 meters of a New York map pin.
-  guide: /guides/find-job-photos-by-address/
-  action: Find photos near an address
+  alt: Three café photos from different years, sorted by distance from a pin near Seattle.
+  guide: /guides/find-job-photos-by-address/?ps_from=home_address#visit
+  action: Find the first café visit
 - name: Similar shots
   summary: You have one beach photo of your dog. Use More Like This to look for the one with the tennis ball.
   screen: similar-closest

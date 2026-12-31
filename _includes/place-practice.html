@@ -1,11 +1,15 @@
-{% assign samples = '/assets/seattle/' | relative_url %}
-<section class="wrap place-lab" aria-labelledby="place-title">
+{% assign samples = page.place_path | default: '/assets/seattle/' | relative_url %}
+<section{% if page.place_anchor %} id="{{ page.place_anchor | escape }}"{% endif %} class="wrap place-lab" aria-labelledby="place-title">
   <div class="copy">
     <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
     <h1 id="place-title">{{ page.title | escape }}</h1>
+    {% if page.place_intro %}
+    <p>{{ page.place_intro | escape }}</p>
+    {% else %}
     <p>Six photos from a trip. A search for <strong>Seattle</strong> finds five. Can you find the missing photo of the pastries?</p>
+    {% endif %}
     <fieldset id="radius">
-      <legend>Try a different radius or search by month</legend>
+      <legend>{{ page.place_prompt | default: 'Try a different radius or search by month' | escape }}</legend>
       {% for option in page.place_practice %}
       <input type="radio" id="pick-{{ option.key }}" name="sample-place"{% if forloop.first %} checked{% endif %}>
       <label for="pick-{{ option.key }}">{{ option.name }}</label>
@@ -22,6 +26,7 @@
       </div>
     </fieldset>
     <p class="place-note">PhotoSearcher 2.8.12 on an iPhone simulator. AI-generated photos with sample dates and locations. This exercise has no access to your library.</p>
+    {% if page.seattle_samples %}
     <details class="place-steps">
       <summary>How to change the radius on your iPhone</summary>
       <ol>
@@ -50,6 +55,7 @@
       </ol>
       <p>Different results? In Photos, swipe up on a sample to check its date and map. You can remove the six samples after the test.</p>
     </details>
+    {% endif %}
     {% include download.html %}
   </div>
 </section>

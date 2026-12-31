@@ -28,6 +28,10 @@
 #radius input:checked + label {color: white; background: var(--ink); border-color: var(--ink)}
 #radius input:focus-visible + label {outline: 3px solid var(--rust); outline-offset: 2px}
 .place-views > div {display: none}
+#pick-distance:checked ~ .place-views .view-distance,
+#pick-oldest:checked ~ .place-views .view-oldest,
+#pick-allday:checked ~ .place-views .view-allday,
+#pick-neighbor:checked ~ .place-views .view-neighbor,
 #pick-city:checked ~ .place-views .view-city,
 #pick-radius-1:checked ~ .place-views .view-radius-1,
 #pick-radius-5:checked ~ .place-views .view-radius-5,
