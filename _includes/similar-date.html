@@ -1,0 +1,57 @@
+{% assign order_lang = page.lang | default: 'en' %}
+{% assign order_dir = '/assets/screens/order-' | append: order_lang | append: '-' | relative_url %}
+{% assign order_ja = false %}
+{% if order_lang == 'ja' %}{% assign order_ja = true %}{% endif %}
+<section class="match-date" aria-labelledby="recent-match">
+  {% if order_ja %}
+  <h2 id="recent-match">似た写真を新しい順に見る</h2>
+  <p>写真を開き、<strong>「似た写真を探す」</strong>をタップ。写真を選ぶ前に<strong>「近い候補」</strong>で絞り、右上のスライダーから<strong>「新しい順」</strong>を選びます。</p>
+  {% else %}
+  <h2 id="recent-match">See your newest match first</h2>
+  <p>Open a photo and tap <strong>More Like This</strong>. Before selecting any shots, tap <strong>Closest</strong> if it appears. Open the sliders at the top right and choose <strong>Newest</strong>.</p>
+  {% endif %}
+  <fieldset>
+    <legend>{% if order_ja %}電車は隠したままです。<br>「古い順」を試してみましょう。{% else %}Which came first, the nap or the shot with the ball? Try Oldest.{% endif %}</legend>
+    {% assign sorts = 'newest,oldest' | split: ',' %}
+    {% for sort in sorts %}
+    {% if sort == 'newest' %}
+      {% if order_ja %}{% assign label = '新しい順' %}{% assign result = '先頭はボールをくわえた犬（12:27）。' %}
+      {% else %}{% assign label = 'Newest' %}{% assign result = 'The dog with the ball comes first (12:27 pm).' %}{% endif %}
+    {% else %}
+      {% if order_ja %}{% assign label = '古い順' %}{% assign result = '先頭は眠っている犬（10:57）。' %}
+      {% else %}{% assign label = 'Oldest' %}{% assign result = 'The sleeping dog comes first (10:57 am).' %}{% endif %}
+    {% endif %}
+    <input type="radio" name="match-order" id="sort-{{ sort }}" aria-controls="pair-{{ sort }}" aria-describedby="explain-{{ sort }}"{% if forloop.first %} checked{% endif %}>
+    <label for="sort-{{ sort }}">{{ label }}</label>
+    <figure id="pair-{{ sort }}">
+      <a href="{{ order_dir }}{{ sort }}.webp" aria-label="{% if order_ja %}画面全体を見る（{{ label }}）{% else %}Open the full {{ label }} screen{% endif %}">
+        <img src="{{ order_dir }}{{ sort }}.webp" width="1206" height="2622" loading="lazy" alt="{{ result }}">
+      </a>
+      <figcaption id="explain-{{ sort }}">{{ result }}</figcaption>
+    </figure>
+    {% endfor %}
+  </fieldset>
+  {% if order_ja %}
+  <p class="match-origin-note">「全3件を表示」をタップすると、電車の写真も戻ります。<a href="#why-no-closest">犬3枚と電車1枚で試す</a></p>
+  <details>
+    <summary>「近い候補」がグレーで押せないときは？</summary>
+    <p>写真にチェックが入っているときは、右下の <strong>×（クリア）</strong> で選択をすべて解除できます。選び直してもよければ、解除してから「<strong>近い候補</strong>」をタップします。写真は削除されません。</p>
+  {% else %}
+  <p class="match-origin-note">In the app, <strong>Show all · 3</strong> brings the tram back. <a href="#why-no-closest">Try it with three dog photos and a tram.</a></p>
+  <details>
+    <summary>Why is Closest grayed out?</summary>
+    <p>Look for a checkmark on a photo. If you’re ready to start your selection over, tap <strong>× (Clear)</strong> at the bottom right. This clears all checkmarks and keeps your photos. Tap <strong>Closest</strong>, then select the shots you want.</p>
+  {% endif %}
+    <figure class="tram-proof">
+      <a href="{{ order_dir }}checked.webp">
+        <img src="{{ order_dir }}checked.webp" width="1206" height="2622" loading="lazy" alt="{% if order_ja %}右上の「近い候補」がグレーになり、右下に×が表示されています。{% else %}Closest is gray. The × is at the lower right of the selection bar.{% endif %}">
+        {% if order_ja %}1枚を選択中{% else %}One photo selected{% endif %}
+      </a>
+      <a href="{{ order_dir }}menu.webp">
+        <img src="{{ order_dir }}menu.webp" width="1206" height="2622" loading="lazy" alt="{% if order_ja %}右上のメニューの並べ替えに「新しい順」「古い順」があります。{% else %}The sliders menu shows Newest and Oldest under Sort by.{% endif %}">
+        {% if order_ja %}並べ替えメニュー{% else %}Sort menu{% endif %}
+      </a>
+    </figure>
+  </details>
+  <p class="match-origin-note">{% if order_ja %}AIで作成した写真を使い、iPhoneシミュレータでPhotoSearcher 2.8.12を試しました。{% else %}PhotoSearcher 2.8.12 on an iPhone simulator with AI-generated sample photos.{% endif %}</p>
+</section>

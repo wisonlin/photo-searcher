@@ -409,3 +409,22 @@ html:lang(ja) .get{white-space:nowrap}
 .shore-local .tram-proof img{border-radius:22px}
 .shore-local .copy{scroll-margin-top:26px}
 .shore-local .match-demo h1{hyphens:auto}
+.match-date h2{scroll-margin-top:14px}
+html:lang(ja) .match-date strong{white-space:nowrap}
+.match-date fieldset{min-width:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:340px;margin:20px auto 0;padding:0;border:0;text-align:center}
+.match-date legend{width:100%;padding:0 0 12px;color:var(--muted);font-size:16px;line-height:1.5;text-wrap:balance}
+.match-date input{position:absolute;height:1px;width:1px;clip-path:inset(50%)}
+.match-date label{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 20px;border:1px solid var(--line);border-radius:30px;font-size:16px;font-weight:600;cursor:pointer}
+.match-date input:focus-visible+label,.match-date summary:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.match-date input:checked+label{color:white;background:var(--ink);border-color:var(--ink)}
+.match-date label:first-of-type{grid-area:1/1;justify-self:end}
+.match-date label:last-of-type{grid-area:1/2;justify-self:start}
+.match-date fieldset figure{display:none;grid-column:1/-1;grid-row:2;margin:0}
+.match-date input:checked+label+figure{display:block}
+.match-date fieldset a{display:block;aspect-ratio:1/1;overflow:hidden;border:1px solid var(--line);border-radius:18px}
+.match-date fieldset img{display:block;width:100%;height:auto}
+.match-date fieldset figcaption{margin:8px 0 0;line-height:1.4;font-size:16px;color:var(--ink)}
+.match-date .match-origin-note{font-size:15px;color:var(--muted);text-align:center;text-wrap:balance}
+.match-date details{margin-top:14px;border-block:1px solid var(--line)}
+.match-date summary{cursor:pointer;font-weight:600;padding:12px 0}
+.match-date details p{margin-top:0}
