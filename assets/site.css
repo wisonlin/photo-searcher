@@ -430,3 +430,16 @@ html:lang(ja) .match-date strong{white-space:nowrap}
 .match-date details{margin-top:14px;border-block:1px solid var(--line)}
 .match-date summary{cursor:pointer;font-weight:600;padding:12px 0}
 .match-date details p{margin-top:0}
+
+/* Numbered copies in the export guide */
+.file-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0;margin:24px 0;padding:0;border:0;gap:12px}
+.file-pair legend{font-weight:600;padding:0 0 12px}
+.file-pair input{position:absolute;clip-path:inset(50%);width:1px;height:1px}
+.file-pair label{display:grid;text-align:center;padding:8px 8px 12px;border-radius:16px;cursor:pointer;border:2px solid var(--line);background:white;gap:2px}
+.file-pair input:checked+label{border-color:var(--rust);background:#fff3e8}
+.file-pair input:focus-visible+label{outline:3px solid var(--ink);outline-offset:3px}
+.file-pair img{width:100%;height:clamp(148px,39vw,216px);object-fit:contain;background:#eef1ee;border-radius:8px;margin-bottom:6px}
+.file-pair span{font-size:clamp(14px,4vw,17px);font-variant-numeric:tabular-nums}
+.file-pair input:checked+label span{color:var(--rust);font-weight:700}
+.file-pair small{color:var(--muted);font-size:13px}
+#road-first:checked~label .river-leads,#road-first:not(:checked)~label .road-leads{display:none}

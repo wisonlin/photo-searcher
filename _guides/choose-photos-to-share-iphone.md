@@ -120,6 +120,10 @@ In PhotoSearcher, open a photo and tap the **calendar** next to the date to revi
 
 **One iPhone burst.** If Apple Photos shows **Burst** with a count, tap that count [in Apple Photos](https://support.apple.com/en-euro/guide/iphone/ipha42c55cd0/27/ios/27) to see the whole sequence. PhotoSearcher may only see a representative shot and the frames you’ve picked.
 
+## Need smaller files in a specific order?
+
+Return to **Library** and select the still photos in the order you want. [Make numbered JPEG copies and save them to Files]({{ '/guides/batch-resize-iphone-photos/' | relative_url }}). The first photo you select gets 001.
+
 ## Try sharing two out of three {#share-two}
 
 Save these three AI-generated pictures to try [PhotoSearcher for iPhone]({{ page.appstore_link }}). You can [allow access to just these photos]({{ '/support/#selected-photos' | relative_url }}).
