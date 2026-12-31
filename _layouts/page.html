@@ -1,10 +1,13 @@
 ---
 layout: default
 ---
+{% if page.place_practice %}{% include place-practice.html %}{% endif %}
 <article class="wrap article{% if page.guide %} with-screen{% endif %}">
   <div class="copy">
+    {% unless page.place_practice %}
     <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
     <h1>{{ page.title | escape }}</h1>
+    {% endunless %}
     {{ content }}
     {% unless page.retired %}{% include download.html %}{% endunless %}
   </div>

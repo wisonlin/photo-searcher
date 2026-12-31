@@ -1,0 +1,62 @@
+.place-lab {
+  position: relative;
+  padding: 38px min(38%, 430px) 56px 0;
+  min-height: 700px;
+  border-bottom: 1px solid var(--line);
+}
+.place-lab .copy {margin: 0}
+.place-lab .download {margin-top: 24px}
+.place-lab p.place-note {font-size: 14px; color: var(--muted)}
+.place-steps summary {padding: 9px 0; color: var(--rust); cursor: pointer; font-weight: 600}
+.place-steps li, .place-steps p {font-size: 16px}
+#radius {min-width: 0; border: 0; padding: 0; margin: 22px 0 0; scroll-margin: 24px}
+#radius legend {padding: 0 0 9px; font-size: 15px; font-weight: 600}
+#radius input {position: absolute; width: 1px; height: 1px; clip-path: inset(50%)}
+#radius label {
+  display: inline-block;
+  padding: 9px 15px;
+  min-height: 44px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+#radius input:checked + label {color: white; background: var(--ink); border-color: var(--ink)}
+#radius input:focus-visible + label {outline: 3px solid var(--rust); outline-offset: 2px}
+.place-views > div {display: none}
+#pick-city:checked ~ .place-views .view-city,
+#pick-radius-1:checked ~ .place-views .view-radius-1,
+#pick-radius-5:checked ~ .place-views .view-radius-5,
+#pick-month:checked ~ .place-views .view-month {display: block}
+.place-views .phone {
+  display: block;
+  position: absolute;
+  right: 4%;
+  top: 38px;
+  --width: clamp(225px, 26vw, 285px);
+}
+.place-views p {min-height: 5.25em; margin-top: 22px}
+.place-views strong {display: block; color: var(--ink)}
+@media(max-width: 760px) {
+  .place-lab {padding: 20px 0 38px; min-height: 0}
+  .place-lab .copy h1 {font-size: clamp(31px, 8vw, 38px); margin: 12px 0}
+  #radius {margin-top: 16px}
+  #radius legend {font-size: 14px}
+  #radius label {padding: 10px 11px; font-size: 14px}
+  .place-views .phone {
+    position: static;
+    width: min(100%, 325px);
+    margin: 16px auto;
+    padding: 0;
+    overflow: hidden;
+    aspect-ratio: 1 / 1.08;
+    border-radius: 15px;
+    box-shadow: 0 0 0 1px var(--line), 0 4px 12px #14272410;
+  }
+  .place-views .phone img {border-radius: 0}
+  .place-views p {margin-top: 12px; min-height: 0}
+}
+@media(max-width: 360px) {
+  #radius label {padding: 11px 8px; font-size: 13px}
+}

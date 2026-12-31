@@ -3,20 +3,40 @@ layout: page
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_date_web_20261227&mt=8"
 guide: 1
 title: How to find iPhone photos by date and location
-description: Combine a year, city and subject in one English search. Check which capture dates and places matched, and learn what to do when a photo has no GPS data.
+description: Search iPhone photos by city, shrink the search radius and find a missing shot by month. Try six sample photos, then combine a place, year and subject.
+place_practice:
+  - key: city
+    name: 35 km
+    title: 5 photos near Seattle
+    detail: The wheel is closest to the search center. Try 1 km to see which other photo was taken nearby.
+    alt: Five results for Seattle, from a Ferris wheel 250 meters away to sunflowers 7.4 kilometers away.
+  - key: radius-1
+    name: 1 km
+    title: 2 photos near the center
+    detail: The iced coffee stays in view at 639 meters. Move out to 5 km to see the barista.
+    alt: The Ferris wheel and the iced coffee remain when the Seattle radius is set to 1 km.
+  - key: radius-5
+    name: 5 km
+    title: 4 photos within 5 km
+    detail: The barista and the flowers on the counter are back. Try May 2024 to look for the pastries.
+    alt: Four results near Seattle including the barista at 2.2 km and flowers on the counter at 4.3 km.
+  - key: month
+    name: May 2024
+    title: All 6 photos, pastries included
+    detail: Look at the bottom right. The pastry photo has a date but no GPS location. Searching by month brings it back.
+    alt: All six photos taken in May 2024. The pastries at bottom right show only a date.
 thumbnail: bridge
 screen: bridge
 alt: A bridge search filtered to San Francisco and 2020 in PhotoSearcher
 caption: Look below the subject to check the city and year that were applied.
 ---
-You remember crossing a bridge in San Francisco in 2020. You don’t remember the month, or which album you put the pictures in. Start with the three details you have.
-
 ## Combine the clues
 
-1. Open PhotoSearcher and give it access to the pictures you want to search. Wait for indexing to finish.
-2. Tap the search field and type **bridge in San Francisco 2020**. Submit the search.
-3. Check the heading. You should see **Bridge**, **Near San Francisco**, and **2020**. PhotoSearcher uses the capture date and GPS coordinates to narrow the library, then uses the image itself to match bridges.
-4. Tap a photo to inspect its capture details. Use the sort menu to switch from best matches to newest or oldest.
+You remember crossing a bridge in San Francisco in 2020. You don’t remember the month or the album.
+
+1. Tap the search field and type **bridge in San Francisco 2020**. Submit the search.
+2. Check the heading. You should see **Bridge**, **Near San Francisco**, and **2020**. PhotoSearcher uses the capture date and GPS coordinates to narrow the library, then uses the image itself to match bridges.
+3. Tap a photo to inspect its capture details. Use the sort menu to switch from best matches to newest or oldest.
 
 Try the same pattern with something you shot recently, like **coffee in New York yesterday**. You can also start with **Last weekend** or one of the cities above the keyboard.
 

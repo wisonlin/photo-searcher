@@ -1,0 +1,36 @@
+{% assign samples = '/assets/seattle/' | relative_url %}
+<section class="wrap place-lab" aria-labelledby="place-title">
+  <div class="copy">
+    <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
+    <h1 id="place-title">{{ page.title | escape }}</h1>
+    <p>Six photos from a trip. A search for <strong>Seattle</strong> finds five. Can you find the missing photo of the pastries?</p>
+    <fieldset id="radius">
+      <legend>Try a different radius or search by month</legend>
+      {% for option in page.place_practice %}
+      <input type="radio" id="pick-{{ option.key }}" name="sample-place"{% if forloop.first %} checked{% endif %}>
+      <label for="pick-{{ option.key }}">{{ option.name }}</label>
+      {% endfor %}
+      <div class="place-views" aria-live="polite" aria-atomic="true">
+        {% for option in page.place_practice %}
+        <div class="view-{{ option.key }}">
+          <a href="{{ samples }}{{ option.key }}.webp" class="phone" aria-label="Open full screenshot. {{ option.alt | escape }}">
+            <img width="768" height="1670" src="{{ samples }}{{ option.key }}.webp" alt="{{ option.alt | escape }}">
+          </a>
+          <p><strong>{{ option.title }}</strong> {{ option.detail }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </fieldset>
+    <p class="place-note">PhotoSearcher 2.8.12 on an iPhone simulator. AI-generated photos with sample dates and locations. This exercise has no access to your library.</p>
+    <details class="place-steps">
+      <summary>How to change the radius on your iPhone</summary>
+      <ol>
+        <li>Open PhotoSearcher and allow access to the photos you want to find. After indexing, search for a city such as <strong>Seattle</strong>.</li>
+        <li>Tap the <strong>crosshair</strong> beside the bookmark. In <a href="{{ samples }}menu.webp">Search radius</a>, choose <strong>1 km</strong>. Pick the widest option to bring the other results back.</li>
+        <li>Missing a shot? Clear the search and try just the month and year. A photo without a location can still have a date.</li>
+      </ol>
+      <p>Distances start at the app’s reference point for the city. Your current location and the city limits don’t affect that circle. The available distances vary by city.</p>
+    </details>
+    {% include download.html %}
+  </div>
+</section>
