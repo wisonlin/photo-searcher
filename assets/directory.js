@@ -13,7 +13,8 @@
     ['duo-ready.com', 'duoready', '20270101'],
     ['intouchwithios.com', 'intouch', '20270101'],
     ['yourtechmakeover.com', 'ytm', '20270101'],
-    // The original Spotlight entry also has a separate direct-to-store URL.
+    // Keep both Spotlight referrals distinct from the submitted App Store URLs.
+    ['devscope.love', 'devscope_web', '20270101'],
     ['applescoop.org', 'scoop_web', '20270101'],
     ['upstartapps.com', 'upstartapps', '20261231'],
     ['suzaku.or.jp', 'suzaku', '20261231'],
@@ -129,6 +130,8 @@
   // Keep issue dates stable for links already distributed by each directory.
   const campaigns = new Map(entries.map(([, key, date = '20261226']) =>
     [key, 'ps_' + key + '_' + date]));
+  // The submitted guide URL uses ?ps_from=devscope.
+  campaigns.set('devscope', campaigns.get('devscope_web'));
   // These individual links do not represent all visits from their social networks.
   campaigns.set('pin_recorte', 'ps_pin_recorte_20261229');
   campaigns.set('th_five', 'ps_th_five_20261230');
