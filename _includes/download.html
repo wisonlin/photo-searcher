@@ -1,5 +1,8 @@
 <div class="download">
-  {% if page.lang == 'es' %}
+  {% if page.lang == 'fr' %}
+  <a class="get" href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
+  <p>500 photos et vidéos récentes gratuites.<br>Achat unique pour le reste.</p>
+  {% elsif page.lang == 'es' %}
   <a class="get" href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
   <p>Tus 500 fotos y vídeos más recientes, gratis.<br>Un solo pago para el resto.</p>
   {% elsif page.lang == 'ja' %}

@@ -4,7 +4,7 @@ guide: 1.1
 title: How to search iPhone photos by month across years
 description: "Remember December but forgot the year? Search by month in Photos, then compare five searches in PhotoSearcher to find the dog with the yellow ball."
 thumbnail: retriever
-month_practice: true
+query_practice: true
 share_image: /assets/demo/month/sample-4.jpg
 share_alt: A golden retriever carrying a yellow ball out of the surf.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_month_web_20261231&mt=8"
@@ -50,25 +50,7 @@ samples:
     <h1>It was December. <em>Which year?</em></h1>
     <p class="lead">You remember a dog carrying a yellow ball out of the sea. Try <strong>dog in December</strong> in PhotoSearcher. Leave the year out to search across years.</p>
   </header>
-  <section aria-labelledby="try-queries" class="month-demo">
-    <h2 id="try-queries">Compare five searches</h2>
-    <fieldset>
-      <legend>Choose a search to see the result from the same eight photos.</legend>
-      {% for item in page.searches %}
-      <input type="radio" id="show-{{ item.key }}" name="search" aria-describedby="note-{{ item.key }}"{% if forloop.first %} checked{% endif %}>
-      <label for="show-{{ item.key }}">{{ item.query }}</label>
-      <p id="note-{{ item.key }}" class="month-note"><strong>{{ item.result }}</strong> {{ item.detail }}</p>
-      <figure>
-        <a class="phone" href="{{ '/assets/demo/month/' | append: item.key | append: '.webp' | relative_url }}">
-          <img width="768" height="1670" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} src="{{ '/assets/demo/month/' | append: item.key | append: '.webp' | relative_url }}" alt="{{ item.alt }}">
-        </a>
-        <figcaption>PhotoSearcher 2.8.12 · iPhone simulator</figcaption>
-      </figure>
-      {% endfor %}
-    </fieldset>
-    <a href="#practice" class="month-jump">Try the eight photos on your iPhone ↓</a>
-  </section>
-  <div class="month-actions">{% include download.html %}</div>
+{% include query-comparison.html folder="month" title="Compare five searches" legend="Choose a search to see the result from the same eight photos." caption="PhotoSearcher 2.8.12 · iPhone simulator" jump="Try the eight photos on your iPhone ↓" %}  <div class="month-actions">{% include download.html %}</div>
   <section class="month-method">
     <h2>Try it with your own photos</h2>
     <ol>

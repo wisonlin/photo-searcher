@@ -1,0 +1,82 @@
+---
+layout: default
+lang: fr
+guide: 3.1
+title: Comment retrouver une photo sur iPhone en la décrivant en français
+description: "Vous cherchez des tournesols sur votre iPhone ? Comparez « des tournesols » et « des fleurs jaunes » dans PhotoSearcher, puis essayez avec les six mêmes photos."
+thumbnail: coffee
+query_practice: true
+share_image: /assets/demo/seattle/sample-sunflowers.jpg
+share_alt: Un bouquet de tournesols dans un seau en métal, au soleil.
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_scene_fr_web_20261231&mt=8"
+searches:
+  - key: after
+    query: des fleurs jaunes
+    result: Le bouquet en tête
+    detail: En haut à gauche, les tournesols passent devant les fleurs roses du café.
+    alt: Les tournesols arrivent en premier, suivis de la grande roue et des fleurs roses.
+  - key: before
+    query: des tournesols
+    result: La photo est là, en cinquième position
+    detail: Sous « No clear match », regardez au milieu de la seconde rangée. Touchez « Edit Search » pour changer les mots.
+    alt: PhotoSearcher affiche six photos à vérifier. Les tournesols sont au milieu de la deuxième rangée.
+  - key: enplural
+    query: sunflowers
+    result: Le mot anglais fonctionne aussi
+    detail: Cette fois, PhotoSearcher affiche le bouquet en grand au-dessus des cinq autres photos.
+    alt: Le bouquet de tournesols apparaît seul en haut de la liste.
+  - key: coffee
+    query: un café glacé
+    result: Un seul verre devant la mer
+    detail: La boisson passe devant les deux photos prises au comptoir. Le mot « glacé » décrit ce que vous voyez.
+    alt: Un café glacé tenu devant les vagues apparaît en premier.
+  - key: wheel
+    query: une grande roue
+    result: Les nacelles rouges et jaunes
+    detail: La grande roue apparaît en tête. Ici, le nom de l’objet suffit.
+    alt: Une grande roue sur fond de ciel bleu apparaît au-dessus des cinq autres images.
+samples:
+  - [wheel, Grande roue]
+  - [coffee, Café glacé devant la mer]
+  - [barista, Barista au travail]
+  - [flowers, Fleurs roses sur un comptoir]
+  - [sunflowers, Tournesols dans un seau]
+  - [pastries, Viennoiseries]
+---
+<article class="month-guide wrap" lang="fr">
+  <header>
+    <p class="eyebrow">Photos sur iPhone · Recherche en français</p>
+    <div class="query-target">
+      <h1>Où sont mes <em>tournesols&thinsp;?</em></h1>
+      <img src="{{ page.share_image | relative_url }}" alt="{{ page.share_alt | escape }}" width="108" height="108">
+    </div>
+    <p class="lead">Sur les six mêmes photos, le bouquet passe de la 5ᵉ à la 1ʳᵉ place quand on remplace «&nbsp;des tournesols&nbsp;» par «&nbsp;des fleurs jaunes&nbsp;».</p>
+  </header>
+  {% include query-comparison.html folder="recherche" title="Changez les mots" legend="Chaque bouton affiche une vraie recherche." caption="PhotoSearcher 2.8.12 · Simulateur iPhone" jump="Essayer avec les six photos sur iPhone ↓" %}
+  <div class="month-actions">{% include download.html %}</div>
+  <section class="month-method">
+    <h2>Quand le mot exact ne suffit pas</h2>
+    <ol>
+      <li>Essayez d’abord la <a href="https://support.apple.com/fr-fr/guide/iphone/iph392d77d5f/ios">recherche de l’app Photos</a>. Si vous retrouvez le bouquet, vous avez terminé.</li>
+      <li>Dans PhotoSearcher, touchez le champ de recherche et saisissez <strong>des tournesols</strong>. Vous pouvez écrire en français même si les boutons sont en anglais. L’interface existe en anglais, chinois et japonais.</li>
+      <li>Si vous voyez <strong lang="en">No clear match</strong>, parcourez les photos proposées. Touchez <strong lang="en">Edit Search</strong> et remplacez le nom précis par une couleur et un objet, par exemple <strong>des fleurs jaunes</strong>.</li>
+    </ol>
+    <p>Le classement dépend des images accessibles. Si la photo manque, vérifiez d’abord que PhotoSearcher y a accès et que l’indexation est terminée.</p>
+  </section>
+  <section class="month-practice" id="practice" data-exercise>
+    <h2>À vous de jouer</h2>
+    <p>Ces six images ont été créées par IA. Les dates et les lieux sont fictifs. Cette page montre des recherches enregistrées et n’accède pas à vos photos.</p>
+    <div data-samples>
+      {% for sample in page.samples %}
+      <img src="{{ '/assets/demo/seattle/sample-' | append: sample[0] | append: '.jpg' | relative_url }}" width="306" height="306" alt="{{ sample[1] }}" loading="lazy">
+      {% endfor %}
+    </div>
+    {% include save-samples.html count=6 handoff="scene-fr-qr" qr_size=147 %}
+    <ol>
+      <li>Enregistrez les six images dans Photos. À la première ouverture de PhotoSearcher, autorisez uniquement ces six images pour reproduire l’exercice gratuitement.</li>
+      <li>Pour modifier une sélection existante, passez par les <a href="{{ '/support/#picker' | relative_url }}">réglages de l’iPhone</a>. Dans la version 2.8.12, le bouton de sélection peut fermer l’app de façon inattendue.</li>
+      <li>Une fois les six images indexées, comparez les deux recherches. Essayez aussi <strong>un café glacé</strong> ou <strong>une grande roue</strong>.</li>
+    </ol>
+    <p>La version gratuite couvre les 500 photos et vidéos autorisées les plus récentes, classées par date de prise de vue. Un achat unique permet de chercher aussi dans les éléments plus anciens.</p>
+  </section>
+</article>

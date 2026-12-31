@@ -23,6 +23,8 @@ If the results span several trips, try **coffee in New York**. In the sample res
 
 If the photo has no location data, try a time clue instead, like **coffee last weekend**. Look under the heading to check which filters were applied.
 
+If the exact name misses a picture, try the color and a broader word. In our [six-photo French example]({{ '/guides/recherche-photo-iphone/' | relative_url }}), changing “des tournesols” to “des fleurs jaunes” moved the bouquet from fifth to first.
+
 ## If a word has two meanings
 
 A word like “orange” can describe a color or name a place. If both interpretations are available, switch between **Image matches** and the nearby place to compare them without rewriting your search.

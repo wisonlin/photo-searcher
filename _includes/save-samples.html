@@ -1,7 +1,7 @@
 {% if include.handoff %}
 <figure class="sample-handoff">
-  <img src="{{ '/assets/demo/' | append: include.handoff | append: '.svg' | relative_url }}" alt="{% if page.lang == 'ja' %}iPhoneでこの練習を開くQRコード{% else %}QR code for this exercise on wisonlin.github.io{% endif %}" width="{{ include.qr_size }}" height="{{ include.qr_size }}" loading="lazy">
-  <figcaption>{% if page.lang == 'ja' %}<strong>iPhoneで試す</strong>カメラで読み取ると、この{{ include.count }}枚をiPhoneで開けます。{% else %}<strong>Continue on your iPhone</strong>Scan with Camera and tap the link to open these {{ include.count }} photos in Safari.{% endif %}</figcaption>
+  <img src="{{ '/assets/demo/' | append: include.handoff | append: '.svg' | relative_url }}" alt="{% if page.lang == 'ja' %}iPhoneでこの練習を開くQRコード{% elsif page.lang == 'fr' %}Code QR pour ouvrir cet exercice sur iPhone{% else %}QR code for this exercise on wisonlin.github.io{% endif %}" width="{{ include.qr_size }}" height="{{ include.qr_size }}" loading="lazy">
+  <figcaption>{% if page.lang == 'ja' %}<strong>iPhoneで試す</strong>カメラで読み取ると、この{{ include.count }}枚をiPhoneで開けます。{% elsif page.lang == 'fr' %}<strong>Sur votre iPhone</strong>Scannez le code avec l’appareil photo pour ouvrir ces {{ include.count }} images dans Safari.{% else %}<strong>Continue on your iPhone</strong>Scan with Camera and tap the link to open these {{ include.count }} photos in Safari.{% endif %}</figcaption>
 </figure>
 {% endif %}
 {% if page.lang == 'ja' %}
@@ -10,6 +10,12 @@
   <p id="{{ include.hint | default: 'sample-save-hint' }}" role="status">共有メニューで「<strong>{{ include.count }}枚の画像を保存</strong>」をタップします。</p>
 </div>
 <p class="save-individually">Safariで写真を1枚ずつ長押しして保存することもできます。</p>
+{% elsif page.lang == 'fr' %}
+<div class="sample-save" hidden data-error="Le menu ne s’ouvre pas. Appuyez longuement sur chaque image pour l’enregistrer dans Photos.">
+  <button type="button" aria-describedby="{{ include.hint | default: 'sample-save-hint' }}">Ouvrir le menu de partage</button>
+  <p id="{{ include.hint | default: 'sample-save-hint' }}" role="status">Choisissez d’enregistrer les {{ include.count }} images dans Photos.</p>
+</div>
+<p class="save-individually">Dans Safari, vous pouvez aussi appuyer longuement sur chaque photo pour l’enregistrer.</p>
 {% elsif page.lang == 'es' %}
 <div class="sample-save" hidden data-error="No se pudo abrir el menú. Mantén pulsada cada imagen para guardarla en Fotos.">
   <button type="button" aria-describedby="{{ include.hint }}">Abrir las {{ include.count }} imágenes</button>
