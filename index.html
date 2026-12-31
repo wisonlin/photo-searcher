@@ -5,27 +5,31 @@ share_image: /assets/screens/chat-crop.webp
 share_alt: PhotoSearcher framing a dog in a chat screenshot to find the full beach photo
 description: Find the full photo from a chat screenshot in your iPhone library. Search by scene, date or video cover. Try your latest 500 photos and videos free.
 ---
+{% assign chat_exercise = '/guides/find-original-photo-from-crop-iphone/' | relative_url | append: '?ps_from=home_chat#try-chat' %}
 <section class="hero wrap original">
   <div class="pitch">
     <p class="eyebrow">On-device photo search for iPhone</p>
     <h1>Got a screenshot?<br><em>Find the original.</em></h1>
     <p class="lead"><a href="{{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}">Frame the picture in a chat screenshot.</a> PhotoSearcher looks for the full shot in the photos you let it see on your iPhone.</p>
     {% include download.html %}
-    <a class="compare-link" href="{{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}?ps_from=home_chat#try-chat">Try it with the dog photos <span aria-hidden="true">→</span></a>
+    <a class="compare-link" href="{{ chat_exercise }}">Try it with the dog photos <span aria-hidden="true">→</span></a>
   </div>
   <div class="stage" aria-label="PhotoSearcher on iPhone">
     <img class="print left" alt="" src="{{ '/assets/photos/pier.webp' | relative_url }}" width="280" height="280">
     <img class="print right" alt="" src="{{ '/assets/photos/lifeguard.webp' | relative_url }}" width="280" height="280">
-    <div class="phone">
-      <video id="original-demo" controls muted playsinline preload="none"
-             aria-label="A dog in a chat screenshot leads to the original beach photo and the other shots taken that day."
-             poster="{{ '/assets/screens/chat-crop.webp' | relative_url }}"
-             src="{{ '/assets/demo/find-original.mp4' | relative_url }}">
-        <a href="{{ '/assets/demo/find-original.mp4' | relative_url }}">Watch the beach demo</a>
-      </video>
-      <a id="watch" class="query" href="{{ '/assets/demo/find-original.mp4' | relative_url }}" aria-controls="original-demo">
+    <a id="watch" class="beach-demo" href="{{ '/assets/demo/find-original.mp4' | relative_url }}" aria-controls="original-demo">
+      <span class="phone"><img src="{{ '/assets/screens/chat-crop.webp' | relative_url }}" width="768" height="1670" alt="A dog in a chat screenshot, framed for Find Original."></span>
+      <span class="query">
         <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3v18l15-9z"></path></svg>Watch the 17-second demo
-      </a>
+      </span>
+    </a>
+    <div class="beach-demo" id="player" hidden>
+      <div class="phone">
+        <video id="original-demo" controls muted playsinline preload="none"
+               aria-label="A dog in a chat screenshot leads to the original beach photo and the other shots taken that day."
+               src="{{ '/assets/demo/find-original.mp4' | relative_url }}"></video>
+      </div>
+      <a class="query" href="{{ chat_exercise }}">Try these photos <span aria-hidden="true">→</span></a>
     </div>
     <p class="sample-credit">Version 2.8.8 · iPhone simulator · AI-generated sample photos</p>
   </div>
@@ -67,14 +71,19 @@ description: Find the full photo from a chat screenshot in your iPhone library. 
 <script>
   const watch = document.getElementById('watch');
   const video = document.getElementById('original-demo');
+  const player = document.getElementById('player');
   if (video && video.canPlayType('video/mp4')) {
-    video.addEventListener('play', () => { watch.hidden = true; });
     watch.addEventListener('click', function playDemo(event) {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
+      watch.hidden = true;
+      player.hidden = false;
       video.focus({preventScroll: true});
+      const bounds = video.getBoundingClientRect();
+      if (bounds.top < 0 || bounds.bottom > innerHeight) video.scrollIntoView({block: 'center'});
       video.play().catch(() => {
         watch.removeEventListener('click', playDemo);
+        player.hidden = true;
         watch.hidden = false;
         watch.focus({preventScroll: true});
       });
