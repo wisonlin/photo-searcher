@@ -74,8 +74,8 @@ In PhotoSearcher, tap **Choose Photo Access** → **Select Photos** on first lau
 ## How do I choose which photos the app can search?
 {: #selected-photos }
 
-- **First time?** Tap **Choose Photo Access**, then **Select Photos**. [Sort by Added](#sort-by-added) if available, select the pictures you need and confirm.
-- **Already using Limited Access?** Tap the gear in PhotoSearcher, then **Manage Selected Photos**. Keep the ones you want, add any missing photos and confirm.
+- **First time?** Tap **Choose Photo Access**, then choose limited access or **Select Photos**, depending on your iOS version. [Sort by Added](#sort-by-added) if available, select the pictures you need and confirm.
+- **Already using Limited Access?** Open iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**. Edit the selection and confirm. This also works if **Manage Selected Photos** closes the app in 2.8.12. You can keep access limited.
 - **Photo access is off?** Tap **Open System Settings** in PhotoSearcher. You can also go to iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher** to change access.
 
 In PhotoSearcher, tap the gear, then **Search index status** to check progress. If automatic indexing is off, tap **Update search index** in the gear menu. Even with Pro, the app can only search photos and videos you allow.

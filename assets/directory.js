@@ -144,6 +144,7 @@
   campaigns.set('shore_qr', 'ps_shore_qr_20261230');
   campaigns.set('shore_ja_qr', 'ps_shore_ja_qr_20261231');
   campaigns.set('midguide_qr', 'ps_midguide_qr_20261230');
+  campaigns.set('midja_qr', 'ps_midja_qr_20261231');
   campaigns.set('midfilm_qr', 'ps_midfilm_qr_20261230');
   campaigns.set('picks_qr', 'ps_picks_qr_20261230');
   const params = new URLSearchParams(location.search);

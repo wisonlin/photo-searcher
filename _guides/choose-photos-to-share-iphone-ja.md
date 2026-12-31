@@ -74,4 +74,4 @@ steps:
 
 おすすめは最大9枚です。日付の候補や枚数は写真によって変わります。動画は選ばれません。無料で検索できるのは、許可した写真と動画のうち撮影日時が新しい順に合計500件までです。それ以前の項目は買い切りのProで検索できます。
 
-[似た写真や同じ時間帯の写真を探す方法]({{ '/guides/iphone-photo-search-ja/' | relative_url }}) · [English guide]({{ '/guides/choose-photos-to-share-iphone/' | relative_url }})
+[日付をまたいで撮った写真を探す]({{ '/guides/midnight-iphone-ja/' | relative_url }}) · [似た写真や同じ時間帯の写真を探す方法]({{ '/guides/iphone-photo-search-ja/' | relative_url }}) · [English guide]({{ '/guides/choose-photos-to-share-iphone/' | relative_url }})

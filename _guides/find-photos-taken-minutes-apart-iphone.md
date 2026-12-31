@@ -1,6 +1,10 @@
 ---
 layout: walkthrough
 guide: 0.65
+demo_version: 2.8.12
+trial: Try the four photos
+trial_anchor: try-midnight
+midnight_peer: /guides/midnight-iphone-ja/
 title: How to find photos taken minutes apart on iPhone
 description: Find the photo you took just before or after a shot you have. Try a two-minute jump from New Year’s fireworks back to the lighthouse on December 31.
 thumbnail: fireworks
@@ -11,27 +15,29 @@ lead: You have the fireworks at 12:01 a.m. You want the quiet lighthouse two min
 credit: Four AI-generated sample photos with example times
 steps:
   - label: Start
-    file: midnight-gold
+    file: midnight-en-gold
     alt: The gold firework photo is open. Its capture time is Jan 1 at 00:01, with a calendar button on the right.
     caption: Open the photo you have in PhotoSearcher. Tap the little calendar to the right of the date.
   - label: All Day
-    file: midnight-day
+    file: midnight-en-day
     alt: All Day shows one other photo from January 1, the pink fireworks at 00:04.
     caption: All Day shows the other shots from January 1. Only the pink fireworks appear.
   - label: ± 30 min
-    file: midnight-near
+    file: midnight-en-near
     alt: The half-hour view shows both the lighthouse from December 31 on the left and pink fireworks from January 1 on the right.
-    caption: Tap ± 30 min. The lighthouse appears on the left. Open it and look below the photo for the time, 23:59.
+    caption: Tap 00:01 ± 30 min. Both dates appear at the top. The lighthouse is on the left. Tap it and check the time below the photo.
 ---
-[Watch the 31-second demo]({{ '/watch/before-midnight/' | relative_url }}) and check the time on the lighthouse photo.
+## How far back can you go?
 
-## Start with the shot you have
+You took a photo of your hot chocolate at 11:30 p.m. That’s **31 minutes** before the gold fireworks, just outside the half-hour view.
 
-1. In PhotoSearcher, open a photo from the same outing. If you only have a [screenshot from a chat]({{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}), find the original first. The screenshot may have a different date.
-2. Tap the **calendar icon** beside the capture date. VoiceOver calls it **View That Day**.
-3. [Switch from **All Day** to **± 30 min**]({{ '/watch/before-midnight/' | relative_url }}?t=9) (0:09 in the demo). You’ll see other photos and videos taken up to half an hour before or after your photo, even across midnight.
+Open the lighthouse photo. Tap the calendar (**View That Day** in VoiceOver) again, then **23:59 ± 30 min**.
 
-In **2.8.12** the heading shows both dates when the window crosses midnight. In the **2.8.10** demo above, it shows just the starting date. Open the [lighthouse result]({{ '/assets/screens/midnight-light.webp' | relative_url }}) and read the date **below the picture** to check its own capture time.
+{% include midnight-window.html %}
+
+The hot chocolate is now just **29 minutes** away. When you have a string of photos from the same outing, you can keep going this way. The time window starts from the photo you open.
+
+[Watch the 31-second demo]({{ '/watch/before-midnight/' | relative_url }}) to see the first jump. The video uses 2.8.10, which shows only the starting date in the heading. The screens here show both dates in 2.8.12.
 
 ## Try the midnight example {#try-midnight}
 
@@ -41,6 +47,8 @@ Save these four AI-generated photos to try [PhotoSearcher for iPhone]({{ page.ap
 
 Check the capture times in [Recently Saved]({{ '/support/#saved-today' | relative_url }}) in Apple Photos. If all four show today’s date, try two of your own photos taken minutes apart.
 
-[Allow access to just these four pictures]({{ '/support/#selected-photos' | relative_url }}). If they’re far apart in the iPhone picker, [sort by Added]({{ '/support/#sort-by-added' | relative_url }}). Open the **gold fireworks** and try both views. Did the lighthouse appear? The hot chocolate was 31 minutes earlier, so it stays outside the half-hour view.
+[Allow access to just these four pictures]({{ '/support/#selected-photos' | relative_url }}). If they’re far apart in the iPhone picker, [sort by Added]({{ '/support/#sort-by-added' | relative_url }}). Open the **gold fireworks** and try both views. Can you find the lighthouse first, then all three pictures around it?
 
 The free search covers your latest 500 allowed photos and videos combined. [Older items]({{ '/guides/search-older-iphone-photos/' | relative_url }}) may need the one-time unlock. If you remember the city and year instead, try [searching by date and place]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).
+
+[日本語で読む]({{ page.midnight_peer | relative_url }})

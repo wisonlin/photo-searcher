@@ -9,6 +9,10 @@
   <link rel="alternate" hreflang="{{ edition.lang | default: 'en' }}" href="{{ site.canonical_root }}{{ edition.url }}">
   {% endif %}{% endfor %}
   {% endif %}
+  {% if page.midnight_peer %}
+  <link rel="alternate" hreflang="en" href="{{ site.canonical_root }}{% if language == 'en' %}{{ page.url }}{% else %}{{ page.midnight_peer }}{% endif %}">
+  <link rel="alternate" hreflang="ja" href="{{ site.canonical_root }}{% if language == 'ja' %}{{ page.url }}{% else %}{{ page.midnight_peer }}{% endif %}">
+  {% endif %}
   {% if page.translation %}
   <link rel="alternate" hreflang="en" href="{{ site.canonical_root }}{% if language == 'en' %}{{ page.url }}{% else %}{{ page.translation }}{% endif %}">
   <link rel="alternate" hreflang="es" href="{{ site.canonical_root }}{% if language == 'es' %}{{ page.url }}{% else %}{{ page.translation }}{% endif %}">

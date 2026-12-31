@@ -1,0 +1,22 @@
+{% assign lang = page.lang | default: 'en' %}
+{% assign path = '/assets/screens/midnight-' | append: lang | append: '-' %}
+{% assign light = path | append: 'light.webp' | relative_url %}
+{% assign cocoa = path | append: 'cocoa.webp' | relative_url %}
+<figure class="scope-example" id="change-start">
+  <figcaption>
+    {% if lang == 'ja' %}<strong>今度は灯台の写真から</strong>下のボタンで、23時59分の前後30分に切り替えてみましょう。
+    {% else %}<strong>Start from the lighthouse</strong>See what falls within half an hour of 11:59 p.m.{% endif %}
+  </figcaption>
+  <details>
+    <summary>
+      <span class="scope-narrow">{% if lang == 'ja' %}23:59の前後30分を見る{% else %}Show photos around 23:59{% endif %}</span>
+      <span class="scope-restore">{% if lang == 'ja' %}灯台の写真に戻る{% else %}Back to the lighthouse{% endif %}</span>
+    </summary>
+    <a href="{{ cocoa }}"><img src="{{ cocoa }}" width="768" height="1670" loading="lazy" alt="{% if lang == 'ja' %}23:59の前後30分に、ココアと金色の花火、ピンクの花火の3枚が並んでいます。{% else %}Three photos around 23:59, with the hot chocolate on the left and both fireworks photos on the right.{% endif %}"></a>
+  </details>
+  <a href="{{ light }}"><img src="{{ light }}" width="768" height="1670" loading="lazy" alt="{% if lang == 'ja' %}灯台の写真の下に12月31日23時59分と表示されています。{% else %}The time below the lighthouse photo reads December 31 at 23:59.{% endif %}"></a>
+  <div class="scope-links">
+    <a href="#try-midnight">{% if lang == 'ja' %}4枚で試す{% else %}Try all 4 photos{% endif %}</a>
+    <a href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
+  </div>
+</figure>
