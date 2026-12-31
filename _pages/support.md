@@ -55,7 +55,7 @@ Open **Photos** → **Collections** → **Recently Saved**. A picture you saved 
 ### How do I select just the pictures I saved?
 {: #sort-by-added }
 
-In PhotoSearcher, tap **Choose Photo Access** → **Select Photos** on first launch. In the iPhone picker, tap the menu at bottom left and choose **Added** if available. The pictures you just saved should now be together. Select the ones you want to allow and tap the blue checkmark.
+On first launch, tap **Choose Photo Access**, then choose limited access or **Select Photos**. In the iPhone picker, tap the menu at bottom left and choose **Added** if available. The pictures you just saved should now be together. Select the ones you want to allow and tap the blue checkmark.
 
 <figure class="tram-proof">
   <a href="{{ '/assets/screens/tram-sort-added.webp' | relative_url }}">
@@ -75,15 +75,22 @@ In PhotoSearcher, tap **Choose Photo Access** → **Select Photos** on first lau
 {: #selected-photos }
 
 - **First time?** Tap **Choose Photo Access**, then choose limited access or **Select Photos**, depending on your iOS version. [Sort by Added](#sort-by-added) if available, select the pictures you need and confirm.
-- **Already using Limited Access?** Open iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**. Edit the selection and confirm. This also works if **Manage Selected Photos** closes the app in 2.8.12. You can keep access limited.
+- **Already using Limited Access?** Open iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**. Edit the selection and confirm. You can keep access limited.
 - **Photo access is off?** Tap **Open System Settings** in PhotoSearcher. You can also go to iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher** to change access.
 
 In PhotoSearcher, tap the gear, then **Search index status** to check progress. If automatic indexing is off, tap **Update search index** in the gear menu. Even with Pro, the app can only search photos and videos you allow.
 
+## What if PhotoSearcher closes when I try to add photos?
+{: #picker }
+
+In version 2.8.12, you can change your selection outside the app. Open iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**. Keep your first photo selected, add the other one and confirm. Then reopen PhotoSearcher and wait for the library count to update.
+
+This works whether you started from an empty library, a search result or the gear menu. Removing a photo from the selection leaves it in Apple Photos.
+
 ## Why does More Like This say “No other items in this search”?
 {: #more-like-this }
 
-The reference photo is left out of its own results. If it’s the only item you’ve allowed, add more photos from the results screen. Keep the first photo selected and add the original or another shot you want to compare. You can also [change your selection in Settings](#selected-photos).
+The reference photo is left out of its own results. If it’s the only item you’ve allowed, [edit your selection in iPhone Settings](#selected-photos). Keep the first photo selected and add the original or another shot you want to compare.
 
 Once indexing finishes, reopen the reference photo from **Library** and tap **More Like This**. You can [practice with two sample photos]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}) without giving the app full access.
 

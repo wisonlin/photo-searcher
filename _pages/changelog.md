@@ -7,7 +7,7 @@ description: Choose a day for Smart Picks, add selected photos from Settings and
 
 - [Choose a recent day in Smart Picks]({{ '/guides/choose-photos-to-share-iphone/#choose-day' | relative_url }}) or tap **All dates** for a wider selection.
 - PhotoSearcher now has a Japanese interface. [旅行の写真を3枚に絞る手順を日本語で見る]({{ '/guides/choose-photos-to-share-iphone-ja/' | relative_url }})
-- With limited access, [change which photos the app can search]({{ '/support/#selected-photos' | relative_url }}) in Settings. If you allowed just one item, you can add the original from the results. A new tip shows how to search with a screenshot. A weak match between a crop and a single photo now shows **No close match**.
+- With limited access, [change which photos the app can search]({{ '/support/#selected-photos' | relative_url }}) in Settings. If the app closes when you add a photo, [use iPhone Settings to edit your selection]({{ '/support/#picker' | relative_url }}). A new tip shows how to search with a screenshot. A weak match between a crop and a single photo now shows **No close match**.
 - When the [30-minute window crosses midnight]({{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}), both dates appear.
 
 ## Version 2.8.11 · December 30, 2026
