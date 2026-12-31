@@ -48,3 +48,5 @@ Suppose you filmed a skating trick years ago. The cover shows an empty sidewalk.
 Try **Search by Address** with the street and city. Check the map pin against the spot where you stood. [Nearby results]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}) use the camera’s saved location, so the video needs GPS data to appear there.
 
 If only a photo from that session has a location, open it and tap the **calendar**. Check **± 30 min**, then **All Day**. Look for a duration on the thumbnail. An iCloud video may need to download before it plays.
+
+[See how a 06:12 photo led us to a 06:14 video with no map pin]({{ '/guides/find-iphone-video-without-location/' | relative_url }}).

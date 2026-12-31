@@ -51,4 +51,6 @@ Check the capture times in [Recently Saved]({{ '/support/#saved-today' | relativ
 
 The free search covers your latest 500 allowed photos and videos combined. [Older items]({{ '/guides/search-older-iphone-photos/' | relative_url }}) may need the one-time unlock. If you remember the city and year instead, try [searching by date and place]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).
 
+You can also [find a video with no location]({{ '/guides/find-iphone-video-without-location/' | relative_url }}) if you took a photo a few minutes before or after filming.
+
 [日本語で読む]({{ page.midnight_peer | relative_url }})

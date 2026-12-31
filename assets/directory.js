@@ -5,6 +5,7 @@
     ['getindieapps.com', 'getindie', '20261231'],
     ['iphoneapplicationlist.com', 'iphonelist', '20261231'],
     ['iapp4me.com', 'iapp4me', '20261231'],
+    ['bestiphoneduo.com', 'bestduo', '20261231'],
     ['appnews.com', 'appnews', '20261231'],
     ['appbank.net', 'appbank', '20261231'],
     ['suzaku.or.jp', 'suzaku', '20261231'],
