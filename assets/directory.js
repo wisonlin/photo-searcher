@@ -13,6 +13,7 @@
     ['duo-ready.com', 'duoready', '20270101'],
     ['intouchwithios.com', 'intouch', '20270101'],
     ['yourtechmakeover.com', 'ytm', '20270101'],
+    ['iphoneography.ca', 'ipcast', '20270101'],
     // Keep both Spotlight referrals distinct from the submitted App Store URLs.
     ['devscope.love', 'devscope_web', '20270101'],
     ['applescoop.org', 'scoop_web', '20270101'],

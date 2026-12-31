@@ -47,3 +47,9 @@ We set dates on three photos and three videos from [Yellowstone National Park]({
 ## Still missing the clip?
 
 Check the date saved in Photos. If a copy has a different date, try [starting with a photo from the same scene]({{ '/guides/find-video-by-cover-iphone/' | relative_url }}). If the year is a guess, [try just the month]({{ '/guides/iphone-photos-by-month/' | relative_url }}).
+
+## Try it with two clips
+
+Pick a recent month when you took at least two videos. In Apple Photos, check which one came first and note its length. Now try the three steps above in PhotoSearcher. Does the first clip have the same date and length?
+
+[Email the developers about your result](mailto:{{ site.email_address }}?subject=PhotoSearcher%20first%20clip). A sentence about what worked or where you got stuck is enough. Please keep your photos, videos and exact dates private.
