@@ -73,7 +73,7 @@
       "applicationCategory": "ProductivityApplication",
       "description": {{ page.description | jsonify }},
       "image": "{{ site.canonical_root }}/assets/icon.png",
-      "screenshot": "{{ site.canonical_root }}/assets/screens/chat-crop.webp",
+      "screenshot": {{ site.canonical_root | append: "/assets/screens/" | append: site.data.examples.first.screen | append: ".webp" | jsonify }},
       "downloadUrl": "https://apps.apple.com/app/id{{ site.ios_app_id }}",
       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Search up to 500 recent photos and videos combined for free. Optional one-time Pro purchase for the full library."}
     }

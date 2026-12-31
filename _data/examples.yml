@@ -1,21 +1,42 @@
-- name: Where was that café?
-  summary: Search for “coffee in New York” and open the photo of the blue cup.
-  screen: coffee
-  thumbnail: coffee
-  alt: Results for coffee in New York, with a latte in a blue cup at the top right.
-  guide: /guides/iphone-photos-near-an-address/
-  action: Check where you took it
-- name: The one with the tennis ball
-  summary: Tap More Like This on another beach photo of your dog.
-  screen: retriever
-  thumbnail: retriever
-  alt: A golden retriever at the beach with the More Like This button below. AI-generated sample photo.
-  guide: /guides/find-similar-photos-iphone/
-  action: Watch the 9-second demo
-- name: The Golden Gate at blue hour
-  summary: You’ve taken over 500 photos since that trip. See what Pro finds.
-  screen: older-pro
+- name: Scene & year
+  summary: Search for “bridge in San Francisco 2020” to see the bridges you photographed on that trip.
+  screen: bridge
   thumbnail: bridge
-  alt: Pro results for San Francisco in 2020, including the lights of the Golden Gate reflected in the water.
-  guide: /guides/search-older-iphone-photos/
-  action: Compare Free and Pro
+  alt: A grid of bridge photos filtered to San Francisco in 2020, with the full query below.
+  guide: /guides/iphone-photos-by-date-and-location/
+  action: Combine a scene, place and date
+- name: By address
+  summary: Remember the café but not the date? Enter its address to see geotagged shots taken within 300 meters.
+  screen: nearby
+  thumbnail: coffee
+  alt: Coffee photos taken within 300 meters of a New York map pin.
+  guide: /guides/find-job-photos-by-address/
+  action: Find photos near an address
+- name: Similar shots
+  summary: You have one beach photo of your dog. Use More Like This to look for the one with the tennis ball.
+  screen: similar-closest
+  thumbnail: retriever
+  alt: Six close matches for the dog portrait, with the ball in the middle of the first row.
+  guide: /guides/find-similar-photos-iphone/#closest
+  action: Compare the closest matches
+- name: Video covers
+  summary: Try “pouring milk into coffee.” The 12-second clip is between two photos. Search checks the cover only.
+  screen: coffee-search
+  thumbnail: latte
+  alt: The middle result in the first row shows a coffee video with a play icon and a 12-second duration.
+  guide: /guides/find-video-by-cover-iphone/
+  action: Find a video by its thumbnail
+- name: Same shoot
+  summary: Open the 30-minute view on the 12:01 a.m. fireworks photo to find the lighthouse two minutes earlier.
+  screen: midnight-near
+  thumbnail: fireworks
+  alt: The 30-minute view includes the lighthouse from December 31 and fireworks from January 1.
+  guide: /guides/find-photos-taken-minutes-apart-iphone/
+  action: See what you shot minutes apart
+- name: Smart Picks
+  summary: Start with up to nine suggestions from a weekend away. Swap in a favorite and share just three, keeping every original.
+  screen: nine-of-32
+  thumbnail: sunset
+  alt: Smart Picks suggests nine shots from 32 travel photos, ready to review before sharing.
+  guide: /guides/choose-photos-to-share-iphone/#pick-three
+  action: Choose three travel photos

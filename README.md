@@ -1,10 +1,10 @@
 # PhotoSearcher for iPhone
 
-Have a small crop in a chat and want the wider shot? PhotoSearcher searches the photos and videos you allow on your iPhone. The original needs to be in that library.
+Type [bridge in San Francisco 2020](https://wisonlin.github.io/photo-searcher/guides/iphone-photos-by-date-and-location/) to combine the scene, city and year. If you only remember a street, [look for photos taken near an address](https://wisonlin.github.io/photo-searcher/guides/find-job-photos-by-address/). PhotoSearcher searches the iPhone photos and videos you allow.
 
-[Try the search with two sample photos](https://wisonlin.github.io/photo-searcher/guides/find-original-photo-from-crop-iphone/#try-the-tram). Save the square crop and the full street scene, then give PhotoSearcher access to just those two. Look for the blue tiles beside the yellow tram. Both samples fit in the free tier.
-
-You can also [try More Like This with three dog photos](https://wisonlin.github.io/photo-searcher/guides/find-similar-photos-iphone/#try-three) or [find a video by its cover](https://wisonlin.github.io/photo-searcher/guides/find-video-by-cover-iphone/).
+- [Find similar photos](https://wisonlin.github.io/photo-searcher/guides/find-similar-photos-iphone/#closest) or [see what you took a few minutes earlier](https://wisonlin.github.io/photo-searcher/guides/find-photos-taken-minutes-apart-iphone/).
+- [Find a video by its cover](https://wisonlin.github.io/photo-searcher/guides/find-video-by-cover-iphone/) or [pick three travel photos to share](https://wisonlin.github.io/photo-searcher/guides/choose-photos-to-share-iphone/#pick-three).
+- [Compare a crop with the original](https://wisonlin.github.io/photo-searcher/guides/find-original-photo-from-crop-iphone/#try-the-tram) using two sample photos.
 
 ## Website source
 
@@ -12,7 +12,7 @@ The [published English website](https://wisonlin.github.io/photo-searcher/) uses
 
 ## Editing
 
-- Keep essential text and the download link available without JavaScript. The sample selector opens the corresponding image if scripting is off.
+- Keep essential text and the download link available without JavaScript. The six examples open their own guides when scripting is off. With scripts enabled, each button switches the real app screen, description and guide link. Keep the first example consistent with the page title and share image.
 - [The midnight video](https://wisonlin.github.io/photo-searcher/watch/before-midnight/) uses four 2.8.10 simulator screens and the same four photos as the [written exercise](https://wisonlin.github.io/photo-searcher/guides/find-photos-taken-minutes-apart-iphone/#try-midnight). Both include `midnight-photos.html`. Keep their Apple campaign names separate. Preserve the WebVTT timings, dated poster, direct video chapter links and the accurate 2.8.10 date caveat. Guide and film buttons identify the page. They cannot confirm playback or identify the visitor.
 - Edit the default Apple campaign link in `_config.yml` and the examples in `_data/examples.yml`. A guide can set `appstore_link` in its front matter for both download buttons. Keep the app and provider IDs unchanged. Only the campaign token varies.
 - The home page, video and active guides share one [Safari Smart App Banner campaign](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/) in `safari_banner_campaign`. Keep this value static. Page buttons retain their own campaign links. The banner cannot identify the referring site or individual guide.
@@ -33,4 +33,4 @@ The [published English website](https://wisonlin.github.io/photo-searcher/) uses
 
 Run `bundle install` and `bundle exec jekyll build --baseurl /photo-searcher`. GitHub Pages supplies the repository path in production. The canonical URL is set separately so alternate hosts point to the same public site.
 
-Check the home page, guides, support, privacy, release notes and sitemap. Verify that every download link points to App Store ID 6450878015 and that the photo examples and all three links work with and without JavaScript. The original landing page template is credited in LICENSE.
+Check the home page, guides, support, privacy, release notes and sitemap. Verify that every download link points to App Store ID 6450878015 and that all six examples and their links work with and without JavaScript. The original landing page template is credited in LICENSE.

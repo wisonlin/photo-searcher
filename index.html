@@ -1,61 +1,66 @@
 ---
 layout: default
-title: Find the Original Photo from a Screenshot on iPhone
-share_image: /assets/screens/chat-crop.webp
-share_alt: PhotoSearcher framing a dog in a chat screenshot to find the full beach photo
-description: Find the full photo from a chat screenshot in your iPhone library. Search by scene, date or video cover. Try your latest 500 photos and videos free.
+title: Search Your iPhone Photos by Scene, Place or Date
+share_image: /assets/share.jpg
+share_alt: PhotoSearcher showing bridge photos from San Francisco in 2020 on an iPhone
+description: Describe a scene, add a place or year, or find photos like one you have. Search video covers and choose photos to share from your own iPhone library.
 ---
-{% assign chat_exercise = '/guides/find-original-photo-from-crop-iphone/' | relative_url | append: '?ps_from=home_chat#try-chat' %}
-<section class="hero wrap original">
+{% assign first = site.data.examples.first %}
+<section class="hero wrap explore" aria-labelledby="headline">
   <div class="pitch">
     <p class="eyebrow">On-device photo search for iPhone</p>
-    <h1>Got a screenshot?<br><em>Find the original.</em></h1>
-    <p class="lead"><a href="{{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}">Frame a photo in a chat screenshot.</a> Look for the full shot in the iPhone photos you select.</p>
-    <p class="other-searches"><strong>No screenshot?</strong> Type <a href="{{ '/guides/search-camera-roll-with-ai/' | relative_url }}">“coffee in New York”</a> or <a href="{{ '/guides/find-similar-photos-iphone/' | relative_url }}">start with a similar photo</a>.</p>
+    <h1 id="headline">Find the photo<br><em>you remember.</em></h1>
+    <p class="lead">Describe a scene, add a place or year, or start with one photo to find others like it in your library.</p>
     {% include download.html %}
-    <a class="compare-link" href="{{ chat_exercise }}">Try it with the dog photos <span aria-hidden="true">→</span></a>
+    <div class="choices-list" role="group" aria-label="Explore PhotoSearcher examples">
+      {% for example in site.data.examples %}
+        <a class="choice" data-example href="{{ example.guide | relative_url }}"
+           data-screen="{{ '/assets/screens/' | append: example.screen | append: '.webp' | relative_url }}"
+           data-alt="{{ example.alt | escape }}" data-summary="{{ example.summary | escape }}" data-action="{{ example.action | escape }}">
+          <img src="{{ '/assets/photos/' | append: example.thumbnail | append: '.webp' | relative_url }}" alt="" width="36" height="36">
+          <span>{{ example.name }}</span>
+        </a>
+      {% endfor %}
+    </div>
+    <div class="example-description" id="example-description" aria-live="polite" aria-atomic="true">
+      <p id="example-summary">{{ first.summary }}</p>
+      <a class="compare-link" id="example-guide" href="{{ first.guide | relative_url }}">{{ first.action }}</a>
+    </div>
   </div>
-  <div class="stage" aria-label="PhotoSearcher on iPhone">
+  <figure class="stage">
     <img class="print left" alt="" src="{{ '/assets/photos/pier.webp' | relative_url }}" width="280" height="280">
     <img class="print right" alt="" src="{{ '/assets/photos/lifeguard.webp' | relative_url }}" width="280" height="280">
-    <a id="watch" class="beach-demo" href="{{ '/assets/demo/find-original.mp4' | relative_url }}" aria-controls="original-demo">
-      <span class="phone"><img src="{{ '/assets/screens/chat-crop.webp' | relative_url }}" width="768" height="1670" alt="A dog in a chat screenshot, framed for Find Original."></span>
-      <span class="query">
-        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3v18l15-9z"></path></svg>Watch the 17-second demo
-      </span>
-    </a>
-    <div class="beach-demo" id="player" hidden>
-      <div class="phone">
-        <video id="original-demo" controls muted playsinline preload="none"
-               aria-label="A dog in a chat screenshot leads to the original beach photo and the other shots taken that day."
-               src="{{ '/assets/demo/find-original.mp4' | relative_url }}"></video>
-      </div>
-      <a class="query" href="{{ chat_exercise }}">Try these photos <span aria-hidden="true">→</span></a>
-    </div>
-    <p class="sample-credit">Version 2.8.8 · iPhone simulator · AI-generated sample photos</p>
-  </div>
+    <div class="phone"><img id="example" src="{{ '/assets/screens/' | append: first.screen | append: '.webp' | relative_url }}" width="768" height="1670" alt="{{ first.alt | escape }}"></div>
+    <figcaption class="sample-credit">iPhone simulator · Sample library</figcaption>
+  </figure>
 </section>
-<section class="examples" aria-labelledby="demo-title">
+
+{% assign chat_exercise = '/guides/find-original-photo-from-crop-iphone/' | relative_url | append: '?ps_from=home_chat#try-chat' %}
+<section class="examples" aria-labelledby="chat-title">
   <div class="wrap demo">
-    <div class="choices">
-      <p class="eyebrow">More ways to search</p>
-      <h2 id="demo-title">What do you remember about the photo?</h2>
-      <div class="choices-list">
-        {% for example in site.data.examples %}
-          <a class="choice" data-example href="{{ '/assets/screens/' | append: example.screen | append: '.webp' | relative_url }}"
-             data-alt="{{ example.alt | escape }}" data-guide="{{ example.guide | relative_url }}"
-             data-action="{{ example.action | escape }}"{% if forloop.first %} aria-current="true"{% endif %}>
-            <img src="{{ '/assets/photos/' | append: example.thumbnail | append: '.webp' | relative_url }}" alt="" loading="lazy" width="54" height="54">
-            <span><strong>{{ example.name }}</strong><small>{{ example.summary }}</small></span>
-          </a>
-        {% endfor %}
-      </div>
+    <div class="pitch">
+      <p class="eyebrow">Search by photo</p>
+      <h2 id="chat-title">Which shot did I send?</h2>
+      <p class="lead">A friend sends back a chat screenshot. <a href="{{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}">Frame the photo in the screenshot</a> to look for the full shot in the iPhone photos you allow.</p>
+      <a class="compare-link" href="{{ chat_exercise }}">Try it with the dog photos <span aria-hidden="true">→</span></a>
     </div>
-    {% assign first = site.data.examples.first %}
-    <figure class="example-preview">
-      <div class="phone"><img id="example" alt="{{ first.alt | escape }}" width="768" height="1670" loading="lazy" src="{{ '/assets/screens/' | append: first.screen | append: '.webp' | relative_url }}"></div>
-      <figcaption aria-live="polite"><a id="example-guide" href="{{ first.guide | relative_url }}">{{ first.action | escape }}</a></figcaption>
-    </figure>
+    <div class="stage" aria-label="PhotoSearcher on iPhone">
+      <a id="watch" class="beach-demo" href="{{ '/assets/demo/find-original.mp4' | relative_url }}" aria-controls="original-demo">
+        <span class="phone"><img loading="lazy" src="{{ '/assets/screens/chat-crop.webp' | relative_url }}" width="768" height="1670" alt="A dog in a chat screenshot, framed for Find Original."></span>
+        <span class="query">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3v18l15-9z"></path></svg>Watch the 17-second demo
+        </span>
+      </a>
+      <div class="beach-demo" id="player" hidden>
+        <div class="phone">
+          <video id="original-demo" controls muted playsinline preload="none"
+                 aria-label="A dog in a chat screenshot leads to the original beach photo and the other shots taken that day."
+                 src="{{ '/assets/demo/find-original.mp4' | relative_url }}"></video>
+        </div>
+        <a class="query" href="{{ chat_exercise }}">Try these photos <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="sample-credit">Version 2.8.8 · iPhone simulator · AI-generated sample photos</p>
+    </div>
   </div>
 </section>
 <a class="wrap film-link" href="{{ '/watch/before-midnight/' | relative_url }}">
@@ -91,17 +96,27 @@ description: Find the full photo from a chat screenshot in your iPhone library. 
     });
   }
 
+  // Plain links still reach each walkthrough when scripting is off.
   const preview = document.getElementById('example');
   const guide = document.getElementById('example-guide');
-  const examples = document.querySelectorAll('[data-example]');
-  examples.forEach(link => link.addEventListener('click', event => {
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    examples.forEach(other => other.removeAttribute('aria-current'));
-    link.setAttribute('aria-current', 'true');
-    preview.alt = link.dataset.alt;
-    preview.src = link.href;
-    guide.href = link.dataset.guide;
-    guide.textContent = link.dataset.action;
-  }));
+  const summary = document.getElementById('example-summary');
+  const examples = Array.from(document.querySelectorAll('[data-example]'), (link, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = link.className;
+    button.setAttribute('data-example', '');
+    button.setAttribute('aria-pressed', String(index === 0));
+    button.setAttribute('aria-controls', 'example-description example');
+    button.append(...link.childNodes);
+    button.addEventListener('click', () => {
+      examples.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      preview.alt = link.dataset.alt;
+      preview.src = link.dataset.screen;
+      summary.textContent = link.dataset.summary;
+      guide.href = link.href;
+      guide.textContent = link.dataset.action;
+    });
+    link.replaceWith(button);
+    return button;
+  });
 </script>
