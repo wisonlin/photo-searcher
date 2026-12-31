@@ -9,29 +9,29 @@ alt: A barista making coffee at 21:10 on May 12, 2024. The calendar icon is next
 caption: The calendar icon opens View That Day. The time on this photo is the starting point for the 30-minute view.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_job_address_20261220&mt=8"
 place_anchor: visit
-place_intro: You photographed the same café three times. The client wants a pastry shot from your first visit. It has no GPS location. Which photo could lead you to it?
+place_intro: Three visits to one café. Can you find the pastry photo from your first visit? It has no GPS tag.
 place_prompt: Try the four views in order
 place_path: /assets/visit/
 place_practice:
   - key: distance
     name: Distance
     title: The closest photo is from 2025.
-    detail: Three photos are within 300 meters of the pin. Switch to Oldest to see the first visit.
+    detail: All three shots are within 300 meters. Tap Oldest to find the first visit.
     alt: Flowers from 2025 at 22 meters, the café terrace from 2026 at 139 meters and a barista from 2024 at 278 meters.
   - key: oldest
     name: Oldest
     title: The barista comes first.
-    detail: This shot is from May 12, 2024 at 21:10. Open All Day to see what else you took that day.
+    detail: Open All Day to see the other photos from May 12, 2024.
     alt: The same café photos sorted by date. The barista is now first, followed by the flowers and the terrace.
   - key: allday
     name: All Day
     title: There are the pastries, at 21:13.
-    detail: This view uses the date, so it also shows a Ferris wheel from later that night. Try ±30 min to narrow it down.
+    detail: Tap ±30 min to leave out the Ferris wheel photo taken at 22:41.
     alt: Two other photos on May 12. Pastries at 21:13 and a Ferris wheel at 22:41.
   - key: neighbor
     name: ±30 min
-    title: One photo, three minutes later.
-    detail: Only the pastries remain. The time on the barista shot got you here even though the pastry photo has no location.
+    title: Found it without GPS.
+    detail: The barista at 21:10 and the pastries at 21:13 were just three minutes apart.
     alt: The 30-minute window around 21:10 shows just the pastry photo.
 ---
 ## Start with the café’s address
