@@ -3,12 +3,14 @@ layout: walkthrough
 guide: 0.61
 demo_version: 2.8.12
 title: Find iPhone videos by month
-description: Search your iPhone library by month and year, show only videos, then sort by Oldest. Try it on four results from a Yellowstone trip.
+description: Narrow your iPhone videos to one month, then use the time on each thumbnail to spot a short clip. Try two Yellowstone videos from the same trip.
 thumbnail: bison
 share_image: /assets/yellowstone/snow-still.webp
 share_alt: A bison pushes snow aside with its head at Yellowstone.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_firstclip_web_20270101&mt=8"
 lead: Which bison clip came first in December 2025? Tap Videos, then Oldest to check.
+trial: Remember how long the clip was?
+trial_anchor: length
 credit: NPS / Neal Herbert · Dates set for this example
 steps:
   - label: Month
@@ -34,7 +36,31 @@ For an oldest-first list in PhotoSearcher, check that your [index covers the mon
 2. Tap the sliders at the top right. Choose [**Media Type** → **Videos**]({{ '/assets/screens/first-clip-menu.webp' | relative_url }}).
 3. Tap the sliders again and choose [**Oldest**]({{ '/assets/screens/first-clip-order.webp' | relative_url }}). Open the first clip and tap play.
 
-## Check the answer
+## Which clip was six seconds long?
+{: #length style="scroll-margin-top:18px"}
+
+Search **December 2025** and choose **Videos**. Look for **0:06** on the two thumbnails below.
+
+<a href="{{ '/assets/screens/first-clip-videos.webp' | relative_url }}" style="display:block;width:min(100%,352px);border-radius:12px;overflow:hidden">
+  <img src="{{ '/assets/screens/first-clip-videos.webp' | relative_url }}" alt="Open full results. December 26 shows 0:06 above the grass. December 7 shows 0:08 above the snow." style="display:block;width:150%;max-width:none;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:left 20.45%">
+</a>
+
+<div class="tram-check" style="margin-top:12px">
+  <details name="clip-date">
+    <summary>December 7</summary>
+    <p>The snowy clip shows <strong>0:08</strong>. Try the other date.</p>
+  </details>
+  <details name="clip-date">
+    <summary>December 26</summary>
+    <p>Yes. Look for <strong>0:06</strong> on the grass thumbnail. <a href="{{ '/assets/yellowstone/graze.mp4' | relative_url }}">Play the six-second clip</a> to check the scene. It has no sound.</p>
+  </details>
+</div>
+
+[Try a month in PhotoSearcher on iPhone]({{ page.appstore_link }}). The newest 500 photos and videos you allow are free. Older items need a one-time purchase.
+
+The time is a clue to playback length. Two clips of the same length can take up different amounts of storage.
+
+## Which clip came first?
 
 The [December 7 video]({{ '/assets/screens/first-clip-detail.webp' | relative_url }}) shows a bison sweeping snow aside with its head. The December 26 clip shows it grazing in grass.
 
