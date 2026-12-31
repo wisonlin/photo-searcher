@@ -108,7 +108,11 @@ In the search results, touch and hold a photo and tap the square with the down a
 
 In PhotoSearcher, open a photo and tap the **calendar** next to the date to review other shots from that day. Or touch and hold a photo in the grid, then tap others to select them. With at least two photos, tap the wand for **Smart Picks**.
 
-You can review up to nine suggestions. A stack with a number means there are other shots to compare. You can uncheck any suggestion.
+## Which shot should I keep? {#compare-shots}
+
+**Separate photos.** Smart Picks suggests up to nine photos. See a number on a stack? Tap the picture to compare shots, then tap **Use This Photo** on your favorite. Clearing its checkmark leaves the whole group out of the selection. In [our example]({{ '/assets/screens/compare-dog.webp' | relative_url }}), we replaced the puppy portrait with the dog carrying the ball. Both originals stayed in Photos.
+
+**One iPhone burst.** If Apple Photos shows **Burst** with a count, tap that count [in Apple Photos](https://support.apple.com/en-euro/guide/iphone/ipha42c55cd0/27/ios/27) to see the whole sequence. PhotoSearcher may only see a representative shot and the frames you’ve picked.
 
 ## Try sharing two out of three {#share-two}
 

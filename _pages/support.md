@@ -137,6 +137,10 @@ Yes. Describe the thumbnail you remember. PhotoSearcher compares the cover image
 
 PhotoSearcher matches visual content. It can’t look up the exact text in a picture. Try describing the scene in your language and tap the globe to choose how to interpret the search.
 
+## Why do I see only one photo from a burst? {#burst}
+
+Open the burst in Apple Photos and tap **Burst** with its frame count to review every shot. PhotoSearcher may see only a representative photo and frames you’ve picked. If your shots are separate photos in the grid, [compare them in Smart Picks]({{ '/guides/choose-photos-to-share-iphone/#compare-shots' | relative_url }}).
+
 ## Where did my selected photos go? {#saved-album}
 
 The bookmark at the top saves a search. To keep photos from several searches together, touch and hold a result, then tap the square with the **down arrow** at the bottom. Look in Apple Photos under **Collections → Albums → PhotoSearcher**. In the Chinese interface the album is called **智慧搜图**.
