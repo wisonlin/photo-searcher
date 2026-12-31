@@ -151,6 +151,7 @@
   campaigns.set('home_chat', 'ps_home_chat_20261231');
   campaigns.set('home_picks', 'ps_home_picks_20261231');
   campaigns.set('home_video', 'ps_home_video_20270101');
+  campaigns.set('home_bridge', 'ps_home_bridge_20270101');
   campaigns.set('home_address', 'ps_home_address_20270101');
   campaigns.set('th_visit', 'ps_th_visit_20270101');
   // A new link to a public trio has no information about the person who copied it.

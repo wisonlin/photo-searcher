@@ -67,3 +67,33 @@
 @media(max-width: 360px) {
   #radius label {padding: 11px 8px; font-size: 13px}
 }
+
+/* Match the first scene on the home page even when the guide starts in Seattle. */
+#bridge {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 252px;
+  gap: 12px 7%;
+  align-content: center;
+  scroll-margin-top: 24px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 36px;
+}
+#bridge h2 {margin: 0; scroll-margin-top: 24px; text-wrap: balance}
+#bridge .bridge-question {align-self: end}
+#bridge .bridge-question p {margin-bottom: 0}
+#bridge figure {grid-area: 1 / 2 / 3; text-align: center; align-self: center}
+#bridge .phone {display: block; --width: 242px; margin: auto}
+#bridge figcaption {font-size: 13px; margin: 17px auto 0}
+#bridge summary {min-height: 44px; padding: 9px 0; cursor: pointer; font-weight: 650; color: var(--rust)}
+#bridge summary:focus-visible {outline: 3px solid var(--rust); outline-offset: 2px}
+#bridge details p {margin-top: 2px}
+#bridge .bridge-answer > p, #bridge .bridge-answer > a {font-size: 16px}
+#bridge .bridge-answer > a {display: inline-block; color: var(--rust); padding: 10px 0}
+@media (max-width: 760px) {
+  #bridge {grid-template-columns: 100%; scroll-margin-top: 14px; gap: 10px}
+  #bridge h2 {font-size: 24px}
+  #bridge .bridge-question p {margin-top: 7px; line-height: 1.4}
+  #bridge figure {grid-area: auto}
+  #bridge .phone {--width: 210px; --width: clamp(180px, 25svh, 236px)}
+  #bridge summary {text-align: center}
+}

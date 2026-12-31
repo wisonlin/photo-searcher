@@ -45,17 +45,34 @@ seattle_samples:
     name: Pastries
     alt: Pastries in the bakery
 thumbnail: bridge
-screen: bridge
-alt: A bridge search filtered to San Francisco and 2020 in PhotoSearcher
-caption: Look below the subject to check the city and year that were applied.
 ---
-## Combine the clues
+<section id="bridge" aria-labelledby="combine-the-clues">
+  <div class="bridge-question">
+    <h2 id="combine-the-clues">When did you take that bridge photo?</h2>
+    <p>In PhotoSearcher, we tried <strong>bridge in San Francisco 2020</strong>. Look for gold reflections next to dark rocks.</p>
+  </div>
+  <figure>
+    <a class="phone" href="{{ '/assets/screens/bridge.webp' | relative_url }}" aria-label="Enlarge the ten sample search results">
+      <img src="{{ '/assets/screens/bridge.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="Ten photos near San Francisco in 2020. The center shot in row three shows the Golden Gate Bridge reflecting gold on the water.">
+    </a>
+    <figcaption>iPhone simulator · Sample library</figcaption>
+  </figure>
+  <div class="bridge-answer">
+    <details>
+      <summary>Show the date</summary>
+      <p><strong>May 22 at 10:55.</strong> Look in the middle of the third row. The shot above it has the sun on the horizon. This one has lights along the bridge.</p>
+      <p><a href="{{ page.appstore_link | escape }}">Try PhotoSearcher on your iPhone <span aria-hidden="true">↗</span></a></p>
+    </details>
+    <p>Trying this with an older trip? Free search covers the newest 500 photos and videos you allow. <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">Compare the same search with Free and Pro</a>.</p>
+    <a href="#radius">Try the Seattle exercise ↑</a>
+  </div>
+</section>
 
-You remember crossing a bridge in San Francisco in 2020. You don’t remember the month or the album.
+## Try a scene, city and year on your iPhone
 
-1. Tap the search field and type **bridge in San Francisco 2020**. Submit the search.
-2. Check the heading. You should see **Bridge**, **Near San Francisco**, and **2020**. PhotoSearcher uses the capture date and GPS coordinates to narrow the library, then uses the image itself to match bridges.
-3. Tap a photo to inspect its capture details. Use the sort menu to switch from best matches to newest or oldest.
+1. In PhotoSearcher, type a subject, a city and a year in one search. For our example, enter **bridge in San Francisco 2020**.
+2. Check the heading for **Bridge**, **Near San Francisco**, and **2020**. The app narrows the list by capture date and location, then ranks the pictures by how closely they match the scene.
+3. Tap a result to check its date. Use the sort menu to see the newest or oldest shots first.
 
 Try the same pattern with something you shot recently, like **coffee in New York yesterday**. You can also start with **Last weekend** or one of the cities above the keyboard.
 
@@ -69,6 +86,6 @@ Drop one clue at a time. Try **bridge 2020** if the photo was taken outside the 
 
 Only remember the month? [Compare three Decembers]({{ '/guides/iphone-photos-by-month/' | relative_url }}) by leaving the year out of **dog in December**.
 
-The free index covers the latest 500 photos and videos you allow, counted together by capture date. An older trip may require the one-time Pro unlock and time for the rest of your library to finish indexing. [Compare the same bridge search on Free and Pro]({{ '/guides/search-older-iphone-photos/' | relative_url }}).
+First check that PhotoSearcher has [access to the pictures]({{ '/support/#selected-photos' | relative_url }}). Items beyond the most recent 500 by capture date need the one-time Pro unlock. Give your iPhone time to finish indexing.
 
 If you know the exact spot, try [finding photos near an address]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}).

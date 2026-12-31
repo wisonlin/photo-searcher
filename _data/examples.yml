@@ -1,10 +1,10 @@
 - name: Scene & year
-  summary: Search for “bridge in San Francisco 2020” to see the bridges you photographed on that trip.
+  summary: You remember the city and the year. Try “bridge in San Francisco 2020” and look for gold reflections on the water.
   screen: bridge
   thumbnail: bridge
   alt: A grid of bridge photos filtered to San Francisco in 2020, with the full query below.
-  guide: /guides/iphone-photos-by-date-and-location/
-  action: Combine a scene, place and date
+  guide: /guides/iphone-photos-by-date-and-location/?ps_from=home_bridge#bridge
+  action: Find the bridge with gold reflections
 - name: By address
   summary: Three visits to the same café. Start with its address and use the time on a barista photo to find a shot with no GPS.
   screen_path: /assets/visit/distance.webp
