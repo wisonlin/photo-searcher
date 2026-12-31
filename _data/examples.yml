@@ -20,12 +20,12 @@
   guide: /guides/find-similar-photos-iphone/#closest
   action: Compare the closest matches
 - name: Video covers
-  summary: Try “pouring milk into coffee.” The 12-second clip is between two photos. Search checks the cover only.
-  screen: coffee-search
-  thumbnail: latte
-  alt: The middle result in the first row shows a coffee video with a play icon and a 12-second duration.
-  guide: /guides/find-video-by-cover-iphone/
-  action: Find a video by its thumbnail
+  summary: Have the photo but can’t find the video? We used a bison photo to find a six-second clip with a similar cover.
+  screen_path: /assets/from-still/en-graze.webp
+  thumbnail: bison
+  alt: More Like This shows three videos. The closest cover shows a bison in tall grass and a duration of 0:06.
+  guide: /guides/find-video-by-cover-iphone/?ps_from=home_video#watch
+  action: Watch the 24-second demo
 - name: Same shoot
   summary: Open the 30-minute view on the 12:01 a.m. fireworks photo to find the lighthouse two minutes earlier.
   screen: midnight-near

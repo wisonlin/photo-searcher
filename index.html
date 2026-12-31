@@ -14,8 +14,9 @@ description: Describe a scene, add a place or year, or find photos like one you 
     {% include download.html %}
     <div class="choices-list" role="group" aria-label="Explore PhotoSearcher examples">
       {% for example in site.data.examples %}
+        {% assign screen = '/assets/screens/' | append: example.screen | append: '.webp' %}
         <a class="choice" data-example href="{{ example.guide | relative_url }}"
-           data-screen="{{ '/assets/screens/' | append: example.screen | append: '.webp' | relative_url }}"
+           data-screen="{{ example.screen_path | default: screen | relative_url }}"
            data-alt="{{ example.alt | escape }}" data-summary="{{ example.summary | escape }}" data-action="{{ example.action | escape }}">
           <img src="{{ '/assets/photos/' | append: example.thumbnail | append: '.webp' | relative_url }}" alt="" width="36" height="36">
           <span>{{ example.name }}</span>

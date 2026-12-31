@@ -76,7 +76,7 @@ steps:
 
 ## Pick three photos {#choose-day}
 
-<p id="pick-three">Tap a photo to leave it out. Tap again to bring it back. You’re choosing from samples here, so your library stays untouched.</p>
+<p id="pick-three">Choose a place, a moment and a detail. Tap the other six photos to leave them out. Tap again to bring one back. This uses sample photos only.</p>
 
 {% include coast.html %}
 

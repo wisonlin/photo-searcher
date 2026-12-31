@@ -12,6 +12,7 @@
     ['creatorandtools.com', 'ctools', '20270101'],
     ['duo-ready.com', 'duoready', '20270101'],
     ['intouchwithios.com', 'intouch', '20270101'],
+    ['yourtechmakeover.com', 'ytm', '20270101'],
     // The original Spotlight entry also has a separate direct-to-store URL.
     ['applescoop.org', 'scoop_web', '20270101'],
     ['upstartapps.com', 'upstartapps', '20261231'],
@@ -149,6 +150,7 @@
   // External sources replace this sample link's default tag on the home page.
   campaigns.set('home_chat', 'ps_home_chat_20261231');
   campaigns.set('home_picks', 'ps_home_picks_20261231');
+  campaigns.set('home_video', 'ps_home_video_20270101');
   // A new link to a public trio has no information about the person who copied it.
   campaigns.set('trio_en', 'ps_trio_en_20261231');
   campaigns.set('trio_ja', 'ps_trio_ja_20261231');
