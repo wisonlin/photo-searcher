@@ -355,10 +355,17 @@ html:lang(ja) .get{white-space:nowrap}
  html:lang(ja) .walk-steps .phone{--width:min(224px,100%,27vh)}
 }
 /* A standalone exercise with the same nine samples as the simulator. */
-#pick-three{scroll-margin-top:18px}
+#pick-three,#choose-day{scroll-margin-top:18px}
 .coast{max-width:402px;margin:12px 0}
 .coast-row:not([hidden]){display:flex;gap:6px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:14px}
 .coast-row span{color:var(--muted)}
+.coast-days:not([hidden]){display:flex;gap:6px;margin:8px 0}
+.coast-days button{background:transparent;border:1px solid var(--line);border-radius:24px;color:var(--ink);cursor:pointer;flex:1;font:inherit;font-size:14px;min-height:44px;padding:6px}
+.coast-days [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white;font-weight:600}
+.coast dialog{background:var(--paper);border:1px solid var(--line);border-radius:18px;color:var(--ink);width:min(360px,91%);padding:20px}
+.coast dialog:not([open]){display:none}
+.coast dialog::backdrop{background:#14272480}
+.coast dialog p{font-size:16px;margin:8px 0 20px}
 .coast-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
 .coast-grid label{position:relative;cursor:pointer;border-radius:10%;overflow:hidden}
 .coast-grid img{width:100%;height:auto;display:block}
@@ -371,7 +378,7 @@ html:lang(ja) .get{white-space:nowrap}
 .coast-row button:last-child{color:var(--ink);background:transparent;border-color:var(--line)}
 .coast-row button:focus-visible,.coast-grid label:has(:focus-visible){outline:3px solid var(--rust);outline-offset:2px}
 @media(max-width:360px){
- .copy #pick-three{font-size:25px}
- .copy #pick-three+p{font-size:16px;line-height:1.4}
+ .copy h2#pick-three,.copy #choose-day{font-size:25px}
+ .copy #pick-three+p,.copy p#pick-three,html:lang(ja) .copy #pick-three+p{font-size:16px;line-height:1.4}
  .coast-row button{padding:8px 10px}
 }

@@ -2,19 +2,52 @@
 layout: walkthrough
 guide: 0.8
 title: How to choose photos to share without deleting any
-description: Try choosing three travel photos for a photo dump. See how to swap a pick, check the iPhone share count and keep every original.
-trial: Choose three travel photos here
-trial_anchor: pick-three
+description: Pick three photos to send home from a trip. Try two days of iPhone photos, swap a pick and check the share count while keeping every original.
+trial: Pick a day and choose three here
+trial_anchor: choose-day
 coast:
-  - [coast/beach-09, Bicycles against a pink wall]
-  - [shore/beach-15, Golden retriever in a red bandana]
-  - [coast/cafe-05, Pastries in a bakery]
-  - [coast/cafe-12, Ferris wheel]
-  - [coast/cafe-11, Two surfers walking to the ocean, action]
-  - [coast/beach-02, Tulips at a market]
-  - [coast/cafe-01, Flowers on a café counter]
-  - [coast/cafe-06, Iced coffee by the water, detail]
-  - [coast/beach-01, Cliffs along the coast, place]
+  - key: weekend
+    name: Weekend
+    label: A weekend in three photos
+    note: We kept the cliffs, the surfers and an iced coffee. These nine suggestions are from the 2.8.11 weekend example.
+    photos:
+      - [coast/beach-09, Bicycles against a pink wall]
+      - [shore/beach-15, Golden retriever in a red bandana]
+      - [coast/cafe-05, Pastries in a bakery]
+      - [coast/cafe-12, Ferris wheel]
+      - [coast/cafe-11, Two surfers walking to the ocean, action]
+      - [coast/beach-02, Tulips at a market]
+      - [coast/cafe-01, Flowers on a café counter]
+      - [coast/cafe-06, Iced coffee by the water, detail]
+      - [coast/beach-01, Cliffs along the coast, place]
+  - key: beach
+    name: Dec 14
+    label: A day at the beach
+    note: We chose the hillside flowers, coffee on the terrace and a dog in the surf. Would you trade one for the sunset?
+    photos:
+      - [coast/beach-12, Orange flowers on the hillside, flowers]
+      - [coast/beach-04, Coffee on a sunny terrace, coffee]
+      - [shore/beach-13, Dog running in the surf, dog]
+      - [coast/beach-06, Blueberry pancakes]
+      - [coast/beach-02, Tulips at a market]
+      - [coast/beach-11, Palm trees against a blue sky]
+      - [coast/beach-07, Sailboat at sunset]
+      - [coast/beach-09, Bicycles against a pink wall]
+      - [coast/beach-01, Cliffs along the coast]
+  - key: cafe
+    name: Dec 15
+    label: A stop at the café
+    note: We chose the café, the barista and an iced coffee on the beach. Which three tell the story of your morning?
+    photos:
+      - [coast/cafe-09, Sunflowers outside a café]
+      - [coast/cafe-15, Café terrace by the water, place]
+      - [coast/cafe-12, Ferris wheel]
+      - [coast/cafe-13, Oranges in baskets]
+      - [coast/cafe-03, Barista making coffee, action]
+      - [coast/cafe-11, Two surfers walking to the ocean]
+      - [coast/cafe-06, Iced coffee by the water, detail]
+      - [coast/cafe-05, Pastries in a bakery]
+      - [coast/cafe-01, Flowers on a café counter]
 thumbnail: retriever
 share_image: /assets/screens/nine-of-32.webp
 share_alt: Nine photos from a weekend at the coast. A puppy in a red bandana is in the middle of the top row.
@@ -41,7 +74,13 @@ steps:
 ---
 [日本語で日付を選び、旅行の写真を3枚に絞る]({{ '/guides/choose-photos-to-share-iphone-ja/' | relative_url }})
 
-## Pick one day of a trip {#choose-day}
+## Pick three photos {#choose-day}
+
+<p id="pick-three">Uncheck six. Keep a place, an action and a detail. Nothing is sent.</p>
+
+{% include coast.html %}
+
+## Pick a day on iPhone
 
 We wanted to send three photos from our beach day. The wand opened on December 15, the day **after** we went to the beach. Tapping **Dec 14** brought back the hillside flowers, our coffee stop and the dog racing along the shore.
 
@@ -59,19 +98,13 @@ We wanted to send three photos from our beach day. The wand opened on December 1
 
 1. In **Library**, tap the wand without selecting any photos. If dates appear, choose one. Tap **All dates** to include the rest of the available days.
 2. Uncheck the shots you want to leave out. We stopped at **Share 3**.
-3. If you tap another date after editing, **Cancel** keeps your selection. **Change dates** starts a fresh selection. All 32 originals were still there when we reopened the app.
+3. If you tap another date after editing, **Cancel** keeps your selection. **Change dates** starts a fresh selection. All 32 originals were still there when we reopened the app. The dates and suggestions you see depend on the photos available to you.
 
 ## Start with a smaller set
 
 In PhotoSearcher, open a photo and tap the **calendar** next to the date to review other shots from that day. Or touch and hold a photo in the grid, then tap others to select them. With at least two photos, tap the wand for **Smart Picks**.
 
 You can review up to nine suggestions. A stack with a number means there are other shots to compare. You can uncheck any suggestion.
-
-## A trip in three photos {#pick-three}
-
-Pick a **place**, an **action** and a **detail** for your travel photo dump. Uncheck the other six.
-
-{% include coast.html %}
 
 ## Try sharing two out of three {#share-two}
 

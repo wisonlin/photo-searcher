@@ -3,7 +3,7 @@ layout: walkthrough
 lang: ja
 guide: 0.85
 title: 旅行の写真を家族に3枚だけ送るなら？
-description: iPhoneで撮影日を選び、その日の写真を3枚に絞る手順を紹介します。海辺の旅のサンプル9枚で、アプリを入れる前に選んでみましょう。
+description: iPhoneで撮影日を選び、その日の写真を3枚に絞る手順を紹介します。海辺の旅の写真を使って、アプリを入れる前に選んでみましょう。
 lead: 丘に咲く花、テラスのコーヒー、波打ち際を走る犬。海辺で過ごした一日を、どの3枚で伝えますか？
 trial: 9枚から自分で選んでみる
 trial_anchor: pick-three
@@ -14,15 +14,34 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
 demo_version: 2.8.12
 credit: AIで作った写真32枚に、2日分の撮影日時を設定しました。
 coast:
-  - [coast/beach-12, 丘一面のオレンジ色の花, flowers]
-  - [coast/beach-04, テラスで飲むコーヒー, coffee]
-  - [shore/beach-13, 波打ち際を走る犬, dog]
-  - [coast/beach-06, ブルーベリーのパンケーキ]
-  - [coast/beach-02, 市場のチューリップ]
-  - [coast/beach-11, 見上げたヤシの木と青空]
-  - [coast/beach-07, 夕日の海を進むヨット]
-  - [coast/beach-09, ピンクの壁と自転車]
-  - [coast/beach-01, 崖から見下ろした海]
+  - key: beach
+    name: 12月14日
+    label: 海辺の一日
+    note: 私は花畑、コーヒー、海辺を走る犬を選びました。夕焼けを入れるなら、どれを外しますか？
+    photos:
+      - [coast/beach-12, 丘一面のオレンジ色の花, flowers]
+      - [coast/beach-04, テラスで飲むコーヒー, coffee]
+      - [shore/beach-13, 波打ち際を走る犬, dog]
+      - [coast/beach-06, ブルーベリーのパンケーキ]
+      - [coast/beach-02, 市場のチューリップ]
+      - [coast/beach-11, 見上げたヤシの木と青空]
+      - [coast/beach-07, 夕日の海を進むヨット]
+      - [coast/beach-09, ピンクの壁と自転車]
+      - [coast/beach-01, 崖から見下ろした海]
+  - key: cafe
+    name: 12月15日
+    label: カフェで過ごした朝
+    note: 私はカフェのテラス、コーヒーをいれる人、海辺のアイスコーヒーを選びました。あなたならどの3枚を選びますか？
+    photos:
+      - [coast/cafe-09, カフェの前のひまわり]
+      - [coast/cafe-15, 海辺のカフェのテラス, place]
+      - [coast/cafe-13, かごに入ったオレンジ]
+      - [coast/cafe-03, コーヒーをいれる人, action]
+      - [coast/cafe-11, 海へ向かうサーファーの二人]
+      - [coast/cafe-06, 海辺のアイスコーヒー, detail]
+      - [coast/cafe-05, パン屋の焼きたてのパン]
+      - [coast/cafe-01, カフェのカウンターの花]
+      - [coast/cafe-14, 赤いディスクをくわえた犬]
 steps:
   - label: 1. 開く
     file: picks-ja-start
@@ -43,7 +62,7 @@ steps:
 ---
 ## あなたならどの3枚？ {#pick-three}
 
-送らない写真をタップして、チェックを外してみてください。もう一度タップすると戻せます。このページでは自分の写真を開いたり、誰かに送ったりすることはありません。
+タップで3枚に。送信はしません。
 
 {% include coast.html %}
 

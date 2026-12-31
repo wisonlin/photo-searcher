@@ -1,27 +1,53 @@
+{% assign ja = false %}
+{% if page.lang == 'ja' %}{% assign ja = true %}{% endif %}
 <div class="coast">
-  {% if page.lang == 'ja' %}
-  <div class="coast-row"><strong>海辺の一日</strong><span>AIで作った写真9枚</span></div>
+  <div class="coast-row">
+    <strong data-scene>{{ page.coast.first.label }}</strong>
+    <span>{% if ja %}AIで作った写真9枚{% else %}9 AI-generated photos{% endif %}</span>
+  </div>
+  <div class="coast-days" role="group" aria-label="{% if ja %}写真を切り替える{% else %}Choose a photo set{% endif %}" hidden>
+    {% for set in page.coast %}
+    <button type="button" data-set="{{ set.key }}" data-scene="{{ set.label | escape }}" data-note="{{ set.note | escape }}" aria-pressed="{{ forloop.first }}">{{ set.name }}</button>
+    {% endfor %}
+  </div>
+  {% for set in page.coast %}
+  {% if forloop.first %}
+  <div class="coast-grid" role="group" aria-label="{% if ja %}送りたい写真を選ぶ{% else %}Choose photos to keep in this set{% endif %}">
   {% else %}
-  <div class="coast-row"><strong>Try it here</strong><span>9 AI-generated photos</span></div>
+  <template data-set="{{ set.key }}">
   {% endif %}
-  <div class="coast-grid" role="group" aria-label="{% if page.lang == 'ja' %}送りたい写真を選ぶ{% else %}Choose photos to keep in this set{% endif %}">
-    {% for photo in page.coast %}
+    {% for photo in set.photos %}
     <label>
       <input type="checkbox" aria-label="{{ photo[1] | escape }}" checked{% if photo[2] %} data-role="{{ photo[2] }}"{% endif %}>
       <img src="{{ '/assets/demo/' | append: photo[0] | append: '.jpg' | relative_url }}" width="306" height="306" alt="" loading="lazy">
       <span aria-hidden="true"></span>
     </label>
     {% endfor %}
-  </div>
+  {% if forloop.first %}</div>{% else %}</template>{% endif %}
+  {% endfor %}
   <div class="coast-row" hidden>
     <output aria-live="polite"></output>
-    <button type="button" data-example-picks>{% if page.lang == 'ja' %}選んだ例{% else %}Show our 3{% endif %}</button>
-    <button type="button" data-reset-picks>{% if page.lang == 'ja' %}リセット{% else %}Reset{% endif %}</button>
+    <button type="button" data-example-picks>{% if ja %}選んだ例{% else %}Show our 3{% endif %}</button>
+    <button type="button" data-reset-picks>{% if ja %}リセット{% else %}Reset{% endif %}</button>
   </div>
+  <dialog aria-labelledby="change-title">
+    <strong id="change-title">{% if ja %}今の選択をやり直しますか？{% else %}Replace your picks?{% endif %}</strong>
+    <p>{% if ja %}日付を変えると、チェックが付いた9枚から選び直せます。{% else %}Changing the set starts over with all nine photos checked.{% endif %}</p>
+    <form method="dialog" class="coast-row">
+      <button value="cancel" autofocus>{% if ja %}キャンセル{% else %}Cancel{% endif %}</button>
+      <button value="change">{% if ja %}日付を変更{% else %}Change set{% endif %}</button>
+    </form>
+  </dialog>
 </div>
-{% if page.lang != 'ja' %}
+{% if ja %}
+<p><a href="{{ page.appstore_link | escape }}">iPhoneで写真を選んでみる ↗</a><br><small>許可した写真と動画のうち最新500件まで無料。それ以前は買い切りです。おすすめの対象は写真のみです。</small></p>
+{% else %}
 <p><a href="{{ page.appstore_link | escape }}">Try Smart Picks on iPhone ↗</a><br><small>The latest 500 photos and videos you allow are free. One purchase unlocks older items. Smart Picks uses photos only.</small></p>
-<p>We kept the cliffs, two surfers walking down to the water and an iced coffee. Which detail would bring the day back for you?</p>
-<p>The web exercise only changes the checkmarks. In PhotoSearcher 2.8.11 on the iPhone simulator, we unchecked six groups and tapped <a href="{{ '/assets/screens/share-three.webp' | relative_url }}">Share 3</a>. We saw <strong>Save 3 Images</strong> in the share sheet and closed it without sending anything. All 32 photos stayed in the library.</p>
+{% endif %}
+<p data-coast-note>{{ page.coast.first.note }}</p>
+{% if ja %}
+<p>iPhoneシミュレータのPhotoSearcher 2.8.12で、撮影日を設定したサンプル写真を使いました。各日16枚のうち、実際に候補に出た9枚です。この練習で自分の写真を開くことはありません。</p>
+{% else %}
+<p>Each date shows nine suggestions from 16 photos in one run of PhotoSearcher 2.8.12 on the iPhone simulator. The Weekend example uses both days. In that test we tapped <a href="{{ '/assets/screens/share-three.webp' | relative_url }}">Share 3</a> in 2.8.11, then closed the share sheet. All 32 photos stayed in the library.</p>
 {% endif %}
 <script defer src="{{ '/assets/coast.js' | relative_url }}"></script>
