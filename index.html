@@ -10,7 +10,8 @@ description: Find the full photo from a chat screenshot in your iPhone library. 
   <div class="pitch">
     <p class="eyebrow">On-device photo search for iPhone</p>
     <h1>Got a screenshot?<br><em>Find the original.</em></h1>
-    <p class="lead"><a href="{{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}">Frame the picture in a chat screenshot.</a> PhotoSearcher looks for the full shot in the photos you let it see on your iPhone.</p>
+    <p class="lead"><a href="{{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}">Frame a photo in a chat screenshot.</a> Look for the full shot in the iPhone photos you select.</p>
+    <p class="other-searches"><strong>No screenshot?</strong> Type <a href="{{ '/guides/search-camera-roll-with-ai/' | relative_url }}">“coffee in New York”</a> or <a href="{{ '/guides/find-similar-photos-iphone/' | relative_url }}">start with a similar photo</a>.</p>
     {% include download.html %}
     <a class="compare-link" href="{{ chat_exercise }}">Try it with the dog photos <span aria-hidden="true">→</span></a>
   </div>
@@ -38,7 +39,7 @@ description: Find the full photo from a chat screenshot in your iPhone library. 
   <div class="wrap demo">
     <div class="choices">
       <p class="eyebrow">More ways to search</p>
-      <h2 id="demo-title">No screenshot? Start with a memory.</h2>
+      <h2 id="demo-title">What do you remember about the photo?</h2>
       <div class="choices-list">
         {% for example in site.data.examples %}
           <a class="choice" data-example href="{{ '/assets/screens/' | append: example.screen | append: '.webp' | relative_url }}"
