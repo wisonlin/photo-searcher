@@ -4,6 +4,7 @@
     <a href="{{ '/changelog/' | relative_url }}">{{ labels.news }}</a>
     <a href="{{ '/privacypolicy/' | relative_url }}">{{ labels.privacy }}</a>
     <a href="{{ '/support/' | relative_url }}">{{ labels.support }}</a>
-    <a href="mailto:{{ site.email_address }}">{{ labels.contact }}</a>
+    {% if page.url == '/' or page.url == '/support/' or page.url == '/changelog/' %}<a href="{{ '/press/' | relative_url }}">Press kit</a>
+    {% endif %}<a href="mailto:{{ site.email_address }}">{{ labels.contact }}</a>
   </nav>
 </footer>

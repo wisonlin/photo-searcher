@@ -1,0 +1,90 @@
+---
+layout: default
+title: Press kit and hands-on examples
+description: Four ways to try PhotoSearcher on iPhone. Download full-resolution screenshots and test photo search, Smart Picks, video covers and place filters.
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_press_web_20261231&mt=8"
+share_image: /assets/press/og.jpg
+share_alt: Four PhotoSearcher examples showing a dog search, a travel selection, a wildlife clip and a city search.
+examples:
+  - asset: 01-scene
+    key: scene
+    label: Scene
+    task: Describe a photo
+    alt: Results for a dog with a tennis ball. The two closest photos show a dog carrying the ball and jumping for it.
+    step: Try “a dog with a tennis ball”. In this library of 33 items, the first two shots show the dog carrying the ball and jumping for it.
+    path: "#dog-photos"
+    action: Get both sample photos
+  - asset: 02-choose
+    key: picks
+    label: Smart Picks
+    task: Choose three to share
+    alt: Smart Picks with three of sixteen photos selected for December 14. Share 3 is visible.
+    step: Tap the wand and choose a day. Smart Picks suggests up to nine photos. Uncheck a few until the button says Share 3. The originals stay in Photos.
+    path: /guides/choose-photos-to-share-iphone/#choose-day
+    action: Try choosing three
+  - asset: 03-clip
+    key: video
+    label: Video
+    task: Spot the video
+    alt: A snowy bison photo beside a similar video with an eight-second duration badge.
+    step: Search for “bison in snow”. Look for the eight-second badge or filter by Videos. Search uses the cover image. Play the clip to see what happens next.
+    path: /guides/find-video-by-cover-iphone/#bison
+    action: Try the video filter
+  - asset: 04-city
+    key: place
+    label: Place
+    task: Narrow the area
+    alt: A Seattle search returns five photos within 35 kilometers. The thumbnails show each distance.
+    step: Search for Seattle and tap the crosshair. In this example, changing the radius from 35 km to 1 km leaves two of the five results. A photo without a location needs another clue.
+    path: /guides/iphone-photos-by-date-and-location/#radius
+    action: Change the radius
+---
+<article class="wrap press">
+  <header class="intro">
+    <div>
+      <p class="eyebrow">Media kit · iPhone</p>
+      <h1>Try <em>PhotoSearcher</em></h1>
+      <p class="lead">Find a photo in your own library by describing the scene, adding a date or place, or starting with a similar shot.</p>
+    </div>
+    {% include download.html %}
+  </header>
+  <nav class="jump" aria-label="Jump to an example">
+    {% for item in page.examples %}<a href="#{{ item.key }}">{{ item.label }}</a>{% endfor %}
+  </nav>
+  <section class="tasks" aria-label="Four examples with screenshots">
+    {% for item in page.examples %}
+      {% assign shot = '/assets/press/' | append: item.asset | relative_url %}
+      <section class="task" id="{{ item.key }}" aria-labelledby="task-{{ forloop.index }}">
+        <img src="{{ shot }}.webp" alt="{{ item.alt | escape }}" width="576" height="1248">
+        <h2 id="task-{{ forloop.index }}">{{ item.task }}</h2>
+        <p>{{ item.step }}</p>
+        <div class="task-links">
+          <a href="{% if item.path contains '/' %}{{ item.path | relative_url }}{% else %}{{ item.path }}{% endif %}">{{ item.action }} <span aria-hidden="true">→</span></a>
+          <a href="{{ shot }}.jpg" download="PhotoSearcher-{{ item.asset }}.jpg">Save screenshot <span class="format">JPG</span><span class="press-sr"> · {{ item.task }}</span></a>
+        </div>
+      </section>
+    {% endfor %}
+  </section>
+  <section class="dog" id="dog-photos" aria-labelledby="dog-heading">
+    <div>
+      <p class="eyebrow">Try it on your iPhone</p>
+      <h2 id="dog-heading">Two photos, one tennis ball</h2>
+      <p>Open each sample, then touch and hold it to save it to Photos. Open PhotoSearcher and allow access to both pictures. Once indexing finishes, search for <strong>a dog with a tennis ball</strong>. Compare the two poses. Your results depend on the photos the app can search.</p>
+      <a href="{{ '/support/#selected-photos' | relative_url }}">How to change photo access</a>
+    </div>
+    <div class="samples">
+      <a href="{{ '/assets/demo/ball/catch.jpg' | relative_url }}"><img loading="lazy" src="{{ '/assets/demo/ball/catch.jpg' | relative_url }}" alt="Golden retriever carrying a tennis ball at the beach">Open the first photo</a>
+      <a href="{{ '/assets/demo/ball/jump.jpg' | relative_url }}"><img loading="lazy" src="{{ '/assets/demo/ball/jump.jpg' | relative_url }}" alt="Golden retriever jumping for the ball against a blue sky">Open the second photo</a>
+    </div>
+  </section>
+  <section class="notes" aria-labelledby="review-notes">
+    <h2 id="review-notes">Review notes</h2>
+    <dl>
+      <dt>Availability</dt><dd>iPhone, App Store ID 6450878015. The app interface is available in English, Japanese and Simplified Chinese.</dd>
+      <dt>Pricing</dt><dd>Free for the most recent 500 photos and videos combined that you allow, by capture date. A one-time purchase unlocks older items ($1.99 in the US). No subscription.</dd>
+      <dt>Photo access</dt><dd>Indexing and visual matching run on the iPhone. iCloud may download items on demand. Some location searches use Apple Maps. <a href="{{ '/privacypolicy/' | relative_url }}">Privacy details</a></dd>
+      <dt>Image sources</dt><dd>Each JPG shows the app in the iPhone simulator at 1206 × 2622 pixels. The beach and travel samples are AI-generated, with example dates and locations. The <a href="{{ '/guides/find-video-by-cover-iphone/#bison' | relative_url }}">wildlife clips</a> are public-domain footage by NPS/Neal Herbert.</dd>
+      <dt>Contact</dt><dd><a href="mailto:{{ site.email_address }}">{{ site.email_address }}</a> &nbsp;·&nbsp; <a href="{{ '/changelog/' | relative_url }}">Version history</a></dd>
+    </dl>
+  </section>
+</article>
