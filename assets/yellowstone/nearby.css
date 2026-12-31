@@ -1,0 +1,31 @@
+/* This guide doubles as a one-page reference away from a computer. */
+.trip-handoff img{height:auto}
+@media print {
+  @page{margin:13mm}
+  body{background:white;color:#142724}
+  body::before,.top nav,.trip-notes,.walkthrough .eyebrow,footer,.guides,.walk-steps label,.walk-steps input{display:none}
+  .wrap{width:100%;max-width:none}
+  .top{padding:0 0 3mm;border:0}
+  .brand{font-size:13pt;text-decoration:none}
+  .brand img{width:7mm;height:7mm}
+  .walkthrough{display:block;padding:0}
+  .walkthrough header{padding-right:41mm;min-height:39mm}
+  .walkthrough h1{font-size:22pt;line-height:1.05;letter-spacing:-.03em;margin:0 0 3mm}
+  .walkthrough .copy p,.walkthrough .copy li{margin:1.5mm 0;font-size:10.25pt;line-height:1.3}
+  .walkthrough header.copy p{font-size:11pt}
+  .trip-handoff{position:absolute;top:0;right:0;display:block;width:38mm;text-align:center;margin:0;padding:0;border:none}
+  .trip-handoff img{display:block;margin:auto;width:32mm;height:32mm;border:0;outline:0}
+  .trip-handoff figcaption{font-size:8pt;line-height:1.2;max-width:none;margin:0;text-align:center}
+  .trip-handoff strong{display:block;font-size:9pt;margin:0 0 1mm}
+  .walk-steps{position:static;display:grid;grid-template-columns:repeat(3,1fr);gap:2mm 4mm;margin:3mm 0}
+  .walk-steps.wide figure{display:block;margin:0;break-inside:avoid}
+  .walk-steps.wide #screen-1,.walk-steps.wide #screen-5{display:none}
+  .walk-steps.wide .phone{width:44mm;padding:0;box-shadow:none;background:none}
+  .walk-steps figcaption{font-size:9.5pt;line-height:1.22;margin:2mm auto 0}
+  .walk-steps small{grid-column:1/-1;font-size:8.25pt;line-height:1.2}
+  .walkthrough .copy h2{margin:3mm 0 1mm;font-size:13pt}
+  .walkthrough .copy ol{margin:2mm 0}
+  .walkthrough .download{margin-top:2mm;display:flex;flex-direction:row;justify-content:flex-start;gap:4mm;align-items:center}
+  .walkthrough .download img{width:34mm}
+  .walkthrough .download p{font-size:8.5pt}
+}
