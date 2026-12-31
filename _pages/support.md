@@ -21,7 +21,7 @@ If you can copy the image, tap **By Photo**, then the **clipboard icon** beside 
 ## Where did the picture I took in PhotoSearcher go?
 {: #camera-reference }
 
-When you take a picture inside PhotoSearcher, the app uses it for that search without saving it to Photos. If you’ve allowed access to just one photo, that photo may come up even when it looks different.
+When you take a picture inside PhotoSearcher, the app uses it for that search without saving it to Photos. If you crop the image and the only photo available for comparison is a weak match, version 2.8.12 shows **No close match**. Check that the original is in Photos and that PhotoSearcher can access it.
 
 Here’s how to try it with a book you have nearby.
 
@@ -76,8 +76,8 @@ In PhotoSearcher, tap **Choose Photo Access** → **Select Photos** on first lau
 
 The photo you start with doesn’t appear among its own matches. If it’s the only one you’ve allowed, PhotoSearcher has nothing else to compare it with.
 
-1. In iPhone **Settings**, open **Privacy & Security** → **Photos** → **PhotoSearcher**.
-2. If you use **Limited Access**, tap **Edit Selected Photos**. Keep the reference photo selected, add the original or other shots you want to search, then confirm.
+1. With **Limited Access**, tap the gear in PhotoSearcher, then **Manage Selected Photos**. If you allowed just one item, you can also add photos from the search results.
+2. Keep the first photo selected. Add the original or other shots you want to compare and confirm. You can also change access in iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher**.
 3. Return to **Library** in PhotoSearcher. Tap the gear, then **Search index status** to check progress. If automatic indexing is off, tap **Update search index** in the gear menu.
 4. Once indexing finishes, reopen the reference photo from **Library** and tap **More Like This**.
 
@@ -105,7 +105,7 @@ By default, **More Like This** ranks the other indexed items by visual similarit
 
 In **2.8.11**, tap **Closest** at the top right to narrow the list. Tap **Show all** to bring the other results back. Your photos stay in your library. [See the two views]({{ '/guides/find-similar-photos-iphone/#closest' | relative_url }}) or [check why the button may be missing]({{ '/guides/find-similar-photos-iphone/#why-no-closest' | relative_url }}).
 
-For another shot taken a few minutes apart, open a photo from that moment and tap the calendar beside the date (**View That Day**). Choose **± 30 min** to see the half hour on either side of the shot, or **All Day** for the full day.
+For another shot taken a few minutes apart, open a photo from that moment and tap the calendar beside the date (**View That Day**). Choose **± 30 min** to see the half hour on either side of the shot, or **All Day** for the full day. When the 30-minute window crosses midnight, you’ll see both dates.
 
 <h2 id="why-is-the-app-about-670-mb">Why does PhotoSearcher take up this much space?</h2>
 
@@ -123,7 +123,7 @@ PhotoSearcher matches visual content. It can’t look up the exact text in a pic
 
 ## Will Smart Picks delete the other photos?
 
-No. The wand suggests up to nine photos. Compare similar shots, replace a suggestion or uncheck it. Both originals stay in your library. [See how to change one pick]({{ '/guides/choose-photos-to-share-iphone/' | relative_url }}).
+No. The wand suggests up to nine photos. Compare similar shots, replace a suggestion or uncheck it. All originals stay in your library. [Choose one day or browse All dates]({{ '/guides/choose-photos-to-share-iphone/#choose-day' | relative_url }}) before you start editing your picks. [See how to change one pick]({{ '/guides/choose-photos-to-share-iphone/' | relative_url }}).
 
 ## How do I restore Pro?
 

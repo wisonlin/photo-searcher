@@ -31,7 +31,7 @@ steps:
 2. Tap the **calendar icon** beside the capture date. VoiceOver calls it **View That Day**.
 3. [Switch from **All Day** to **± 30 min**]({{ '/watch/before-midnight/' | relative_url }}?t=9) (0:09 in the demo). You’ll see other photos and videos taken up to half an hour before or after your photo, even across midnight.
 
-In version 2.8.10 the heading keeps the starting date. Open the [lighthouse result]({{ '/assets/screens/midnight-light.webp' | relative_url }}) and read the date **below the picture** to check its own capture time.
+In **2.8.12** the heading shows both dates when the window crosses midnight. In the **2.8.10** demo above, it shows just the starting date. Open the [lighthouse result]({{ '/assets/screens/midnight-light.webp' | relative_url }}) and read the date **below the picture** to check its own capture time.
 
 ## Try the midnight example {#try-midnight}
 

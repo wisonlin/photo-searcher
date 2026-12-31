@@ -3,7 +3,8 @@
   const items = Array.from(sample.querySelectorAll('input'));
   const count = sample.querySelector('output');
   function showCount() {
-    count.textContent = items.filter(item => item.checked).length + ' selected';
+    const total = items.filter(item => item.checked).length;
+    count.textContent = document.documentElement.lang === 'ja' ? total + '枚を選択中' : total + ' selected';
   }
   function choose(all) {
     items.forEach(item => { item.checked = all || item.hasAttribute('data-role'); });

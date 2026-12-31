@@ -62,6 +62,6 @@ Antes de probar, comprueba que la app tenga acceso a la captura y a la foto que 
 
 ## Si no ves la foto completa
 
-Prueba **Adjust Crop** para dejar más fondo dentro del marco. Si recuerdas la escena, también puedes buscarla en español. La interfaz de la app está en inglés y chino.
+Prueba **Adjust Crop** para dejar más fondo dentro del marco. Si recuerdas la escena, también puedes buscarla en español. La interfaz de la app está en japonés, inglés y chino simplificado.
 
 La comparación se hace en el dispositivo. Deja que termine la indexación. Si la foto está en iCloud, puede que tengas que descargarla. La app no reconstruye los bordes ni recupera archivos borrados. Si la foto completa solo la tiene quien te la envió, pídele el original.

@@ -39,6 +39,28 @@ steps:
     alt: The shot with the ball is checked in the top row. The bottom button reads Share 9.
     caption: Tap Use This Photo to include the shot with the ball. Share returns to 9 with the other eight picks unchanged.
 ---
+[日本語で日付を選び、旅行の写真を3枚に絞る]({{ '/guides/choose-photos-to-share-iphone-ja/' | relative_url }})
+
+## Pick one day of a trip {#choose-day}
+
+We wanted to send three photos from our beach day. The wand opened on December 15, the day **after** we went to the beach. Tapping **Dec 14** brought back the hillside flowers, our coffee stop and the dog racing along the shore.
+
+<figure class="tram-proof">
+  <a href="{{ '/assets/screens/picks-en-other.webp' | relative_url }}">
+    <img src="{{ '/assets/screens/picks-en-other.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="Dec 14 is selected. Nine of the 16 photos from that day are checked.">
+    Start with Dec 14
+  </a>
+  <a href="{{ '/assets/screens/picks-en-three.webp' | relative_url }}">
+    <img src="{{ '/assets/screens/picks-en-three.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="Only the flowers, coffee cup and running dog are checked. The button reads Share 3.">
+    Keep the top three
+  </a>
+  <figcaption>PhotoSearcher 2.8.12 on the iPhone simulator. We assigned two dates to 32 AI-generated samples. Tap either screen to enlarge.</figcaption>
+</figure>
+
+1. In **Library**, tap the wand without selecting any photos. If dates appear, choose one. Tap **All dates** to include the rest of the available days.
+2. Uncheck the shots you want to leave out. We stopped at **Share 3**.
+3. If you tap another date after editing, **Cancel** keeps your selection. **Change dates** starts a fresh selection. All 32 originals were still there when we reopened the app.
+
 ## Start with a smaller set
 
 In PhotoSearcher, open a photo and tap the **calendar** next to the date to review other shots from that day. Or touch and hold a photo in the grid, then tap others to select them. With at least two photos, tap the wand for **Smart Picks**.

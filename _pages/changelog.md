@@ -1,8 +1,15 @@
 ---
 layout: page
 title: What’s new in PhotoSearcher
-description: Narrow a long list of similar photos on iPhone, see all the results again, and learn when the Closest button appears.
+description: Choose a day for Smart Picks, add selected photos from Settings and use PhotoSearcher in Japanese.
 ---
+## Version 2.8.12 · December 31, 2026
+
+- [Choose a recent day in Smart Picks]({{ '/guides/choose-photos-to-share-iphone/#choose-day' | relative_url }}) or tap **All dates** for a wider selection.
+- PhotoSearcher now has a Japanese interface. [旅行の写真を3枚に絞る手順を日本語で見る]({{ '/guides/choose-photos-to-share-iphone-ja/' | relative_url }})
+- With limited access, [change which photos the app can search]({{ '/support/#selected-photos' | relative_url }}) in Settings. If you allowed just one item, you can add the original from the results. A new tip shows how to search with a screenshot. A weak match between a crop and a single photo now shows **No close match**.
+- When the [30-minute window crosses midnight]({{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}), both dates appear.
+
 ## Version 2.8.11 · December 30, 2026
 
 If **More Like This** gives you too many photos, tap **Closest** to narrow the list. Tap **Show all** to bring back anything you might have missed. Both views keep your originals.

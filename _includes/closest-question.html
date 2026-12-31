@@ -1,11 +1,11 @@
 {% assign scope_ja = false %}
 {% if page.lang == 'ja' %}{% assign scope_ja = true %}{% endif %}
 <details data-exercise>
-  <summary>{% if scope_ja %}「Closest」が表示されないのはなぜ？{% else %}Why don’t I see a Closest button?{% endif %}</summary>
+  <summary>{% if scope_ja %}「近い候補」が表示されないのはなぜ？{% else %}Why don’t I see a Closest button?{% endif %}</summary>
   <div id="why-no-closest">
     {% if scope_ja %}
-    <p>候補がすべて似ていると、<strong>Closest</strong> は表示されません。<a href="#try-three">犬の写真3枚</a>で試すと、<a href="{{ '/assets/screens/shore-all3.webp' | relative_url }}">残りの2枚</a>はどちらも犬です。</p>
-    <p><strong>2.8.11 で電車だけを隠してみましょう。</strong> 犬の写真を保存済みなら、<a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">電車の写真だけ</a>を追加してください。</p>
+    <p>候補がすべて似ていると、「<strong>近い候補</strong>」は表示されません。<a href="#try-three">犬の写真3枚</a>で試すと、<a href="{{ '/assets/screens/shore-all3.webp' | relative_url }}">残りの2枚</a>はどちらも犬です。</p>
+    <p><strong>電車だけを隠してみましょう。</strong> 犬の写真を保存済みなら、<a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">電車の写真だけ</a>を追加してください。</p>
     {% else %}
     <p><strong>Closest</strong> stays hidden when every result is a close match. With <a href="#try-three">just the three dog photos</a>, <a href="{{ '/assets/screens/shore-all3.webp' | relative_url }}">both results</a> already match.</p>
     <p><strong>Try hiding just the tram in 2.8.11.</strong> If you saved the dogs earlier, add <a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">only the tram</a>.</p>
@@ -20,8 +20,8 @@
     {% if scope_ja %}
     <ol>
       <li><a href="{{ page.appstore_link | escape }}">PhotoSearcher</a>でこの4枚だけにアクセスを許可します。追加するときは<a href="#settings">設定</a>を開いてください。</li>
-      <li>4枚の索引ができたら、左端の犬の顔をアプリで開き、<strong>More Like This</strong> をタップします。</li>
-      <li><strong>Closest · 2</strong> で電車が隠れ、<strong>Show all · 3</strong> で戻ります。写真は削除されません。</li>
+      <li>「4件を検索できます」と表示されたら、左端の犬の顔をアプリで開き、「<strong>似た写真を探す</strong>」をタップします。</li>
+      <li>「<strong>近い候補・2件</strong>」で電車が隠れ、「<strong>全3件を表示</strong>」で戻ります。写真は削除されません。</li>
     </ol>
     {% else %}
     <ol>

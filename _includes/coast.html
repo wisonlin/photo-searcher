@@ -1,6 +1,10 @@
 <div class="coast">
+  {% if page.lang == 'ja' %}
+  <div class="coast-row"><strong>海辺の一日</strong><span>AIで作った写真9枚</span></div>
+  {% else %}
   <div class="coast-row"><strong>Try it here</strong><span>9 AI-generated photos</span></div>
-  <div class="coast-grid" role="group" aria-label="Choose photos to keep in this set">
+  {% endif %}
+  <div class="coast-grid" role="group" aria-label="{% if page.lang == 'ja' %}送りたい写真を選ぶ{% else %}Choose photos to keep in this set{% endif %}">
     {% for photo in page.coast %}
     <label>
       <input type="checkbox" aria-label="{{ photo[1] | escape }}" checked{% if photo[2] %} data-role="{{ photo[2] }}"{% endif %}>
@@ -11,11 +15,13 @@
   </div>
   <div class="coast-row" hidden>
     <output aria-live="polite"></output>
-    <button type="button" data-example-picks>Show our 3</button>
-    <button type="button" data-reset-picks>Reset</button>
+    <button type="button" data-example-picks>{% if page.lang == 'ja' %}選んだ例{% else %}Show our 3{% endif %}</button>
+    <button type="button" data-reset-picks>{% if page.lang == 'ja' %}リセット{% else %}Reset{% endif %}</button>
   </div>
 </div>
+{% if page.lang != 'ja' %}
 <p><a href="{{ page.appstore_link | escape }}">Try Smart Picks on iPhone ↗</a><br><small>The latest 500 photos and videos you allow are free. One purchase unlocks older items. Smart Picks uses photos only.</small></p>
 <p>We kept the cliffs, two surfers walking down to the water and an iced coffee. Which detail would bring the day back for you?</p>
 <p>The web exercise only changes the checkmarks. In PhotoSearcher 2.8.11 on the iPhone simulator, we unchecked six groups and tapped <a href="{{ '/assets/screens/share-three.webp' | relative_url }}">Share 3</a>. We saw <strong>Save 3 Images</strong> in the share sheet and closed it without sending anything. All 32 photos stayed in the library.</p>
+{% endif %}
 <script defer src="{{ '/assets/coast.js' | relative_url }}"></script>
