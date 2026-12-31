@@ -2,6 +2,7 @@
 (() => {
   const entries = [
     ['appinquirer.com', 'inquirer', '20261221'],
+    ['getindieapps.com', 'getindie', '20261231'],
     ['techtools.cz', 'techtools', '20261221'],
     ['startupbase.io', 'startupbase'],
     ['tinylaunch.com', 'tinylaunch'],
