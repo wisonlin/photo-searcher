@@ -5,6 +5,19 @@ description: Four ways to try PhotoSearcher on iPhone. Download full-resolution 
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_press_web_20261231&mt=8"
 share_image: /assets/press/og.jpg
 share_alt: Four PhotoSearcher examples showing a dog search, a travel selection, a wildlife clip and a city search.
+japanese:
+  - key: picks
+    label: おすすめの写真
+    alt: 12月14日に撮影した16枚のうち、花、コーヒー、海辺の犬の3枚にチェックが入り、「3枚を共有」と表示されています。
+    detail: 日付を選び、送りたい3枚だけにチェックを残します。最大9枚の候補から選べます。チェックを外しても元の写真は残ります。
+  - key: search
+    label: 日本語で検索
+    alt: 「雪の中のバイソン」と入力した検索結果。写真と8秒の動画が並んでいます。
+    detail: 「雪の中のバイソン」で検索すると、写真の隣に8秒の動画が見つかりました。動画の検索にはサムネイルを使います。
+  - key: settings
+    label: 設定
+    alt: 設定画面。「検索データ」の欄に「検索の準備状況」と「検索データを自動更新」があります。
+    detail: 「検索の準備状況」で進み具合を確認できます。ほかのアプリに切り替えると作成が一時停止し、戻ると再開します。
 wildlife:
   - { key: snow, label: Bison in snow, time: "0:08" }
   - { key: graze, label: Bison grazing, time: "0:06" }
@@ -51,6 +64,7 @@ examples:
       <p class="lead">Find a photo in your own library by describing the scene, adding a date or place, or starting with a similar shot.</p>
       <div class="press-downloads">
         <a href="{{ '/assets/press/PhotoSearcher.png' | relative_url }}" download="PhotoSearcher.png"><img src="{{ '/assets/icon.png' | relative_url }}" alt="" width="36" height="36">Save app icon <span class="format">PNG · 1024 × 1024</span></a>
+        <a lang="ja" href="#ja-screens">日本語の画面を見る</a>
         <a href="#editorial">Image use</a>
       </div>
     </div>
@@ -80,6 +94,27 @@ examples:
       <dt>Screenshots</dt><dd>Choose <strong>Save screenshot</strong> under any of the four examples above for a full-size JPG. For the <a href="#picks">Smart Picks example</a>, you can also <a href="{{ '/guides/choose-photos-to-share-iphone/#share-two' | relative_url }}">try picking two of three on your iPhone</a> with the sample photos.</dd>
       <dt>Permission</dt><dd>To request permission to use an image in an article or video, <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20editorial%20images">email the developer</a> with the publication name and the files you’d like to use.</dd>
     </dl>
+  </section>
+  <section id="ja-screens" class="press-ja" lang="ja" aria-labelledby="ja-title">
+    <p class="eyebrow">PhotoSearcher 2.8.12 ・ iPhone</p>
+    <h2 id="ja-title"><span>日本語で使う</span> PhotoSearcher</h2>
+    <p>旅行の写真から、家族に送る3枚を選んだり、撮った日を忘れた動画を探したりできます。画像をタップすると原寸で表示します。</p>
+    <div class="tasks">
+      {% for example in page.japanese %}
+        {% assign file = '/assets/press/ja-' | append: example.key | relative_url %}
+        <section class="task" aria-labelledby="ja-{{ example.key }}">
+          <a href="{{ file }}.png"><img loading="lazy" width="552" height="1200" src="{{ file }}.webp" alt="{{ example.alt | escape }}"></a>
+          <h3 id="ja-{{ example.key }}">{{ example.label }}</h3>
+          <p>{{ example.detail }}</p>
+          <div class="task-links">
+            <a href="{{ file }}.png" download="PhotoSearcher-ja-{{ example.key }}.png">画像を保存<span class="press-sr">（{{ example.label }}）</span> <span class="format">PNG</span></a>
+          </div>
+        </section>
+      {% endfor %}
+    </div>
+    <p><a href="{{ '/guides/choose-photos-to-share-iphone-ja/#pick-three' | relative_url }}">写真の選び方をブラウザで試す</a> ・ <a href="{{ '/assets/press/PhotoSearcher.png' | relative_url }}" download="PhotoSearcher.png">アイコンを保存</a></p>
+    <p>iPhone 17 Proシミュレータで撮影した画面です。選択例にはAIで生成した写真を、検索例には<a href="{{ '/guides/find-video-by-cover-iphone/#bison-sources' | relative_url }}">米国国立公園局のイエローストーンの映像と静止画</a>を使用しました。撮影日時と位置情報は説明用に設定しています。</p>
+    <p>画像の掲載をご希望の方は、媒体名と使用する画像を添えて<a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20editorial%20images">事前にご連絡ください</a>。</p>
   </section>
   <section class="dog" id="dog-photos" aria-labelledby="dog-heading">
     <div>

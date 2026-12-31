@@ -68,3 +68,16 @@
   .press .pair a{font-size:14px}
   .press .pair a+a{margin-left:8px}
 }
+
+.press-ja{scroll-margin-top:16px;border-top:1px solid var(--line);padding:42px 0}
+.press-ja h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.025em}
+.press-ja>p:not(.eyebrow){max-width:46em;color:var(--muted);margin:16px 0 0;line-height:1.86}
+.press-ja .tasks{grid-template-columns:repeat(3,minmax(0,1fr));max-width:944px;gap:26px;margin:32px auto}
+.press-ja .task img{width:100%;height:auto;max-width:286px;margin:auto}
+.press-ja h3{font-size:21px;letter-spacing:0;margin:18px 0 8px}
+.press-ja p{line-height:1.75;line-break:strict;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .press-ja .tasks{grid-template-columns:1fr;max-width:360px}
+  .press-ja .task-links{margin-top:6px}
+}
+.press-ja h2 span{white-space:nowrap}
