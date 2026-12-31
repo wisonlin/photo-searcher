@@ -377,6 +377,14 @@ html:lang(ja) .get{white-space:nowrap}
 .coast-row button{background:var(--ink);font:inherit;font-weight:600;color:white;cursor:pointer;padding:8px 14px;min-height:44px;border-radius:25px;border:1px solid var(--ink)}
 .coast-row button:last-child{color:var(--ink);background:transparent;border-color:var(--line)}
 .coast-row button:focus-visible,.coast-grid label:has(:focus-visible){outline:3px solid var(--rust);outline-offset:2px}
+.coast-trio{margin-top:16px;border-block:1px solid var(--line);padding:10px 0 14px}
+.coast [data-trio-hint]:not([hidden]){display:block;margin-top:10px;color:var(--muted);font-size:15px}
+.coast-trio .coast-row button{color:var(--rust);border:none;padding:0;text-decoration:underline;text-underline-offset:3px}
+.coast-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0 10px}
+.coast-strip img{width:100%;height:auto;border-radius:10%;display:block}
+.coast-trio span,.copy .coast-trio p{font-size:15px;line-height:1.42;color:var(--muted);margin:0}
+.coast-trio span:not(:empty){display:block;color:var(--ink);font-weight:600;margin:6px 0}
+.coast-trio input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;font-size:16px;padding:8px;margin-bottom:8px}
 @media(max-width:360px){
  .copy h2#pick-three,.copy #choose-day{font-size:25px}
  .copy #pick-three+p,.copy p#pick-three,html:lang(ja) .copy #pick-three+p{font-size:16px;line-height:1.4}

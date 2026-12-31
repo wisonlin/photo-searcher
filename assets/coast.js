@@ -2,9 +2,57 @@
   const sample = document.querySelector('.coast');
   const grid = sample.querySelector('.coast-grid');
   const count = sample.querySelector('output');
+  const ja = document.documentElement.lang === 'ja';
+  const trio = sample.querySelector('.coast-trio');
+  const status = trio?.querySelector('[role=status]');
+  const fallback = trio?.querySelector('input');
+  let selectedURL;
+
+  function showTrio(picks) {
+    if (!trio) return;
+    status.textContent = '';
+    fallback.hidden = true;
+    fallback.value = '';
+    selectedURL = null;
+    trio.hidden = picks.length !== 3;
+    sample.querySelector('[data-trio-hint]').hidden = !trio.hidden;
+    const strip = trio.querySelector('.coast-strip');
+    strip.replaceChildren();
+    if (trio.hidden) return;
+
+    // Only use the static sample grid. Never copy incoming parameters or
+    // construct an image URL from the address bar.
+    const day = sample.querySelector('button[data-set][aria-pressed=true]').dataset.set;
+    const url = new URL(document.querySelector('link[rel=canonical]').href);
+    url.searchParams.set('ps_from', ja ? 'trio_ja' : 'trio_en');
+    url.hash = ['picks', day, ...picks.map(item => item.dataset.shot)].join('-');
+    selectedURL = url.href;
+    for (const item of picks) {
+      const preview = item.nextElementSibling.cloneNode();
+      preview.alt = item.getAttribute('aria-label');
+      strip.append(preview);
+    }
+  }
+
+  trio?.querySelector('[data-copy-trio]').addEventListener('click', async () => {
+    const url = selectedURL;
+    if (!url) return;
+    try {
+      await navigator.clipboard.writeText(url);
+      if (url === selectedURL) status.textContent = ja ? 'リンクをコピーしました。' : 'Link copied.';
+    } catch {
+      if (url !== selectedURL) return;
+      fallback.value = url;
+      fallback.hidden = false;
+      fallback.select();
+      status.textContent = ja ? 'このリンクをコピーしてください。' : 'Copy the link below.';
+    }
+  });
+
   function showCount() {
-    const total = grid.querySelectorAll('input:checked').length;
-    count.textContent = document.documentElement.lang === 'ja' ? total + '枚を選択中' : total + ' selected';
+    const picks = Array.from(grid.querySelectorAll('input:checked'));
+    count.textContent = ja ? picks.length + '枚を選択中' : picks.length + ' selected';
+    showTrio(picks);
   }
   function choose(all) {
     grid.querySelectorAll('input').forEach(item => {
@@ -49,10 +97,25 @@
       dialog.showModal();
     });
   }
+  function restoreTrio() {
+    const match = /^#picks-(beach|cafe|weekend)-([bc]\d{2})-([bc]\d{2})-([bc]\d{2})$/.exec(location.hash);
+    if (!trio || !match) return false;
+    const day = buttons.find(button => button.dataset.set === match[1]);
+    if (!day) return false;
+    const ids = new Set(match.slice(2));
+    const available = Array.from(sets.get(day.dataset.set).querySelectorAll('input[data-shot]'));
+    if (ids.size !== 3 || available.filter(item => ids.has(item.dataset.shot)).length !== 3) return false;
+    openSet(day);
+    grid.querySelectorAll('input').forEach(item => { item.checked = ids.has(item.dataset.shot); });
+    showCount();
+    sample.scrollIntoView({block: 'start'});
+    return true;
+  }
+  days.hidden = false;
+  window.addEventListener('hashchange', restoreTrio);
   // Old English pins point to the original weekend challenge.
-  if (location.hash !== '#pick-three') {
+  if (!restoreTrio() && location.hash !== '#pick-three') {
     const beach = days.querySelector('[data-set="beach"]');
     if (beach && beach !== buttons[0]) openSet(beach);
   }
-  days.hidden = false;
 })();

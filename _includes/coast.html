@@ -18,7 +18,7 @@
   {% endif %}
     {% for photo in set.photos %}
     <label>
-      <input type="checkbox" aria-label="{{ photo[1] | escape }}" checked{% if photo[2] %} data-role="{{ photo[2] }}"{% endif %}>
+      <input type="checkbox" aria-label="{{ photo[1] | escape }}" data-shot="{{ photo[0] | split: '/' | last | replace: 'beach-', 'b' | replace: 'cafe-', 'c' }}" checked{% if photo[2] %} data-role="{{ photo[2] }}"{% endif %}>
       <img src="{{ '/assets/demo/' | append: photo[0] | append: '.jpg' | relative_url }}" width="306" height="306" alt="" loading="lazy">
       <span aria-hidden="true"></span>
     </label>
@@ -29,6 +29,17 @@
     <output aria-live="polite"></output>
     <button type="button" data-example-picks>{% if ja %}選んだ例{% else %}Show our 3{% endif %}</button>
     <button type="button" data-reset-picks>{% if ja %}リセット{% else %}Reset{% endif %}</button>
+  </div>
+  <small data-trio-hint hidden>{% if ja %}3枚を選ぶと、その組み合わせのリンクをコピーできます。{% else %}Keep three to get a link you can open on your iPhone.{% endif %}</small>
+  <div class="coast-trio" hidden>
+    <div class="coast-row">
+      <strong>{% if ja %}選んだ3枚{% else %}Your three photos{% endif %}</strong>
+      <button type="button" data-copy-trio>{% if ja %}リンクをコピー{% else %}Copy link to these 3{% endif %}</button>
+    </div>
+    <div class="coast-strip"></div>
+    <span role="status"></span>
+    <input type="text" readonly hidden aria-label="{% if ja %}選んだ3枚のリンク{% else %}Link to your three sample photos{% endif %}">
+    <p>{% if ja %}同じ3枚を選んだ状態で開くリンクです。iPhoneに保存するには、上の写真を1枚ずつ長押ししてください。{% else %}The link opens this set with your three picks checked. To save them on iPhone, touch and hold each preview above.{% endif %}</p>
   </div>
   <dialog aria-labelledby="change-title">
     <strong id="change-title">{% if ja %}今の選択をやり直しますか？{% else %}Replace your picks?{% endif %}</strong>

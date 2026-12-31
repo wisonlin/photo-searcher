@@ -134,6 +134,9 @@
   // External sources replace this sample link's default tag on the home page.
   campaigns.set('home_chat', 'ps_home_chat_20261231');
   campaigns.set('home_picks', 'ps_home_picks_20261231');
+  // A new link to a public trio has no information about the person who copied it.
+  campaigns.set('trio_en', 'ps_trio_en_20261231');
+  campaigns.set('trio_ja', 'ps_trio_ja_20261231');
   // The sample QR opens the same guide on another device, without an identifier.
   campaigns.set('tram_qr', 'ps_tram_qr_20261230');
   campaigns.set('shore_qr', 'ps_shore_qr_20261230');
