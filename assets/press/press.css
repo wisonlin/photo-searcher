@@ -13,6 +13,10 @@
 .press a:hover{color:var(--ink)}
 .press .task-links{font-size:15px;margin-top:14px;display:grid;justify-items:start;line-height:1.45}
 .press .task-links a{padding:9px 0}
+.press .press-downloads,.press .press-downloads a{display:flex;align-items:center;flex-wrap:wrap}
+.press .press-downloads{gap:0 22px;font-size:15px;margin-top:14px}
+.press .press-downloads a{gap:8px;min-height:44px}
+.press .press-downloads img{border-radius:8px}
 .press .format{font-size:11px;letter-spacing:.06em}
 .press .press-sr{position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%)}
 .press .dog,.press .notes{border-top:1px solid var(--line);padding:44px 0;scroll-margin-top:15px}

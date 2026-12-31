@@ -3,6 +3,8 @@
   const entries = [
     ['appinquirer.com', 'inquirer', '20261221'],
     ['getindieapps.com', 'getindie', '20261231'],
+    ['iphoneapplicationlist.com', 'iphonelist', '20261231'],
+    ['iapp4me.com', 'iapp4me', '20261231'],
     ['techtools.cz', 'techtools', '20261221'],
     ['startupbase.io', 'startupbase'],
     ['tinylaunch.com', 'tinylaunch'],

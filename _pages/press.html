@@ -49,6 +49,10 @@ examples:
       <p class="eyebrow">Media kit · iPhone</p>
       <h1>Try <em>PhotoSearcher</em></h1>
       <p class="lead">Find a photo in your own library by describing the scene, adding a date or place, or starting with a similar shot.</p>
+      <div class="press-downloads">
+        <a href="{{ '/assets/press/PhotoSearcher.png' | relative_url }}" download="PhotoSearcher.png"><img src="{{ '/assets/icon.png' | relative_url }}" alt="" width="36" height="36">Save app icon <span class="format">PNG · 1024 × 1024</span></a>
+        <a href="#editorial">Image use</a>
+      </div>
     </div>
     {% include download.html %}
   </header>
@@ -68,6 +72,14 @@ examples:
         </div>
       </section>
     {% endfor %}
+  </section>
+  <section class="notes" id="editorial" aria-labelledby="image-use">
+    <h2 id="image-use">Editorial images</h2>
+    <dl>
+      <dt>App icon</dt><dd><a href="{{ '/assets/press/PhotoSearcher.png' | relative_url }}" download="PhotoSearcher.png">PhotoSearcher icon</a> · 1024 × 1024 PNG</dd>
+      <dt>Screenshots</dt><dd>Choose <strong>Save screenshot</strong> under any of the four examples above for a full-size JPG. For the <a href="#picks">Smart Picks example</a>, you can also <a href="{{ '/guides/choose-photos-to-share-iphone/#share-two' | relative_url }}">try picking two of three on your iPhone</a> with the sample photos.</dd>
+      <dt>Permission</dt><dd>To request permission to use an image in an article or video, <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20editorial%20images">email the developer</a> with the publication name and the files you’d like to use.</dd>
+    </dl>
   </section>
   <section class="dog" id="dog-photos" aria-labelledby="dog-heading">
     <div>
