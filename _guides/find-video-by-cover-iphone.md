@@ -2,10 +2,13 @@
 layout: walkthrough
 guide: 0.6
 title: How to find an iPhone video by its cover
-description: Find a clip in your iPhone library by describing its thumbnail. See a 12-second coffee video turn up alongside photos, then try a nearby shot if the cover looks different.
+description: Describe a video cover, filter iPhone search results to show only videos and play the clip. Try it with three Yellowstone videos and three look-alike photos.
 thumbnail: latte
-share_image: /assets/screens/coffee-search.webp
-share_alt: A 12-second coffee video appears between a photo of a barista and a blue cup of coffee.
+share_image: /assets/yellowstone/mixed.webp
+share_alt: A still photo and an eight-second video appear together in a search for bison in snow.
+trial: Try finding the snowy bison video
+trial_anchor: bison
+clip_practice: true
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_cover_web_20261229&mt=8"
 lead: You remember milk swirling into a cup. Was it a photo or a video? Describe what you saw. PhotoSearcher shows photos and video covers together.
 credit: 32 AI-generated photos and a 12-second clip made from a still photo
@@ -19,6 +22,12 @@ steps:
     alt: The coffee video is open with a play button and the capture time below.
     caption: In the app, tap play to confirm. This sample clip holds the same picture for 12 seconds.
 ---
+## How to see only videos
+
+To browse all your videos, open [Apple Photos](https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27) on iPhone and filter your library to **Videos**.
+
+To narrow a search in PhotoSearcher, tap the **sliders** at the top right of the results, then **Media Type** → **Videos**. Your search stays in place. Choose **All Media** to bring the photos back.
+
 ## Start with the thumbnail
 
 1. In PhotoSearcher, allow access to the clip or a group of recent photos and videos. Let indexing finish.

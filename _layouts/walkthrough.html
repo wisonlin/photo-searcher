@@ -37,4 +37,5 @@ layout: default
     {% include download.html %}
   </div>
 </article>
+{% if page.clip_practice %}{% include clip-practice.html %}{% endif %}
 {% if language == 'en' %}{% include guides.html %}{% endif %}

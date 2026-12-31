@@ -119,6 +119,7 @@
   campaigns.set('th_ball', 'ps_th_ball_20261230');
   campaigns.set('th_jp_picks', 'ps_th_jp_picks_20261231');
   campaigns.set('th_closest', 'ps_th_closest_20261231');
+  campaigns.set('th_bison', 'ps_th_bison_20261231');
   campaigns.set('pin_shore', 'ps_pin_shore_20261230');
   campaigns.set('pin_midnight', 'ps_pin_midnight_20261230');
   campaigns.set('pin_cover', 'ps_pin_cover_20261231');

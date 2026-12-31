@@ -1,0 +1,56 @@
+{% assign park = '/assets/yellowstone/' | relative_url %}
+<section id="bison" class="wrap article" aria-labelledby="bison-title">
+  <div class="copy">
+    <span class="eyebrow">Try it here · Yellowstone</span>
+    <h2 id="bison-title">Find the clip in the snow</h2>
+    <p>Two thumbnails look almost the same. Switch to <strong>Videos</strong> and play the clip of a bison pushing snow aside.</p>
+    <fieldset class="clip-filter">
+      <legend>Media Type</legend>
+      <input type="radio" id="bison-all" name="bison-filter" checked>
+      <label for="bison-all">All Media · 6</label>
+      <input type="radio" id="bison-videos" name="bison-filter">
+      <label for="bison-videos">Videos · 3</label>
+      <div class="clip-grid">
+        <img loading="lazy" width="620" height="349" src="{{ park }}snow-still.webp" alt="Still photo of a bison with its nose in the snow">
+        <a href="{{ park }}snow.mp4" aria-label="Play bison in snow, 8 seconds">
+          <img loading="lazy" width="620" height="348" src="{{ park }}snow-frame.webp" alt="">
+          <span aria-hidden="true">▶ 0:08</span>
+        </a>
+        <a href="{{ park }}graze.mp4" aria-label="Play bison grazing, 6 seconds">
+          <img loading="lazy" width="620" height="348" src="{{ park }}graze-frame.webp" alt="">
+          <span aria-hidden="true">▶ 0:06</span>
+        </a>
+        <img loading="lazy" width="620" height="349" src="{{ park }}graze-still.webp" alt="Still photo of a bison in tall grass">
+        <a href="{{ park }}bison.mp4" aria-label="Play bison herd in the valley, 10 seconds">
+          <img loading="lazy" width="620" height="348" src="{{ park }}bison-frame.webp" alt="">
+          <span aria-hidden="true">▶ 0:10</span>
+        </a>
+        <img loading="lazy" width="620" height="349" src="{{ park }}bison-still.webp" alt="Still photo of the herd in the valley">
+      </div>
+    </fieldset>
+    <p class="clip-note">Try these six samples without sharing any photos.</p>
+    <h3>Try it on your iPhone</h3>
+    <p>In PhotoSearcher, we typed <strong>bison in snow</strong>. A photo came first. Tap the sliders at the top right, then <a href="{{ park }}kind.webp">Media Type</a> → <strong>Videos</strong>. Now the 8-second clip is first.</p>
+    {% include download.html %}
+    <p class="clip-note">Search uses the cover only. For a moment later in the clip, try a photo from the same outing and check the <a href="{{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}">30 minutes around it</a>.</p>
+  </div>
+  <figure>
+    <a class="phone" href="{{ park }}mixed.webp">
+      <img loading="lazy" width="768" height="1670" src="{{ park }}mixed.webp" alt="PhotoSearcher shows a still and an eight-second video together as the two closest matches.">
+    </a>
+    <a class="phone" href="{{ park }}videos.webp">
+      <img loading="lazy" width="768" height="1670" src="{{ park }}videos.webp" alt="With Videos selected, the snowy bison clip comes first, followed by two summer videos.">
+    </a>
+    <figcaption>PhotoSearcher 2.8.12 · iPhone simulator<br><a href="{{ park }}kind.webp">See the Media Type menu</a></figcaption>
+  </figure>
+  <p class="clip-credit">Silent excerpts and stills from Yellowstone National Park. Public domain footage by NPS/Neal Herbert.
+    <a href="https://www.nps.gov/media/video/view.htm?id=15B086E7-155D-451F-67B4E1A5887873A4">Bison in Snow</a> ·
+    <a href="https://www.nps.gov/media/video/view.htm?id=FDC8AC8C-155D-451F-6709D7392955B151">Bison Grazing</a> ·
+    <a href="https://www.nps.gov/media/video/view.htm?id=FD5CDC9C-155D-451F-67CEF3254947F134">Bison Herd</a>
+  </p>
+  <dialog aria-labelledby="clip-title">
+    <form method="dialog"><strong id="clip-title"></strong><button autofocus>Close</button></form>
+    <video controls playsinline muted preload="none" width="960" height="540" aria-labelledby="clip-title"></video>
+  </dialog>
+</section>
+<script defer src="{{ park }}practice.js"></script>
