@@ -147,10 +147,26 @@ Save these three AI-generated pictures to try [PhotoSearcher for iPhone]({{ page
 
 <p class="saved-tip"><a href="{{ '/support/#saved-today' | relative_url }}">Can’t find the photos you just saved?</a></p>
 
-1. In the iPhone picker, [sort by Added]({{ '/support/#sort-by-added' | relative_url }}) if available and allow all three. In PhotoSearcher, select all three in the grid and tap the wand. In our test, each photo got its own checkmark.
-2. Uncheck **Nap**. Look for checkmarks on **Ball** and **Puppy** only.
-3. Tap **Share 2** inside Smart Picks. You can close the share sheet without sending anything.
+1. In the iPhone picker, [sort by Added]({{ '/support/#sort-by-added' | relative_url }}) if available and allow all three. In PhotoSearcher, press and hold one photo, tap the other two, then tap the wand.
+2. Find the **sleeping dog**. It was last in our Library and moved to the middle in Smart Picks. Tap its checkmark. Only **Ball** and **Puppy** should be checked.
+3. Tap **Share 2** at the bottom of Smart Picks. You can close the share sheet without sending anything.
 
-**Going back keeps your original selection.** When we returned to the grid, all three photos were still selected there. To share just the two picks, use the numbered button inside Smart Picks.
+## Why does the Library still say 3? {#share-count}
+
+The Library remembers the three photos you started with. Smart Picks keeps a separate list of what you want to send. **To share just two, stay in Smart Picks.**
+
+<figure class="tram-proof">
+  <a href="{{ '/assets/screens/picks-en-share-two.webp' | relative_url }}">
+    <img src="{{ '/assets/screens/picks-en-share-two.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="In Smart Picks the sleeping dog in the middle is unchecked. The bottom button says Share 2.">
+    Share 2 in Smart Picks
+  </a>
+  <a href="{{ '/assets/screens/picks-en-back-three.webp' | relative_url }}">
+    <img src="{{ '/assets/screens/picks-en-back-three.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="Back in Library, all three photos are checked. The sleeping dog is on the right.">
+    3 selected in Library
+  </a>
+  <figcaption>We gave PhotoSearcher 2.8.13 access to just these three AI-generated photos in an iPhone simulator. The share sheet offered “Save 2 Images”. We closed it without saving or sending. All three originals stayed in Photos.</figcaption>
+</figure>
+
+<p class="tram-feedback">Did the count change where you expected? <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20Smart%20Picks%20count">Tell us which screen and number you saw.</a> No photos needed.</p>
 
 Smart Picks works with photos only. To start from one picture and look for more like it, try [finding similar photos]({{ '/guides/find-similar-photos-iphone/' | relative_url }}).
