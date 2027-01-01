@@ -21,3 +21,40 @@
     <a href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
   </div>
 </figure>
+<details id="timed-clips" class="still-files">
+  <summary>{% if page.lang == 'ja' %}iOS 27で試す（動画3本、2.4 MB）{% else %}Try on iOS 27 with three clips (2.4 MB){% endif %}</summary>
+  <div data-timed-clips>
+    {% if page.lang == 'ja' %}
+    <p>群れを撮った10秒の動画から、17分前のアップを探してみましょう。下の3本を「写真」に保存してください。</p>
+    <button type="button" hidden>動画3本の共有メニューを開く</button>
+    <p role="status" data-ready="共有メニューからビデオを保存できます。1本ずつ開いて保存することもできます。">1本ずつ開き、共有メニューからビデオを保存できます。</p>
+    {% else %}
+    <p>Can you find the close-up taken 17 minutes before the herd shot? Save these three silent clips to Photos. They include the times we set for the exercise.</p>
+    <button type="button" hidden>Open share sheet for three clips</button>
+    <p role="status" data-ready="Save the videos from the share sheet or open them one at a time.">Open each clip and use the share menu to save it to Photos.</p>
+    {% endif %}
+    {% for scene in site.data.from_still %}
+    <div class="still-pair">
+      <strong>{% if page.lang == 'ja' %}{{ scene.ja }}{% else %}{{ scene.en }}{% endif %}</strong>
+      <a href="{{ park }}timed-{{ scene.id }}.mp4">{% if page.lang == 'ja' %}{{ scene.seconds }}秒の動画を開く{% else %}Open {{ scene.seconds }}s clip{% endif %}</a>
+    </div>
+    {% endfor %}
+    {% if page.lang == 'ja' %}
+    <ol>
+      <li>iOS 27の「写真」で群れの動画（10秒）を一時停止し、「…」から1コマを写真として保存します。</li>
+      <li>PhotoSearcherにその写真と動画3本へのアクセスを許可します。<a href="#settings">この4件だけを選べます</a>。</li>
+      <li>準備が終わったら、保存した写真を開きます。カレンダーで「前後30分」を選び、6秒の動画を再生します。</li>
+    </ol>
+    <p>表示時刻や日付はタイムゾーンによって変わります。3本の時刻がすべて保存時刻になった場合は、<a href="#clip-time">上の画面</a>で結果を確認できます。</p>
+    <p><a href="{{ page.appstore_link | escape }}">App StoreでPhotoSearcherを見る</a>。許可した写真と動画は新しい順に合計500件まで無料で検索できます。それ以前のものは買い切りです。</p>
+    {% else %}
+    <ol>
+      <li>In Photos on iOS 27, pause the 10-second herd clip. Tap <strong>…</strong> and choose <strong>Save Video Frame as Photo</strong>.</li>
+      <li>Give PhotoSearcher access to the saved frame and the three clips. You can <a href="{{ '/support/#selected-photos' | relative_url }}">select just these four items</a>.</li>
+      <li>After indexing, open the saved photo. Tap the calendar, choose <strong>± 30 min</strong> and play the 6-second clip.</li>
+    </ol>
+    <p>Your time zone can change the clock times and even the date. If all three clips show the time you saved them, <a href="#clip-time">compare the screens above</a>.</p>
+    <p><a href="{{ page.appstore_link | escape }}">Open PhotoSearcher on the App Store</a>. The latest 500 photos and videos you allow are free to search. Older items need a one-time unlock.</p>
+    {% endif %}
+  </div>
+</details>

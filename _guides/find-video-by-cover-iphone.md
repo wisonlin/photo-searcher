@@ -30,6 +30,8 @@ If you used [Save Video Frame as Photo in iOS 27](https://support.apple.com/guid
 
 To find other takes, open [the saved frame]({{ '/assets/yellowstone/frame-still.webp' | relative_url }}) in PhotoSearcher and tap the **calendar** beside its date. Switch from **All Day** to **± 30 min**.
 
+[Try the same three clips on iOS 27](#timed-clips) or switch views below.
+
 {% include clip-time.html %}
 
 Our 10:22 frame led to two videos. The **0:10** clip [played the original scene]({{ '/assets/yellowstone/frame-playing.webp' | relative_url }}). The **0:06** clip showed a closer view from 17 minutes earlier. The 3:45 p.m. clip dropped out.

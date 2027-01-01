@@ -65,6 +65,8 @@ steps:
 
 PhotoSearcherで[10時22分の写真]({{ '/assets/yellowstone/frame-still.webp' | relative_url }})を開き、撮影日時の右にあるカレンダーをタップ。「終日」から「前後30分」に切り替えます。
 
+[iOS 27で同じ動画3本を使って試す](#timed-clips)こともできます。
+
 {% include clip-time.html %}
 
 **6秒**の動画は、17分前の10時5分に撮ったバイソンのアップです。**10秒**の動画は写真の元になった映像です。15時45分の動画は時間の範囲から外れました。
