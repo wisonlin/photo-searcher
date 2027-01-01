@@ -3,8 +3,11 @@ layout: walkthrough
 guide: 0.8
 title: How to choose photos to share without deleting any
 description: Choose three travel photos with Smart Picks or select 20 by hand on iPhone. Swap one photo, keep the other 19 in order and check the count before sharing.
-trial: Pick a day and choose three here
-trial_anchor: choose-day
+pick_tasks:
+  - [share-two, Share 2 of 3, Check the count]
+  - [choose-day, Pick 3 of 9, Try travel photos]
+  - [compare-shots, Similar shots, Compare a stack]
+  - [more-than-nine, Picked 20?, Swap one photo]
 shortlist:
   - [coast/cafe-15, café at sunset]
   - [coast/cafe-12, Ferris wheel]
@@ -73,7 +76,7 @@ thumbnail: retriever
 share_image: /assets/screens/nine-of-32.webp
 share_alt: Nine photos from a weekend at the coast. A puppy in a red bandana is in the middle of the top row.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_picks_web_20261229&mt=8"
-lead: One weekend, 32 photos. Leave the puppy portrait out, then add the shot with the tennis ball. All 32 originals stay in Photos.
+lead: Choose what to send in PhotoSearcher for iPhone. Keep every original in Apple Photos.
 credit: 32 AI-generated sample photos
 steps:
   - label: 9 picks
@@ -94,8 +97,6 @@ steps:
     caption: Tap Use This Photo to include the shot with the ball. Share returns to 9 with the other eight picks unchanged.
 ---
 [日本語で日付を選び、旅行の写真を3枚に絞る]({{ '/guides/choose-photos-to-share-iphone-ja/' | relative_url }})
-
-Already picked 20? [Try swapping one without starting over](#more-than-nine).
 
 ## Pick three photos {#choose-day}
 
@@ -182,11 +183,25 @@ Smart Picks suggests up to nine. For a longer list, open **Library** in PhotoSea
 
 Return to **Library** and select the still photos in the order you want. [Make numbered JPEG copies and save them to Files]({{ '/guides/batch-resize-iphone-photos/' | relative_url }}). The first photo you select gets 001.
 
-## Try sharing two out of three {#share-two}
+<section id="share-example" aria-labelledby="share-two" markdown="1">
+## Share 2 of 3 photos {#share-two}
 
-Save these three AI-generated pictures to try [PhotoSearcher for iPhone]({{ page.appstore_link }}). You can [allow access to just these photos]({{ '/support/#selected-photos' | relative_url }}).
+Uncheck the sleeping dog in **Smart Picks** and tap **Share 2** there. Back in **Library**, all three are still selected.
 
-{% include save-samples.html count=3 handoff="picks-qr" qr_size=147 %}
+<details id="share-film">
+  <summary>Watch the 15-second example</summary>
+  <figure>
+    <video width="540" height="960" controls muted playsinline preload="none"
+           poster="{{ '/assets/demo/two-of-three.webp' | relative_url }}"
+           aria-label="How to share two photos from a set of three in Smart Picks">
+      <source src="{{ '/assets/demo/two-of-three.mp4' | relative_url }}" type="video/mp4">
+      <track src="{{ '/assets/demo/two-of-three.vtt' | relative_url }}" kind="captions" srclang="en" label="English">
+    </video>
+    <figcaption><a href="{{ '/assets/demo/two-of-three.mp4' | relative_url }}">Open video</a> · PhotoSearcher 2.8.13 · iPhone simulator</figcaption>
+  </figure>
+</details>
+
+To try [PhotoSearcher for iPhone]({{ page.appstore_link }}), save all three AI samples. You can [limit access to these photos]({{ '/support/#selected-photos' | relative_url }}).
 
 <div class="shore-trio" data-samples>
   <figure>
@@ -202,6 +217,8 @@ Save these three AI-generated pictures to try [PhotoSearcher for iPhone]({{ page
     <figcaption>Puppy</figcaption>
   </figure>
 </div>
+
+{% include save-samples.html count=3 button="Open 3 samples to save" handoff="picks-qr" qr_size=147 %}
 
 <p class="saved-tip"><a href="{{ '/support/#saved-today' | relative_url }}">Can’t find the photos you just saved?</a></p>
 
@@ -226,5 +243,7 @@ The Library remembers the three photos you started with. Smart Picks keeps a sep
 </figure>
 
 <p class="tram-feedback">Did the count change where you expected? <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20Smart%20Picks%20count">Tell us which screen and number you saw.</a> No photos needed.</p>
+
+</section>
 
 Smart Picks works with photos only. To start from one picture and look for more like it, try [finding similar photos]({{ '/guides/find-similar-photos-iphone/' | relative_url }}).

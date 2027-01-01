@@ -4,7 +4,7 @@ layout: default
 {% assign language = page.lang | default: 'en' %}
 {% assign labels = site.data.guide_labels[language] %}
 <article class="wrap article walkthrough">
-  <header class="copy{% if page.video_clues %} video-intro{% endif %}">
+  <header class="copy{% if page.video_clues %} video-intro{% elsif page.pick_tasks %} pick-intro{% endif %}">
     {% if page.translation %}
     <a class="eyebrow" href="{{ page.translation | relative_url }}" hreflang="en">Ver la guía en inglés →</a>
     {% elsif language == 'ja' %}
@@ -22,6 +22,12 @@ layout: default
       <a href="#bison">The scene<span>Try “bison in snow”</span></a>
       <a href="{{ '/guides/find-iphone-videos-by-month/' | relative_url }}">A month<span>Sort by date</span></a>
       <a href="#remember-the-street-but-forgot-the-date">A place<span>Use an address</span></a>
+    </nav>
+    {% elsif page.pick_tasks %}
+    <nav class="pick-tasks" aria-label="Choose a photo task">
+      {% for task in page.pick_tasks %}
+      <a href="#{{ task[0] | escape }}">{{ task[1] | escape }}<span>{{ task[2] | escape }}</span></a>
+      {% endfor %}
     </nav>
     {% elsif page.trial %}<p><a href="#{{ page.trial_anchor | default: 'try-three' | escape }}">{{ page.trial | escape }} ↓</a></p>{% endif %}
   </header>
@@ -55,6 +61,13 @@ layout: default
         <figcaption id="caption-{{ forloop.index }}">{{ step.caption | escape }}</figcaption>
       </figure>
     {% endfor %}
+    {% if page.pick_tasks %}
+    <figure class="pair-screen">
+      <div class="phone"><img src="{{ '/assets/screens/picks-en-share-two.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="Only the dog with the ball and the puppy are checked. Share 2 is at the bottom."></div>
+      <figcaption>Use Share 2 in Smart Picks. The Library keeps your starting selection.</figcaption>
+      <small>PhotoSearcher 2.8.13 · {{ labels.device }}<br>3 AI-generated sample photos</small>
+    </figure>
+    {% endif %}
     {% if page.shortlist %}
     <figure class="shortlist-screen">
       <div class="phone"><img src="{{ '/assets/screens/picks-en-review-twenty.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="In the list of 20 selected photos, the café is first. Each row has a minus button."></div>

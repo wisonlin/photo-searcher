@@ -48,6 +48,11 @@
 
   sample.hidden = false;
 
+  const film = document.getElementById('share-film');
+  film?.addEventListener('toggle', () => {
+    if (!film.open) film.querySelector('video').pause();
+  });
+
   // Show the matching simulator screen beside the exercise on wide displays.
   const screens = document.querySelector('.walk-steps');
   if (screens && 'IntersectionObserver' in window) {
@@ -55,5 +60,12 @@
       screens.classList.toggle('show-shortlist', entry.isIntersecting);
     });
     observer.observe(sample);
+    const example = document.getElementById('share-example');
+    if (example) {
+      const pair = new IntersectionObserver(([entry]) => {
+        screens.classList.toggle('show-pair', entry.isIntersecting);
+      });
+      pair.observe(example);
+    }
   }
 })();

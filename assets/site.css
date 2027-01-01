@@ -407,6 +407,24 @@ html:lang(ja) .get{white-space:nowrap}
  html:lang(ja) .walk-steps .phone{--width:min(224px,100%,27vh)}
 }
 /* The web shortlist mirrors the order of the manual selection in Library. */
+.pick-tasks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:18px 0;align-items:stretch}
+.pick-tasks a{display:block;padding:11px 13px;border-radius:13px;border:1px solid var(--line);background:white;font-size:17px;line-height:1.35;font-weight:650}
+.pick-tasks span{display:block;color:var(--rust);font-weight:500;font-size:14px;margin-top:3px}
+.pick-tasks a:hover,.pick-tasks a:focus-visible{border-color:var(--rust)}
+#share-example .shore-trio{margin:14px 0}
+#share-film{margin:14px 0;border:1px solid var(--line);border-radius:14px;background:white;text-align:center}
+#share-film summary{min-height:44px;cursor:pointer;padding:10px;color:var(--rust);font-size:16px;font-weight:600}
+#share-film video{display:block;width:min(100%,315px,42svh);height:auto;margin:auto;border-radius:12px;background:#1c2330}
+#share-film figcaption{padding:9px 12px;font-size:14px;color:var(--muted)}
+@media(max-width:480px){
+ .walkthrough:has(.pick-intro){padding-top:12px}
+ .pick-intro h1{margin:12px 0;font-size:clamp(32px,9.25vw,38px)}
+ .pick-intro p{font-size:16px;line-height:1.45}
+}
+@media(max-width:380px){
+ .pick-tasks a{font-size:16px;padding:10px}
+ .pick-tasks span{font-size:13px}
+}
 .shortlist{max-width:392px;margin:20px 0;border-block:1px solid var(--line);padding:14px 0;font-size:15px;line-height:1.4}
 .shortlist-heading,.shortlist-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .shortlist-heading{flex-wrap:wrap;gap:4px 12px}
@@ -426,7 +444,8 @@ html:lang(ja) .get{white-space:nowrap}
 .shortlist-row button:disabled{visibility:hidden}
 .copy .shortlist p{font-size:15px;line-height:1.45;margin-bottom:0}
 @media (min-width:761px){
- .walk-steps.show-shortlist>:not(.shortlist-screen){display:none}
+ .walk-steps.show-pair>:not(.pair-screen),.walk-steps.show-shortlist>:not(.shortlist-screen){display:none}
+ .walk-steps.show-pair .pair-screen{display:block;margin-top:0}
  .walk-steps.show-shortlist .shortlist-screen{display:block;margin-top:0}
  .shortlist-screen small{display:block;margin-top:12px}
  #more-than-nine:target+.chapter-store{display:block}
