@@ -28,6 +28,7 @@
     ['richmondcameraclub.co.uk', 'rccuk', '20270101'],
     ['ultimatefreetools.com', 'ultfree', '20270101'],
     ['appleworldhellas.com', 'awh_web', '20270101'],
+    ['dovelyne.com', 'dov_web', '20270101'],
     ['gadgetlistings.com', 'gadget_web', '20270101'],
     // Keep both Spotlight referrals distinct from the submitted App Store URLs.
     ['devscope.love', 'devscope_web', '20270101'],
