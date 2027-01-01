@@ -10,13 +10,30 @@ share_alt: A yellow tram on a Lisbon street between blue tiles and pink flowers,
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_crop_web_20261222&mt=8"
 ---
 <article>
-  <section class="hero wrap crop-guide" aria-labelledby="crop-title">
+  <section id="chat-ko" class="hero wrap crop-guide" aria-labelledby="crop-title">
     <div class="pitch">
-      <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a> · <a href="{{ page.translation | relative_url }}" lang="es" hreflang="es">En español</a>
-      <h1 id="crop-title">Find the<br><em>uncropped photo.</em></h1>
-      <p class="lead">A friend sends back a tiny square of a yellow tram. You want the whole street. If the wider shot is still in your iPhone library, you can search for it with that square.</p>
-      {% include download.html %}
-      <a class="compare-link" href="#try-the-tram">Try two sample photos on your iPhone <span aria-hidden="true">↓</span></a>
+      <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
+      <span class="crop-languages"><a href="{{ page.translation | relative_url }}" lang="es" hreflang="es">En español</a> · <a href="#chat-ko" class="crop-en" lang="ko">한국어</a><a href="#crop-title" class="crop-ko">English</a></span>
+      <h1 id="crop-title"><span class="crop-en">Find the<br><em>uncropped photo.</em></span><span class="crop-ko" lang="ko">카톡 사진으로<br><em>원본 찾기</em></span></h1>
+      <div class="crop-ko chat-steps" lang="ko">
+        <ol>
+          <li>카톡에서 사진이 보이도록 화면을 캡처하세요. 원본도 아이폰 사진 앱에 남아 있어야 해요.</li>
+          <li>PhotoSearcher에서 <strong lang="en">By Photo</strong> 또는 <strong lang="en">Search by Photo</strong>를 누르고 <strong lang="en">Screenshots</strong>에서 캡처를 고르세요.</li>
+          <li>말풍선은 빼고 <a href="{{ '/assets/screens/chat-three-frame.webp' | relative_url }}">사진만 테두리 안에</a> 맞추세요. <strong lang="en">Find Original</strong>을 눌러 후보를 비교하세요.</li>
+        </ol>
+        <p>예시에서는 <a href="{{ '/assets/screens/chat-three-paws.webp' | relative_url }}">12시 8분 사진</a>을 열고 달력에서 <strong lang="en">± 30 min</strong>을 선택해 <a href="{{ '/assets/screens/chat-three-jump.webp' | relative_url }}">1분 전의 점프 사진</a>도 찾았어요.</p>
+        <p>캡처와 원본 모두 접근을 허용해 주세요. 앱 화면은 영어, 일본어, 중국어로 제공돼요. 예시는 AI로 만든 사진을 사용한 아이폰 시뮬레이터 화면이에요.</p>
+        <div class="download">
+          <a class="get" href="{{ page.appstore_link | escape }}" lang="en">App Store <span aria-hidden="true">↗</span></a>
+          <p>허용한 사진과 동영상을 합쳐 촬영일 기준 최신 500개까지 무료예요. 더 오래된 항목은 한 번만 구매하면 돼요.</p>
+        </div>
+        <a class="compare-link" href="#try-chat">강아지 예시 사진으로 연습하기 (영어) <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="crop-en">
+        <p class="lead">A friend sends back a tiny square of a yellow tram. You want the whole street. If the wider shot is still in your iPhone library, you can search for it with that square.</p>
+        {% include download.html %}
+        <a class="compare-link" href="#try-the-tram">Try two sample photos on your iPhone <span aria-hidden="true">↓</span></a>
+      </div>
     </div>
     <fieldset class="crop-view">
       <legend>Compare the two photos</legend>
@@ -64,11 +81,11 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
     <p>Drag the corners around the picture, leaving out the chat bubbles. Tap <strong>Find Original</strong>. You can compare the results in <strong>Possible Originals</strong> without changing the screenshot. <a href="#try-chat">Try it with a sample chat</a>.</p>
     <figure>
       <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3%">
-        <a href="{{ '/assets/picker-289/screenshots.jpg' | relative_url }}"><img src="{{ '/assets/picker-289/screenshots.jpg' | relative_url }}" width="585" height="1272" loading="lazy" style="display:block;width:100%;height:auto" alt="Screenshots shows two chat images. The first shows a dog with a tennis ball."></a>
-        <a href="{{ '/assets/picker-289/editor.jpg' | relative_url }}"><img src="{{ '/assets/picker-289/editor.jpg' | relative_url }}" width="585" height="1272" loading="lazy" style="display:block;width:100%;height:auto" alt="The crop frame surrounds the dog photo and leaves out the messages."></a>
-        <a href="{{ '/assets/picker-289/originals.jpg' | relative_url }}"><img src="{{ '/assets/picker-289/originals.jpg' | relative_url }}" width="585" height="1272" loading="lazy" style="display:block;width:100%;height:auto" alt="Possible Originals shows the wider beach photo at the top left after comparing 25 photos."></a>
+        <a href="{{ '/assets/screens/chat-three-frame.webp' | relative_url }}"><img src="{{ '/assets/screens/chat-three-frame.webp' | relative_url }}" width="768" height="1670" loading="lazy" style="display:block;width:100%;height:auto" alt="The crop frame surrounds the dog photo and leaves out the chat bubbles."></a>
+        <a href="{{ '/assets/screens/chat-three-paws.webp' | relative_url }}"><img src="{{ '/assets/screens/chat-three-paws.webp' | relative_url }}" width="768" height="1670" loading="lazy" style="display:block;width:100%;height:auto" alt="The full photo shows the dog’s paws below the crop. The calendar is beside the time, 12:08."></a>
+        <a href="{{ '/assets/screens/chat-three-jump.webp' | relative_url }}"><img src="{{ '/assets/screens/chat-three-jump.webp' | relative_url }}" width="768" height="1670" loading="lazy" style="display:block;width:100%;height:auto" alt="The dog jumps for the ball at 12:07, a minute before the shot in the chat."></a>
       </div>
-      <figcaption style="max-width:none;margin-top:12px">Compare the December 21 and 25 crops on the right with the December 14 photo at the top left. You can see the dog’s paws in the wider shot. Tap any simulator screen to enlarge it.</figcaption>
+      <figcaption style="max-width:none;margin-top:12px">The chat shows the dog’s face. The 12:08 photo shows his paws, too. From there we tapped the calendar and chose ± 30 min to find the jump at 12:07. Tap a screen to enlarge it. We used PhotoSearcher 2.8.10 on an iPhone simulator with a mock chat and two AI-generated photos.</figcaption>
     </figure>
     <p><a href="{{ '/assets/demo/find-original.mp4' | relative_url }}">Watch the 17-second beach demo</a> with AI-generated sample photos. We recorded it in the iPhone simulator with version 2.8.8, so the photo picker looks different.</p>
     <div class="tram-check">
@@ -206,4 +223,14 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
     </section>
   </section>
 </article>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // A linked section wins over the directory’s default language.
+    const hero = document.getElementById('chat-ko');
+    const source = new URL(hero.querySelector('.eyebrow').href).searchParams.get('ps_from');
+    const showIntro = () => hero.classList.toggle('from-cozit', !location.hash && source === 'cozit');
+    showIntro();
+    window.addEventListener('hashchange', showIntro);
+  });
+</script>
 {% include guides.html %}

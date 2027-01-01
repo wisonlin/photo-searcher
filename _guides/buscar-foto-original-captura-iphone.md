@@ -8,27 +8,25 @@ description: ¿Solo tienes un recorte de WhatsApp? Aprende a buscar la foto comp
 lead: En el chat se ve al perro con la pelota. Para imprimir la foto quieres que se vean también las patas. Si la foto completa sigue en tu fototeca, puedes usar la captura como pista.
 trial: Probar con tres imágenes de ejemplo
 thumbnail: retriever
-share_image: /assets/picker-289/originals.jpg
-share_alt: La foto del perro de cuerpo entero aparece arriba a la izquierda. A la derecha se ven dos copias recortadas.
+share_image: /assets/demo/ball/catch.jpg
+share_alt: Un perro corre por la playa con una pelota en la boca. Se le ven las patas que faltaban en el recorte.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_recorte_web_20261229&mt=8"
-demo_version: 2.8.9
-start_step: 3
-screen_width: 585
-screen_height: 1272
-credit: Fotos de ejemplo generadas con IA y fechas simuladas.
+demo_version: 2.8.10
+start_step: 2
+credit: Dos fotos generadas con IA, un chat simulado y fechas de ejemplo.
 steps:
-  - label: Captura
-    path: /assets/picker-289/screenshots.jpg
-    alt: Dos capturas en la pestaña Screenshots. La de la izquierda muestra un perro con una pelota.
-    caption: En Screenshots, toca la captura con el perro. Aquí aparece a la izquierda.
   - label: Recorte
-    path: /assets/picker-289/editor.jpg
-    alt: El recuadro naranja incluye la foto del perro y deja fuera los dos mensajes.
-    caption: Incluye la pelota, el pañuelo y la orilla. Deja fuera los mensajes del chat.
-  - label: Resultado
-    path: /assets/picker-289/originals.jpg
-    alt: Tras comparar 25 fotos, la del 14 de diciembre muestra las patas del perro. Las copias del 21 y del 25 solo muestran la cabeza y el pañuelo.
-    caption: Fíjate en las patas del perro arriba a la izquierda. Toca «Captura» y «Recorte» para ver cómo llegamos aquí.
+    file: chat-three-frame
+    alt: El marco naranja rodea la foto del perro y deja fuera los mensajes.
+    caption: Ajusta el marco al borde de la foto y toca Find Original.
+  - label: Original
+    file: chat-three-paws
+    alt: En la foto de las 12:08 se ven las patas del perro por debajo del recorte.
+    caption: ¿Ves las patas? Para buscar otra toma, toca el calendario junto a la hora y elige ± 30 min.
+  - label: Salto
+    file: chat-three-jump
+    alt: El perro salta para atrapar la pelota a las 12:07, un minuto antes de la otra foto.
+    caption: Un minuto antes de llevar la pelota en la boca, el perro saltó para atraparla.
 ---
 
 ## ¿Buscas el mensaje o la foto completa?
@@ -45,13 +43,13 @@ Un recorte que guardaste desde WhatsApp es un archivo aparte. La opción de desh
 
 ## ¿De qué día es la foto?
 
-La captura puede ser de hoy y la foto de hace años. En el ejemplo, las dos copias son del 21 y del 25 de diciembre. La foto completa es del **14 de diciembre**. Si recuerdas el día de playa, prueba primero con esa fecha en Fotos.
+La captura puede ser de hoy y la foto de hace años. En el ejemplo, la imagen del chat es del 21 de diciembre. La foto completa es del **14 de diciembre**. Si recuerdas el día de playa, prueba primero con esa fecha en Fotos.
 
 ## Si solo tienes la captura
 
 Antes de probar, comprueba que la app tenga acceso a la captura y a la foto que buscas. Puedes buscar gratis entre tus 500 fotos y vídeos autorizados más recientes, en total. Para incluir los anteriores hace falta una compra única.
 
-1. Abre **PhotoSearcher** y toca **Search by Photo**. En **Screenshots**, elige la captura. Si la guardaste como imagen, búscala en **All Media** y toca **Crop & Search** si aparece la lista de fotos similares.
+1. Abre **PhotoSearcher** y toca **By Photo** o **Search by Photo**. En **Screenshots**, elige la captura. Si la guardaste como imagen, búscala en **All Media** y toca **Crop & Search** si aparece la lista de fotos similares.
 2. Ajusta el marco a los bordes de la foto y toca **Find Original**. El archivo de la captura queda intacto.
 3. En **Possible Originals**, comprueba si coinciden detalles como la posición de la pelota. Mira qué hay fuera del recorte. Una foto parecida podría ser otra toma.
 
