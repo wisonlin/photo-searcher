@@ -14,6 +14,7 @@ layout: default
     {% endif %}
     <h1>{{ page.title | escape }}</h1>
     <p>{{ page.lead | escape }}</p>
+    {% if page.pixel_check %}<p><a href="#pixels">Check your photo’s dimensions ↓</a></p>{% endif %}
     {% if page.trial %}<p><a href="#{{ page.trial_anchor | default: 'try-three' | escape }}">{{ page.trial | escape }} ↓</a></p>{% endif %}
   </header>
   {% if page.walk_video %}

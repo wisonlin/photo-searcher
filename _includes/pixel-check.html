@@ -1,0 +1,49 @@
+<section id="pixels" class="px-check" aria-labelledby="px-title">
+  <div class="px-byline">
+    <a href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" width="28" height="28" alt="">PhotoSearcher</a>
+    <a href="#order">See real JPEGs ↑</a>
+  </div>
+  <h2 id="px-title">Will my photo fit?</h2>
+  <p>Swipe up in Photos to see the pixel dimensions. No upload needed.</p>
+  <div id="px-controls" hidden>
+    <fieldset>
+      <legend>Original photo <span>· px</span></legend>
+      <div class="px-pair">
+        <label>Width<input id="px-w" type="text" inputmode="numeric" autocomplete="off" value="3648"></label>
+        <label>Height<input id="px-h" type="text" inputmode="numeric" autocomplete="off" value="5472"></label>
+        <button type="button" id="px-swap" aria-label="Swap photo width and height" title="Swap photo width and height">Swap</button>
+      </div>
+    </fieldset>
+    <label class="px-mode">Size requirement
+      <select id="px-rule">
+        <option value="box">Maximum width and height</option>
+        <option value="max">Maximum long edge</option>
+        <option value="min">Minimum long edge</option>
+      </select>
+    </label>
+    <div class="px-pair" id="px-box">
+      <label>Max width (px)<input id="px-max-w" type="text" inputmode="numeric" autocomplete="off" value="1600"></label>
+      <label>Max height (px)<input id="px-max-h" type="text" inputmode="numeric" autocomplete="off" value="1200"></label>
+    </div>
+    <label id="px-limit" hidden>Long edge (px)<input id="px-long" type="text" inputmode="numeric" autocomplete="off" value="1200"></label>
+    <div class="px-answer" role="status" aria-live="polite" aria-atomic="true">
+      <strong id="px-result"></strong>
+      <span id="px-detail"></span>
+    </div>
+    <div id="px-next">
+      <a href="#export">How to make copies ↓</a>
+      <a class="get" href="{{ page.appstore_link | escape }}" aria-label="Get PhotoSearcher on the App Store">App Store ↗</a>
+    </div>
+    <details id="px-options">
+      <summary>Compare all three sizes</summary>
+      <table>
+        <caption>Estimated dimensions in Batch Export</caption>
+        <thead><tr><th scope="col">Setting</th><th scope="col">Width × height</th><th scope="col">Fits?</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </details>
+    <p class="px-note">These estimates keep the proportions and never enlarge a photo. Check the final dimensions and MB separately. If the rules require an original camera file, keep that file for submission.</p>
+  </div>
+  <p id="px-fallback">For a 1,600 × 1,200 px limit, check both sides. A 1,600 px portrait can be too tall. A 1,200 px long edge fits either way. If a form says <strong>at least</strong> 1,200 px, avoid shrinking below that size. <a href="#order">Compare two examples</a>.</p>
+</section>
+<script defer src="{{ '/assets/teton/check.js' | relative_url }}"></script>

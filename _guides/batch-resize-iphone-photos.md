@@ -2,8 +2,9 @@
 layout: walkthrough
 guide: 0.83
 demo_version: 2.8.12
+pixel_check: true
 title: Batch resize and number photos on iPhone
-description: Resize iPhone photos for a 1600 × 1200 limit. Compare a portrait and a landscape, number the JPEG copies in the order you choose and save them to Files.
+description: Check which iPhone photo sizes fit a width, height or long edge limit. Try a free pixel calculator, then batch resize and number JPEG copies in order.
 thumbnail: teton
 share_image: /assets/teton/Teton-002.jpg
 share_alt: The Teton Range across a bend in the Snake River in autumn.
@@ -25,7 +26,7 @@ steps:
   - label: Size
     file: teton-copies
     alt: JPEG, 1,600 px and Teton are selected. Two copies are ready. The first is 1067 by 1600 and the second is 1600 by 1067.
-    caption: In this example we picked the road first, set the long edge to 1,600 px and named the batch Teton. We tapped Generate copies, then Share or Save Files.
+    caption: This 1,600 px test made the road 400 px too tall for the form. To fit both photos, choose 1,200 px. Name the batch Teton, tap Generate copies, then Share or Save Files.
   - label: Files
     file: teton-browse
     alt: The Files app shows Teton-001 at 591 KB and Teton-002 at 699 KB in On My iPhone.
@@ -83,11 +84,15 @@ Up to **1,600 px wide × 1,200 px tall**.
   </fieldset>
 </fieldset>
 
+[Check a different photo size](#pixels)
+
 **Want to keep the larger river photo?** Export it at 1,600 px, then export the road separately at 1,200 px. Use a different prefix for each batch because numbering starts at 001 each time.
 
 These are actual JPEGs from PhotoSearcher on the iPhone simulator. We tried both selection orders at 1,600 px in 2.8.12 and at 1,200 px in 2.8.13. The photo we picked first got **001** every time.
 
-## Save numbered JPEGs to Files
+{% include pixel-check.html %}
+
+## Save numbered JPEGs to Files {#export}
 
 1. In PhotoSearcher, find your still photos in **Library**. Touch and hold the first, then tap the rest in order.
 2. Tap the selected count at the bottom left. Check **Photo 1** and **Photo 2**, then tap **Batch Export**.
