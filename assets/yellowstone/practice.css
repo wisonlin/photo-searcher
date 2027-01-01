@@ -41,7 +41,19 @@
 #bison .phone + .phone {display: none}
 #bison:has(#bison-videos:checked) .phone:first-child {display: none}
 #bison:has(#bison-videos:checked) .phone + .phone {display: block}
-#bison .clip-note, .clip-credit {color: var(--muted); font-size: 14px; line-height: 1.5}
+#bison .clip-note, .month-choice .clip-note, .clip-credit {color: var(--muted); font-size: 14px; line-height: 1.5}
+.month-choice {min-width: 0; margin: 0; padding: 0; border: 0}
+.month-choice legend {padding: 0; line-height: 1.45}
+.month-choice .clip-grid {grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px}
+.month-choice img {aspect-ratio: 16 / 9}
+.month-choice label {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  margin-top: 8px; min-height: 44px; border: 1px solid var(--line);
+  border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer;
+}
+.month-choice input {margin: 0; height: 18px; width: 18px; accent-color: var(--ink)}
+.month-choice label:has(:checked) {color: white; background: var(--ink)}
+.month-choice label:focus-within {outline: 3px solid var(--rust); outline-offset: 2px}
 .clip-credit {grid-column: 1/-1; max-width: 74ch}
 dialog.clip-viewer {background: var(--ink); color: white; padding: 0; border: 0; width: min(90vw,760px); border-radius: 16px}
 dialog.clip-viewer::backdrop {background: #051513c7}

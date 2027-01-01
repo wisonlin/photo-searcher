@@ -24,7 +24,7 @@ layout: default
       <a href="#remember-the-street-but-forgot-the-date">A place<span>Use an address</span></a>
     </nav>
     {% elsif page.pick_tasks %}
-    <nav class="pick-tasks" aria-label="Choose a photo task">
+    <nav class="pick-tasks" aria-label="Choose a {% if page.month_clips %}video{% else %}photo{% endif %} task">
       {% for task in page.pick_tasks %}
       <a href="#{{ task[0] | escape }}">{{ task[1] | escape }}<span>{{ task[2] | escape }}</span></a>
       {% endfor %}
@@ -61,14 +61,12 @@ layout: default
         <figcaption id="caption-{{ forloop.index }}">{{ step.caption | escape }}</figcaption>
       </figure>
     {% endfor %}
-    {% if page.pick_tasks %}
+    {% if page.shortlist %}
     <figure class="pair-screen">
       <div class="phone"><img src="{{ '/assets/screens/picks-en-share-two.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="Only the dog with the ball and the puppy are checked. Share 2 is at the bottom."></div>
       <figcaption>Use Share 2 in Smart Picks. The Library keeps your starting selection.</figcaption>
       <small>PhotoSearcher 2.8.13 · {{ labels.device }}<br>3 AI-generated sample photos</small>
     </figure>
-    {% endif %}
-    {% if page.shortlist %}
     <figure class="shortlist-screen">
       <div class="phone"><img src="{{ '/assets/screens/picks-en-review-twenty.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="In the list of 20 selected photos, the café is first. Each row has a minus button."></div>
       <figcaption>Tap the minus to leave a photo out of the list. The original stays in Apple Photos.</figcaption>

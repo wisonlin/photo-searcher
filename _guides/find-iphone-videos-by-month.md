@@ -3,14 +3,18 @@ layout: walkthrough
 guide: 0.61
 demo_version: 2.8.12
 title: Find iPhone videos by month
-description: Narrow your iPhone videos to one month, then use the time on each thumbnail to spot a short clip. Try two Yellowstone videos from the same trip.
+description: Find iPhone videos by month, compare two clips and add your pick to an album before switching months. Try it with two short Yellowstone videos.
 thumbnail: bison
 share_image: /assets/yellowstone/snow-still.webp
 share_alt: A bison pushes snow aside with its head at Yellowstone.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_firstclip_web_20270101&mt=8"
-lead: Which bison clip came first in December 2025? Tap Videos, then Oldest to check.
-trial: Remember how long the clip was?
-trial_anchor: length
+lead: Which bison clip came first in December 2025? Tap Videos, then Oldest to check. Or play both and choose one.
+pick_tasks:
+  - [one-clip, Pick one clip, Play both videos]
+  - [length, Find a short clip, Spot six seconds]
+month_clips:
+  - [snow, Dec 7, "0:08", A bison pushes snow aside]
+  - [graze, Dec 26, "0:06", A bison grazes in tall grass]
 credit: NPS / Neal Herbert · Dates set for this example
 steps:
   - label: Month
@@ -35,6 +39,35 @@ For an oldest-first list in PhotoSearcher, check that your [index covers the mon
 1. Type **December 2025** in PhotoSearcher, or use the month and year of your trip.
 2. Tap the sliders at the top right. Choose [**Media Type** → **Videos**]({{ '/assets/screens/first-clip-menu.webp' | relative_url }}).
 3. Tap the sliders again and choose [**Oldest**]({{ '/assets/screens/first-clip-order.webp' | relative_url }}). Open the first clip and tap play.
+
+## Pick one clip from each month
+{: #one-clip style="scroll-margin-top:18px"}
+
+{% assign park = '/assets/yellowstone/' | relative_url %}
+<fieldset class="month-choice">
+  <legend>Play both silent clips. Which moment would you send a friend?</legend>
+  <div class="clip-grid">
+    {% for clip in page.month_clips %}
+    <div>
+      <a href="{{ park }}{{ clip[0] }}.mp4" aria-label="Play {{ clip[1] }}, {{ clip[2] }}. {{ clip[3] }}." data-title="{{ clip[1] }} · {{ clip[3] }}">
+        <img src="{{ park }}{{ clip[0] }}-frame.webp" width="620" height="348" loading="lazy" alt="">
+        <span aria-hidden="true">▶ {{ clip[2] }}</span>
+      </a>
+      <label><input type="radio" name="month-pick" value="{{ clip[0] }}"> {{ clip[1] }}</label>
+    </div>
+    {% endfor %}
+  </div>
+  <p class="clip-note">Tap a date to pick a clip or switch to the other one. Your choice stays on this page.</p>
+  {% include clip-player.html %}
+</fieldset>
+
+{% include download.html %}
+
+### Keep your picks together on iPhone
+
+1. Search a month and year. Choose **Videos** and play two clips. You choose the video yourself. Smart Picks works with photos only.
+2. In the results, touch and hold your favorite. Tap the **square with the down arrow** at the bottom. [See the button on a photo]({{ '/assets/demo/month/album.webp' | relative_url }}).
+3. Wait for the **PhotoSearcher** album name to appear. Repeat for another month. In Apple Photos, open **Albums → PhotoSearcher** to see your picks together. Earlier picks may be there too.
 
 ## Which clip was six seconds long?
 {: #length style="scroll-margin-top:18px"}
