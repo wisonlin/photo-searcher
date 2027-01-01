@@ -1,0 +1,52 @@
+---
+layout: default
+title: Free batch JPEG size checker for MB and pixels
+description: Check several JPEGs against a file size limit and a maximum long edge. See which photos need a smaller copy before you submit. No upload or sign-up.
+jpeg_checker: true
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_jpeg_web_20270102&mt=8"
+share_image: /assets/teton/Teton-002.jpg
+share_alt: Mountains reflected in the Snake River at Oxbow Bend.
+---
+{% assign guide = '/guides/batch-resize-iphone-photos/' | relative_url %}
+<article class="wrap jpeg-check" aria-labelledby="jpeg-title">
+  <div class="jpeg-input">
+    <header>
+      <p class="eyebrow">Free batch JPEG checker</p>
+      <h1 id="jpeg-title">Which photos <em>fit?</em></h1>
+      <p>One oversized file can hold up a whole gallery. Check the file size and longest side of each photo before you submit.</p>
+    </header>
+    <div id="jpeg-controls" hidden>
+      <fieldset>
+        <legend>Your limits</legend>
+        <div class="jpeg-fields">
+          <label>Under (MB)<input type="text" id="jpeg-mb" value="3" inputmode="decimal" maxlength="14" autocomplete="off" aria-describedby="jpeg-units"></label>
+          <label>Long side up to (px)<input type="text" id="jpeg-edge" value="1200" inputmode="numeric" maxlength="12" autocomplete="off" aria-describedby="jpeg-units"></label>
+        </div>
+        <p class="jpeg-note" id="jpeg-units">Leave either limit blank to skip it. 1 MB = 1,000,000 bytes. For 600 KB, enter 0.6.</p>
+      </fieldset>
+      <div class="jpeg-actions">
+        <label class="jpeg-load" for="jpeg-files">Choose files<input id="jpeg-files" type="file" multiple aria-describedby="jpeg-local"></label>
+        <button type="button" id="jpeg-reset">Reset</button>
+      </div>
+      <p class="jpeg-note" id="jpeg-local">Up to 24 files at once. Names and images stay on this device. Nothing is uploaded. On iPhone, choose files from <strong>Browse</strong> to check the exact copies you plan to send.</p>
+    </div>
+    <noscript>Turn on JavaScript to check files on this device. You can still <a href="{{ guide }}#file-size">compare four JPEG sizes</a> without it.</noscript>
+  </div>
+  <section id="jpeg-panel" hidden aria-labelledby="jpeg-result">
+    <p id="jpeg-scope" class="eyebrow">Example files</p>
+    <h2 id="jpeg-result" role="status" aria-atomic="true"></h2>
+    <ul id="jpeg-list"></ul>
+    <p id="jpeg-explain">Samples from <a href="{{ guide }}#file-size">two iPhone simulator exports</a>. Grand Teton National Park · A. Falgoust and M. Nall.</p>
+  </section>
+  <section class="jpeg-next">
+    <h2>Need a smaller copy?</h2>
+    <p>In PhotoSearcher on iPhone, select the photos and open <a href="{{ guide }}#export">Batch Export</a>. Choose JPEG and a shorter long edge. Save the copies to Files, then check them again. Two images with the same dimensions can have very different file sizes.</p>
+    {% include download.html %}
+  </section>
+  <section class="jpeg-about">
+    <h2>What the check covers</h2>
+    <p>A file must be smaller than the MB limit. Its longer side can equal the pixel limit. If the limit is 3 MB, exactly 3,000,000 bytes is too big. Need different width and height limits? <a href="{{ '/photo-size-calculator/' | relative_url }}">Compare portrait and landscape sizes</a>.</p>
+    <p>This page checks the filename extension, byte count and JPEG dimensions. It reads up to the first 256 KiB of each file locally. It can’t tell whether the full image will open or whether a particular site will accept it. Check its other rules, including color profile and filename.</p>
+  </section>
+</article>
+<script defer src="{{ '/assets/teton/jpeg.js' | relative_url }}"></script>

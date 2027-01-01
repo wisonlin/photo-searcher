@@ -12,6 +12,8 @@ The [published English website](https://wisonlin.github.io/photo-searcher/) uses
 
 ## Editing
 
+The [JPEG size checker](https://wisonlin.github.io/photo-searcher/jpeg-size-checker/) compares the byte count strictly below the MB limit and accepts a long side equal to the pixel limit. Its sample values must match the four exports in `assets/teton`. Keep the page local to the browser. It reads up to 256 KiB of each selected file to check the JPEG frame dimensions. Never use the file names or contents in URLs, analytics or storage. A successful check does not validate the entire JPEG or guarantee an upload will be accepted.
+
 Open [the photo size calculator in minimum mode](https://wisonlin.github.io/photo-searcher/photo-size-calculator/?rule=minimum) to check a room gallery. A minimum width and height must both be met by each photo in its own orientation. A photo that is too small needs a larger source. The default mode still checks maximum dimensions. The example sizes are editable and do not guarantee acceptance by a particular listing service.
 
 Each active guide should set `share_image` and `share_alt` to the example the reader will see. For a small square photo use `share_card: summary`. Set `thumbnail: share` to reuse that square in the guide list, or use the name of a smaller WebP in `assets/photos/`. The San Francisco share image belongs to the older trip comparison. Check the published guide URL as well as any tagged link, since a social network may keep an older preview.

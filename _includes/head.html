@@ -1,6 +1,7 @@
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.jpeg_checker %}<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  {% endif %}<meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }} | PhotoSearcher</title>
   <meta name="description" content="{{ page.description | escape }}">
   <link rel="canonical" href="{{ site.canonical_root }}{{ page.url }}">
@@ -42,7 +43,8 @@
   {% endif %}{% if page.place_practice %}<link rel="stylesheet" href="{{ '/assets/seattle/practice.css' | relative_url }}">{% endif %}
   {% if page.pixel_check %}<link rel="stylesheet" href="{{ '/assets/teton/check.css' | relative_url }}">{% endif %}
   {% if page.pixel_pair %}<link rel="stylesheet" href="{{ '/assets/teton/pair.css' | relative_url }}">{% endif %}
-  {% if page.query_practice %}<link rel="stylesheet" href="{{ '/assets/demo/month/guide.css' | relative_url }}">{% endif %}
+  {% if page.jpeg_checker %}<link rel="stylesheet" href="{{ '/assets/teton/jpeg.css' | relative_url }}">
+  {% endif %}{% if page.query_practice %}<link rel="stylesheet" href="{{ '/assets/demo/month/guide.css' | relative_url }}">{% endif %}
   {% if page.time_handoff %}<link rel="stylesheet" href="{{ '/assets/yellowstone/nearby.css' | relative_url }}">{% endif %}
   {% if page.still_video %}<link rel="stylesheet" href="{{ '/assets/from-still/guide.css' | relative_url }}">{% endif %}
   {% if page.clip_practice or page.still_video %}<link rel="stylesheet" href="{{ '/assets/yellowstone/practice.css' | relative_url }}">{% endif %}
