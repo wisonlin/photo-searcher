@@ -40,6 +40,10 @@
 .fit-actions{font-size:15px;font-weight:600;margin-top:18px;gap:8px 12px;border-top:1px solid #c1cdc4;padding-top:16px}
 .fit-actions a{display:flex;align-items:center;min-height:44px}
 .fit-actions .get{padding:9px 15px;text-decoration:none}
+.fit-edge{font-size:16px;border-top:1px solid #c1cdc4;margin-top:16px}
+.fit-edge summary{cursor:pointer;font-weight:650;padding:14px 0 8px}
+.fit-edge p{margin-top:10px}
+.fit-edge strong{margin-right:.35em;color:var(--rust)}
 .fit-notes{max-width:720px;border-top:1px solid var(--line);padding-top:30px;margin-top:20px}
 .fit-notes h2{font-size:29px}
 .fit-notes p{margin-top:14px}

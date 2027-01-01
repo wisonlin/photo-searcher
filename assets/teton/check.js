@@ -10,6 +10,24 @@
     return { x: Math.max(1, Math.round(w * scale)), y: Math.max(1, Math.round(h * scale)) };
   }
 
+  // A club can ask that an image actually touch one edge of its projection box.
+  // Test the app presets as exported, including pixel rounding, before suggesting a custom size.
+  function edgeAdvice({x, y}, maxW, maxH, copies) {
+    if (x < maxW && y < maxH) {
+      return 'The original falls short on both sides. Look for a higher-resolution photo.';
+    }
+    const onEdge = p => p.x <= maxW && p.y <= maxH && (p.x === maxW || p.y === maxH);
+    if (onEdge({x, y})) return size(x, y) + '. The original already reaches a limit.';
+    const preset = copies.findIndex(onEdge);
+    if (preset >= 0) {
+      const copy = copies[preset];
+      return size(copy.x, copy.y) + '. Choose ' + fmt(limits[preset]) + ' px in PhotoSearcher.';
+    }
+    const scale = Math.min(maxW / x, maxH / y);
+    return size(Math.max(1, Math.round(x * scale)), Math.max(1, Math.round(y * scale))) +
+      '. Use a custom resize tool with proportions locked.';
+  }
+
   function pixels(field) {
     const s = field.value.trim();
     const n = /^(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)$/.test(s)
@@ -111,6 +129,8 @@
         frame.querySelector('img').hidden = [2 + i * 2, 3 + i * 2].some(j =>
           values[j] !== Number(inputs[j].defaultValue));
         shot.querySelector('strong span').textContent = size(x, y);
+        const advice = part('edge' + (i + 1));
+        if (advice) advice.textContent = edgeAdvice(originals[i], maxW, maxH, options.map(pair => pair[i]));
       });
     }
 
