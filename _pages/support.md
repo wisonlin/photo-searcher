@@ -82,6 +82,8 @@ On first launch, tap **Choose Photo Access**, then choose limited access or **Se
 
 In PhotoSearcher, tap the gear, then **Search index status** to check progress. If automatic indexing is off, tap **Update search index** in the gear menu. Even with Pro, the app can only search photos and videos you allow.
 
+[Compare the same search before and after adding one photo]({{ '/guides/iphone-photo-search-missing/' | relative_url }}). If Apple Photos is still indexing, [try the map first]({{ '/guides/iphone-photo-search-missing/#apple-photos' | relative_url }}).
+
 ## What if PhotoSearcher closes when I try to add photos?
 {: #picker }
 

@@ -36,6 +36,7 @@
   label: Access & privacy
   title: Check what the app can search
   items:
+    - iphone-photo-search-missing
     - private-photo-search-iphone
     - search-older-iphone-photos
 - id: guide-languages
