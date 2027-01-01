@@ -11,6 +11,7 @@
     ['macdailynews.com', 'macdaily', '20270101'],
     ['creatorandtools.com', 'ctools', '20270101'],
     ['podwires.com', 'podwires', '20270101'],
+    ['videotools.io', 'vtools', '20270102'],
     ['ia.pixfan.fr', 'pixfan', '20270101'],
     ['pixfan.com', 'pixfan', '20270101'],
     ['duo-ready.com', 'duoready', '20270101'],

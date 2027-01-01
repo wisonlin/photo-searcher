@@ -9,7 +9,7 @@
     {% else %}
     <span class="eyebrow">Yellowstone · PhotoSearcher 2.8.12</span>
     <h2 id="still-title">I have the photo. Where’s the video?</h2>
-    <p id="still-prompt">Pick a photo. See which of three video covers matched it best in our test.</p>
+    <p id="still-prompt">Pick a trip photo. Play the closest match from three video covers in our test.</p>
     {% endif %}
   </div>
   <div class="still-choices" role="group" aria-labelledby="still-prompt">
@@ -48,6 +48,7 @@
     <p class="still-note">写真は同じ映像のうち、各クリップに含まれない場面から切り出しました。検索順位はライブラリによって変わります。<a href="{{ '/press/#bison-samples' | relative_url }}" hreflang="en">同じ素材を言葉で探す例（英語）</a></p>
     {% else %}
     <h3>Try it on your iPhone</h3>
+    <p><a href="#watch">Watch the 24-second walkthrough</a> or follow the steps below. Matching runs on your iPhone.</p>
     {% include still-samples.html %}
     <ol>
       <li>In PhotoSearcher, open a photo and tap <a href="{{ shots }}start.webp">More Like This</a>.</li>
@@ -55,6 +56,7 @@
       <li>Open a clip and press play. Search checks only the cover. It can miss a scene that happens later.</li>
     </ol>
     <p><strong>What if the camera moved?</strong> For B-roll you filmed within 30 minutes of your photo, try the calendar beside the photo’s date. Choose <strong>± 30 min</strong> and look for a video duration. <a href="#saved-frame">See how we found a close-up filmed 17 minutes before a wide shot.</a></p>
+    <p><strong>Picking trip photos to send home?</strong> You can choose every shot yourself. <a href="{{ '/guides/choose-photos-to-share-iphone/#more-than-nine' | relative_url }}">Try swapping one photo while keeping the other 19 in order.</a></p>
     <p><a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20finding%20a%20clip">Did you find the clip?</a> Tell us whether you tried the example here or searched on your iPhone, and what worked or got in the way. Please keep your footage and dates private.</p>
     <p class="still-note">Each photo shows a moment outside the short clip, from the same recording. We searched just these six items. Your results will vary. <a href="{{ '/press/#bison-samples' | relative_url }}">Try the same files with a text search.</a></p>
     {% endif %}

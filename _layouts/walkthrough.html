@@ -27,7 +27,7 @@ layout: default
     </video>
     {% include chapter-store.html %}
     <figcaption>
-      <a href="{{ film }}.mp4">Open the 24-second recording</a><br>
+      {% if page.still_video %}<a href="#from-still">Try it here with three clips</a> · {% endif %}<a href="{{ film }}.mp4">Open video (24s)</a><br>
       PhotoSearcher 2.8.12 · iPhone simulator<br>
       Yellowstone footage · NPS/Neal Herbert
     </figcaption>

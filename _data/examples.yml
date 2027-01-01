@@ -25,8 +25,11 @@
   alt: Six close matches for the dog portrait, with the ball in the middle of the first row.
   guide: /guides/find-similar-photos-iphone/?ps_from=home_similar#try
   action: Find the tennis ball in six photos
-- name: Video covers
-  summary: Have the photo but can’t find the video? We used a bison photo to find a six-second clip with a similar cover.
+- name: Find a video
+  sources: [vtools]
+  intro: Need a clip for your edit? Start with a photo of the same scene.
+  prompt: See how we found the bison video
+  summary: We tried three photos and three videos. A photo of a bison in tall grass led us to the six-second clip with a similar cover.
   screen_path: /assets/from-still/en-graze.webp
   thumbnail: bison
   alt: More Like This shows three videos. The closest cover shows a bison in tall grass and a duration of 0:06.

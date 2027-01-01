@@ -129,6 +129,8 @@ Look for the wand at the top of **Library** once at least two photos appear. One
 
 Using Limited Access? In PhotoSearcher 2.8.13, tap **Settings** → **Manage Selected Photos**. Keep the first photo selected and add the others. You can keep access limited. [Check the search index if a photo is missing]({{ '/support/#selected-photos' | relative_url }}).
 
+Have a trip photo and want to send the video too? [Try finding the clip from a matching photo]({{ '/guides/find-video-by-cover-iphone/#from-still' | relative_url }}). PhotoSearcher checks the video cover. You can play the clip to make sure it’s the one you want.
+
 ## How do I combine photos from different days? {#saving-one-favorite-from-each-year}
 
 If you can see both days in **Library**, touch and hold the first photo, then tap the others. We [picked 20 across two days](#more-than-nine) this way. Changing dates in Smart Picks starts a fresh selection.
