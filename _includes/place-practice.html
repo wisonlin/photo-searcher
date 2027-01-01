@@ -30,7 +30,7 @@
           <a href="{{ samples }}{{ option.key }}.webp" class="phone" aria-label="Open full screenshot. {{ option.alt | escape }}">
             <img width="768" height="1670" src="{{ samples }}{{ option.key }}.webp" alt="{{ option.alt | escape }}">
           </a>
-          <p{% if page.place_el %} class="place-en"{% endif %}><strong>{{ option.title }}</strong> {{ option.detail }}</p>
+          <p{% if page.place_el %} class="place-en"{% endif %}><strong>{{ option.title }}</strong> {{ option.detail }}{% if page.visit_samples and option.key == 'neighbor' %} <a href="#visit-samples">Try these photos on your iPhone</a>{% endif %}</p>
           {% if page.place_el %}
           <p class="place-el" lang="el"><strong>{{ option.title_el | escape }}</strong> {{ option.detail_el | escape }}</p>
           {% endif %}
@@ -85,3 +85,4 @@
     {% unless page.place_el %}{% include download.html %}{% endunless %}
   </div>
 </section>
+{% if page.visit_samples %}{% include visit-samples.html %}{% endif %}

@@ -19,6 +19,17 @@ place_el:
   intro: Τρεις επισκέψεις στο ίδιο καφέ. Μπορείς να βρεις τα γλυκά της πρώτης επίσκεψης; Η φωτογραφία δεν έχει τοποθεσία.
   prompt: Δοκίμασε τις 4 προβολές
 place_path: /assets/visit/
+visit_samples:
+  - file: barista
+    alt: A barista making coffee
+  - file: pastries
+    alt: A tray of pastries
+  - file: wheel
+    alt: A Ferris wheel
+  - file: flowers
+    alt: Flowers
+  - file: terrace
+    alt: The café terrace
 place_practice:
   - key: distance
     name: Distance
@@ -44,12 +55,12 @@ place_practice:
   - key: neighbor
     name: ±30 min
     title: Found it without GPS.
-    detail: Only the barista photo had a pin. The shots were three minutes apart.
+    detail: The pastries were just three minutes later.
     title_el: Μόλις τρία λεπτά διαφορά.
     detail_el: Η λήψη στις 21:10 είχε τοποθεσία. Για τα γλυκά στις 21:13 αρκούσε η ώρα λήψης.
     alt: The 30-minute window around 21:10 shows just the pastry photo.
 ---
-## Try it with two photos on your iPhone
+## Try it with your own photos
 
 Pick a photo that shows a map when you swipe up in Apple Photos, then one you took a few minutes later. You can [allow access to just those two]({{ '/support/#selected-photos' | relative_url }}). Wait for indexing to finish.
 

@@ -182,6 +182,7 @@
   campaigns.set('home_similar', 'ps_home_similar_20270101');
   campaigns.set('home_midnight', 'ps_home_midnight_20270101');
   campaigns.set('th_visit', 'ps_th_visit_20270101');
+  campaigns.set('visit_qr', 'ps_visit_qr_20270101');
   campaigns.set('th_size', 'ps_th_size_20270101');
   campaigns.set('th_twenty', 'ps_th_twenty_20270101');
   // A new link to a public trio has no information about the person who copied it.

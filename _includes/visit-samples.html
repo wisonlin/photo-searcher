@@ -1,0 +1,28 @@
+<section class="wrap visit-kit" id="visit-samples" aria-labelledby="visit-title" data-exercise>
+  <div class="copy">
+    <h2 id="visit-title">Try the café search on your iPhone</h2>
+    <p>Try it for free with five AI-generated photos. We set the dates and added map pins to all but one. Can you find the pastries?</p>
+    <div class="visit-strip" data-samples>
+      {% for photo in page.visit_samples %}
+      <img src="{{ '/assets/demo/visit/visit-' | append: photo.file | append: '.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="{{ photo.alt | escape }}">
+      {% endfor %}
+    </div>
+    {% include save-samples.html count=5 hint="visit-save-hint" handoff="visit-qr" qr_size=159 %}
+  </div>
+  <div class="copy">
+    <ol>
+      <li>Save all five images. In <a href="{{ page.appstore_link | escape }}">PhotoSearcher</a>, <a href="{{ '/support/#selected-photos' | relative_url }}">allow just these five</a>. You can leave your own photos unselected. Try <a href="{{ '/support/#sort-by-added' | relative_url }}">sorting by Added</a> in the picker. Wait for indexing to finish.</li>
+      <li>Tap the search field, choose <strong>Search by Address</strong> and enter this spot in Seattle. Tap the matching location.
+        <div class="visit-pin">
+          <code>47.60042, -122.31532</code>
+          <button type="button" hidden>Copy coordinates</button>
+          <span role="status"></span>
+        </div>
+      </li>
+      <li>Three photos should be within 300 meters. Tap the sliders, choose <strong>Oldest</strong> and open the barista photo.</li>
+      <li>Tap the calendar and choose <strong>±30 min</strong>. Look for the pastries three minutes later. The clock times may differ in your time zone.</li>
+    </ol>
+    <p class="visit-help">Different results? Swipe up in Photos to check the barista’s map and the three-minute gap. If you allow more than 500 items, these older samples may be outside the free range.</p>
+  </div>
+</section>
+<script defer src="{{ '/assets/visit/coordinates.js' | relative_url }}"></script>
