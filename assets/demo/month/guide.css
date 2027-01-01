@@ -97,3 +97,6 @@
 .description-guide .flower-test{grid-column:1/-1;margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}
 .flower-test p,.flower-test details{max-width:64ch}
 .flower-test summary{min-height:44px;font-weight:600;cursor:pointer;color:var(--rust);padding-block:10px}
+@media(max-width:760px){
+ #bilingual .month-demo input:checked+label+.month-note{order:1}
+}

@@ -18,6 +18,7 @@
     ['macworld.com', 'macworld', '20270101'],
     ['techrationale.com', 'techr_web', '20270101'],
     ['iphonelife.com', 'ilife_web', '20270101'],
+    ['iphoneincanada.ca', 'iic_web', '20270101'],
     ['gadgetlistings.com', 'gadget_web', '20270101'],
     // Keep both Spotlight referrals distinct from the submitted App Store URLs.
     ['devscope.love', 'devscope_web', '20270101'],

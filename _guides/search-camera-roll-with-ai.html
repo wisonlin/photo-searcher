@@ -24,6 +24,24 @@ searches:
     result: Same cup, different clue.
     detail: The waves help describe the scene. The cup is first in Results to check, alongside other possibilities.
     alt: Coffee by the water lists the cup, café counter and barista in the first row of Results to check.
+bouquet:
+  - key: before
+    query: des tournesols
+    language: fr
+    result: The sunflowers are fifth.
+    detail: PhotoSearcher says “No clear match”. Look in the middle of the second row. The flowers are still there.
+    alt: The search for des tournesols shows pastries first and the bucket of sunflowers fifth under Results to check.
+  - key: after
+    query: des fleurs jaunes
+    language: fr
+    result: The bucket moves to first place.
+    detail: Try the color you remember. The French words for “yellow flowers” put the sunflowers ahead of the Ferris wheel.
+    alt: The six results for des fleurs jaunes start with the sunflowers, then the Ferris wheel and the pink tulips.
+  - key: enplural
+    query: sunflowers
+    result: The same bucket gets a close-up.
+    detail: With the English name, PhotoSearcher shows the sunflowers as the closest match. The other five photos are below.
+    alt: Searching for sunflowers in English shows a large photo of the bucket above five more results.
 samples:
   - [wheel, Ferris wheel]
   - [coffee, Iced coffee by the waves]
@@ -49,6 +67,7 @@ samples:
     <p>In PhotoSearcher, tap the search field and describe something visible in the photo. The app searches the photos and video covers you’ve given it access to on your device. Check that the ones you want are indexed.</p>
     <h3 id="start-with-what-you-can-see">Start with what you can see</h3>
     <p>Try the object first, then its color, shape or surroundings. With a lot of travel photos, add a <a href="{{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}">place or time</a> like <strong>coffee in New York</strong> or <strong>coffee last weekend</strong>. A place filter needs location data. If the photo has no map pin, try describing the background instead.</p>
+    <p>Speak two languages? <a href="#bilingual">Compare French and English searches for the same sunflowers.</a></p>
     <h3 id="if-a-word-has-two-meanings">If a word has two meanings</h3>
     <p>“Orange” could be a color or a city. If you see both options, switch between <strong>Image matches</strong> and <strong>Near Orange</strong> to check which makes more sense.</p>
     <h3 id="find-more-shots-like-one-you-have">Find more shots like one you have</h3>
@@ -83,5 +102,12 @@ samples:
       <p>You can also <a href="{{ '/guides/recherche-photo-iphone/' | relative_url }}" hreflang="fr">try the same pictures in French</a>.</p>
     </details>
   </section>
+  <div class="month-revisit" id="bilingual">
+    <p class="eyebrow">PhotoSearcher · French and English</p>
+    {% include query-comparison.html folder="bilingual" heading="compare-languages" group="bouquet" options=page.bouquet title="Where did the sunflowers go?" legend="Pick a phrase to see how the same six pictures change order." caption="PhotoSearcher 2.8.13 · iPhone simulator" jump="Try the six sample pictures on your iPhone ↑" %}
+    <p>We used six AI-generated photos. If you’re looking for a photo in your own library, try a color or a second language when the exact name misses. Results depend on the pictures you’ve given the app access to.</p>
+    <p>You can <a href="{{ '/guides/recherche-photo-iphone/' | relative_url }}" hreflang="fr">search in French</a> with the interface in English, Chinese or Japanese.</p>
+    {% include download.html %}
+  </div>
 </article>
 {% include guides.html %}
