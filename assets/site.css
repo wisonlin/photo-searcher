@@ -463,12 +463,24 @@ html:lang(ja) .match-date strong{white-space:nowrap}
 .match-date details p{margin-top:0}
 
 /* Numbered copies in the export guide */
-.file-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0;margin:24px 0;padding:0;border:0;gap:12px}
-.file-pair legend{font-weight:600;padding:0 0 12px}
-.file-pair input{position:absolute;clip-path:inset(50%);width:1px;height:1px}
+.size-brand{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;scroll-margin-top:10px;padding:5px 0 10px;border-bottom:1px solid var(--line)}
+.size-brand a{display:inline-flex;align-items:center;min-height:44px;gap:7px;text-decoration:none;font-size:15px;font-weight:650}
+.size-brand img{border-radius:23%}
+.size-brand .get{padding:6px 15px;font-size:14px}
+.copy .size-brand+h2{margin:16px 0 0;font-size:clamp(25px,5vw,29px)}
+.copy #fit+p{margin-top:2px;font-size:16px}
+.size-check{min-width:0;margin:18px 0 0;padding:0;border:0}
+.size-check>legend,.file-pair legend{padding:0 0 8px;font-weight:600}
+.size-check input{position:absolute;clip-path:inset(50%);width:1px;height:1px}
+.size-check>label{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;min-height:44px;min-width:min(120px,46%);background:white;color:var(--ink);border:1px solid var(--line);border-radius:24px;font-weight:600;margin-right:4px}
+.size-check>input:checked+label{background:var(--ink);color:white;border-color:var(--ink)}
+.size-check input:focus-visible+label{outline:3px solid var(--rust);outline-offset:3px}
+.size-result{grid-column:1/-1;font-size:16px;line-height:1.45}
+.size-result strong{color:var(--rust)}
+#size-1600:checked~.file-pair .short-copy,#size-1200:checked~.file-pair .long-copy{display:none}
+.file-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0;margin:14px 0 0;padding:0;border:0;gap:10px}
 .file-pair label{display:grid;text-align:center;padding:8px 8px 12px;border-radius:16px;cursor:pointer;border:2px solid var(--line);background:white;gap:2px}
 .file-pair input:checked+label{border-color:var(--rust);background:#fff3e8}
-.file-pair input:focus-visible+label{outline:3px solid var(--ink);outline-offset:3px}
 .file-pair img{width:100%;height:clamp(148px,39vw,216px);object-fit:contain;background:#eef1ee;border-radius:8px;margin-bottom:6px}
 .file-pair span{font-size:clamp(14px,4vw,17px);font-variant-numeric:tabular-nums}
 .file-pair input:checked+label span{color:var(--rust);font-weight:700}
@@ -477,3 +489,15 @@ html:lang(ja) .match-date strong{white-space:nowrap}
 .test-jpegs a{display:grid;place-items:center;min-height:44px;font-size:clamp(14px,4vw,17px);color:var(--rust);text-decoration:underline}
 #road-first:checked~label .river-leads,#road-first:not(:checked)~label .road-leads,
 #road-first:checked~.river-leads,#river-first:checked~.road-leads{display:none}
+@media(max-width:360px), (max-height:670px) and (max-width:760px){
+ .size-brand{padding:0 0 5px}
+ .size-brand .get{padding:5px 12px}
+ .copy .size-brand+h2{margin-top:8px}
+ .copy #fit+p{font-size:15px;margin-bottom:6px}
+ .size-check{margin-top:8px}
+ .size-check>legend,.file-pair legend{font-size:15px;padding-bottom:4px}
+ .file-pair{margin-top:8px;gap:5px 8px}
+ .file-pair label{padding:6px;line-height:1.35}
+ .file-pair img{height:clamp(120px,24svh,150px);margin-bottom:2px}
+ .size-result{font-size:15px}
+}

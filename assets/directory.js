@@ -164,6 +164,7 @@
   campaigns.set('home_similar', 'ps_home_similar_20270101');
   campaigns.set('home_midnight', 'ps_home_midnight_20270101');
   campaigns.set('th_visit', 'ps_th_visit_20270101');
+  campaigns.set('th_size', 'ps_th_size_20270101');
   // A new link to a public trio has no information about the person who copied it.
   campaigns.set('trio_en', 'ps_trio_en_20261231');
   campaigns.set('trio_ja', 'ps_trio_ja_20261231');

@@ -3,13 +3,13 @@ layout: walkthrough
 guide: 0.83
 demo_version: 2.8.12
 title: Batch resize and number photos on iPhone
-description: Pick photos in the order you want, make smaller JPEG copies and save them to Files. Check the names and dimensions on two photos from Grand Teton.
+description: Resize iPhone photos for a 1600 × 1200 limit. Compare a portrait and a landscape, number the JPEG copies in the order you choose and save them to Files.
 thumbnail: teton
 share_image: /assets/teton/Teton-002.jpg
 share_alt: The Teton Range across a bend in the Snake River in autumn.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_batch_web_20270101&mt=8"
-lead: The park road came second in our library. We wanted it first in a trip report, so we picked it first. It became Teton-001.jpg.
-trial: Choose which photo gets 001
+lead: The road and the river both have a 1,600 px long edge. Only one fits a form that allows images up to 1,600 px wide and 1,200 px tall.
+trial: Try two sizes with real JPEGs
 trial_anchor: order
 credit: Grand Teton National Park · A. Falgoust and M. Nall
 start_step: 3
@@ -25,45 +25,67 @@ steps:
   - label: Size
     file: teton-copies
     alt: JPEG, 1,600 px and Teton are selected. Two copies are ready. The first is 1067 by 1600 and the second is 1600 by 1067.
-    caption: We changed Photo to Teton and tapped Generate copies. Once both were ready, we tapped Share or Save Files.
+    caption: In this example we picked the road first, set the long edge to 1,600 px and named the batch Teton. We tapped Generate copies, then Share or Save Files.
   - label: Files
     file: teton-browse
     alt: The Files app shows Teton-001 at 591 KB and Teton-002 at 699 KB in On My iPhone.
     caption: Open Files, tap Browse and open the folder you chose. We saved both JPEGs in On My iPhone.
 ---
-## Which photo should go first? {#order}
+<div class="size-brand" id="order">
+  <a href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" width="30" height="30" alt="">PhotoSearcher</a>
+  <a href="{{ page.appstore_link | escape }}" class="get" aria-label="Get PhotoSearcher on the App Store">App Store <span aria-hidden="true">↗</span></a>
+</div>
 
-Tap the photo you want on page one of a trip report. Open either JPEG below to check its number.
+## Will both photos fit? {#fit}
 
-<fieldset class="file-pair">
-  <legend>Start with the road or the river</legend>
-  <input type="radio" id="road-first" name="first-photo" checked>
-  <label for="road-first">
-    <img src="{{ '/assets/teton/road.webp' | relative_url }}" width="287" height="430" alt="Snowy mountains seen from the park road">
-    <strong>Road</strong>
-    <span class="road-leads">Teton-001.jpg</span>
-    <span class="river-leads">Teton-002.jpg</span>
-    <small>1067 × 1600 px</small>
-  </label>
-  <input type="radio" id="river-first" name="first-photo">
-  <label for="river-first">
-    <img src="{{ '/assets/teton/bend.webp' | relative_url }}" width="568" height="379" alt="The mountains reflected in a bend in the river">
-    <strong>River</strong>
-    <span class="road-leads">Teton-002.jpg</span>
-    <span class="river-leads">Teton-001.jpg</span>
-    <small>1600 × 1067 px</small>
-  </label>
-  <div class="test-jpegs road-leads">
-    <a href="{{ '/assets/teton/Teton-001.jpg' | relative_url }}" aria-label="Open road JPEG, Teton-001.jpg">Open road JPEG</a>
-    <a href="{{ '/assets/teton/Teton-002.jpg' | relative_url }}" aria-label="Open river JPEG, Teton-002.jpg">Open river JPEG</a>
-  </div>
-  <div class="test-jpegs river-leads">
-    <a href="{{ '/assets/teton/river-first/Teton-002.jpg' | relative_url }}" aria-label="Open road JPEG, Teton-002.jpg">Open road JPEG</a>
-    <a href="{{ '/assets/teton/river-first/Teton-001.jpg' | relative_url }}" aria-label="Open river JPEG, Teton-001.jpg">Open river JPEG</a>
-  </div>
+Up to **1,600 px wide × 1,200 px tall**.
+
+<fieldset class="size-check">
+  <legend>Maximum long edge</legend>
+  <input id="size-1600" type="radio" name="edge" checked aria-describedby="result-1600">
+  <label for="size-1600">1,600 px</label>
+  <input id="size-1200" type="radio" name="edge" aria-describedby="result-1200">
+  <label for="size-1200">1,200 px</label>
+  <fieldset class="file-pair">
+    <legend>Tap a photo to give it 001</legend>
+    <input type="radio" id="road-first" name="first-photo" checked>
+    <label for="road-first">
+      <img src="{{ '/assets/teton/road.webp' | relative_url }}" width="287" height="430" alt="Snowy mountains seen from the park road">
+      <strong>Road</strong>
+      <span class="road-leads">Teton-001.jpg</span>
+      <span class="river-leads">Teton-002.jpg</span>
+      <small class="long-copy">1067 × 1600 px</small>
+      <small class="short-copy">800 × 1200 px</small>
+    </label>
+    <input type="radio" id="river-first" name="first-photo">
+    <label for="river-first">
+      <img src="{{ '/assets/teton/bend.webp' | relative_url }}" width="568" height="379" alt="The mountains reflected in a bend in the river">
+      <strong>River</strong>
+      <span class="road-leads">Teton-002.jpg</span>
+      <span class="river-leads">Teton-001.jpg</span>
+      <small class="long-copy">1600 × 1067 px</small>
+      <small class="short-copy">1200 × 800 px</small>
+    </label>
+    <div class="size-result long-copy" id="result-1600">The road is <strong>400 px too tall</strong>.</div>
+    <div class="size-result short-copy" id="result-1200"><strong>Both fit.</strong> The road is 1,200 px tall.</div>
+    {% assign widths = '1600,1200' | split: ',' %}
+    {% for width in widths %}
+      {% if width == '1600' %}{% assign variant = 'long-copy' %}{% assign folder = '/assets/teton/' %}{% else %}{% assign variant = 'short-copy' %}{% assign folder = '/assets/teton/1200/' %}{% endif %}
+      <div class="test-jpegs road-leads {{ variant }}">
+        <a href="{{ folder | append: 'Teton-001.jpg' | relative_url }}" aria-label="Open road JPEG, Teton-001.jpg">Open road JPEG</a>
+        <a href="{{ folder | append: 'Teton-002.jpg' | relative_url }}" aria-label="Open river JPEG, Teton-002.jpg">Open river JPEG</a>
+      </div>
+      <div class="test-jpegs river-leads {{ variant }}">
+        <a href="{{ folder | append: 'river-first/Teton-002.jpg' | relative_url }}" aria-label="Open road JPEG, Teton-002.jpg">Open road JPEG</a>
+        <a href="{{ folder | append: 'river-first/Teton-001.jpg' | relative_url }}" aria-label="Open river JPEG, Teton-001.jpg">Open river JPEG</a>
+      </div>
+    {% endfor %}
+  </fieldset>
 </fieldset>
 
-These are the files we made in PhotoSearcher 2.8.12 on the iPhone simulator. We exported twice, once with the older road photo first and once with the newer river photo first. **Photo 1** in the selection list got **001** both times.
+**Want to keep the larger river photo?** Export it at 1,600 px, then export the road separately at 1,200 px. Use a different prefix for each batch because numbering starts at 001 each time.
+
+These are actual JPEGs from PhotoSearcher on the iPhone simulator. We tried both selection orders at 1,600 px in 2.8.12 and at 1,200 px in 2.8.13. The photo we picked first got **001** every time.
 
 ## Save numbered JPEGs to Files
 
@@ -76,7 +98,7 @@ These are the files we made in PhotoSearcher 2.8.12 on the iPhone simulator. We 
 
 ## How small were the copies?
 
-We used a 1,600 px limit. It applies to the longer side. Smaller photos stay at their original size.
+For the larger pair we set a 1,600 px limit on the longer side. Smaller photos stay at their original size.
 
 - **Road** went from 3648 × 5472 to 1067 × 1600 px (591 KB).
 - **River** went from 3504 × 2336 to 1600 × 1067 px (699 KB).
