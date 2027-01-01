@@ -82,3 +82,14 @@
  .month-album .album-photos{gap:5px}
  .month-album .album-photos figcaption{font-size:clamp(12px,3.4vw,14px)}
 }
+.month-revisit{grid-column:1/-1;position:relative;margin-top:36px;padding-top:30px;border-top:1px solid var(--line)}
+.month-revisit .eyebrow{margin-top:0}
+.month-revisit .month-demo input:checked+label+.month-note{min-height:0}
+.month-revisit .month-jump{margin-top:10px}
+.month-revisit .download{margin-top:22px}
+@media(min-width:761px){
+ .month-revisit{margin-top:58px;padding:48px 50% 0 0;min-height:calc(clamp(280px,24vw,316px) * 2.175 + 120px)}
+}
+@media(max-width:390px){
+ .month-revisit .month-demo label{font-size:14px;padding-inline:7px}
+}

@@ -149,7 +149,9 @@ Open the burst in Apple Photos and tap **Burst** with its frame count to review 
 
 ## Where did my selected photos go? {#saved-album}
 
-The bookmark at the top saves a search. To keep photos from several searches together, touch and hold a result, then tap the square with the **down arrow** at the bottom. Look in Apple Photos under **Collections → Albums → PhotoSearcher**. In the Chinese interface the album is called **智慧搜图**.
+The bookmark at the top saves the words you typed. [See where to reopen a saved search]({{ '/guides/iphone-photos-by-month/#saved-search' | relative_url }}).
+
+To keep photos from several searches together, touch and hold a result, then tap the square with the **down arrow** at the bottom. Look in Apple Photos under **Collections → Albums → PhotoSearcher**. In the Chinese interface the album is called **智慧搜图**.
 
 Add your picks before starting the next search. [See the buttons and three picks from different years]({{ '/guides/iphone-photos-by-month/#album' | relative_url }}).
 

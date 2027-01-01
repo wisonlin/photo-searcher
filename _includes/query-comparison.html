@@ -1,14 +1,15 @@
-  <section aria-labelledby="try-queries" class="month-demo">
-    <h2 id="try-queries">{{ include.title | escape }}</h2>
+  <section aria-labelledby="{{ include.heading | default: 'try-queries' }}" class="month-demo">
+    <h2 id="{{ include.heading | default: 'try-queries' }}">{{ include.title | escape }}</h2>
     <fieldset>
       <legend>{{ include.legend | escape }}</legend>
-      {% for item in page.searches %}
-      <input type="radio" id="show-{{ item.key }}" name="search" aria-describedby="note-{{ item.key }}"{% if forloop.first %} checked{% endif %}>
+      {% assign options = include.options | default: page.searches %}
+      {% for item in options %}
+      <input type="radio" id="show-{{ item.key }}" name="{{ include.group | default: 'search' }}" aria-describedby="note-{{ item.key }}"{% if forloop.first %} checked{% endif %}>
       <label for="show-{{ item.key }}">{{ item.query | escape }}</label>
       <p id="note-{{ item.key }}" class="month-note"><strong>{{ item.result | escape }}</strong> {{ item.detail | escape }}</p>
       <figure>
         <a class="phone" href="{{ '/assets/demo/' | append: include.folder | append: '/' | append: item.key | append: '.webp' | relative_url }}">
-          <img width="768" height="1670" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} src="{{ '/assets/demo/' | append: include.folder | append: '/' | append: item.key | append: '.webp' | relative_url }}" alt="{{ item.alt | escape }}">
+          <img width="768" height="1670" {% if forloop.first and include.group == nil %}fetchpriority="high"{% else %}loading="lazy"{% endif %} src="{{ '/assets/demo/' | append: include.folder | append: '/' | append: item.key | append: '.webp' | relative_url }}" alt="{{ item.alt | escape }}">
         </a>
         <figcaption>{{ include.caption | escape }}</figcaption>
       </figure>

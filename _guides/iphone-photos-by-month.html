@@ -34,6 +34,22 @@ searches:
     result: What else happened that month?
     detail: Now that you have the year, try it without the word “dog”. The photo of the palm trees was taken the day before.
     alt: The yellow ball photo on December 16 and the palm trees on December 15, both in 2025.
+bookmarks:
+  - key: search-marked
+    query: 1. Save
+    result: Look for the filled bookmark
+    detail: Type “December 2025” in PhotoSearcher. Tap the bookmark between the wand and the sliders. It turns orange.
+    alt: The bookmark above the dog and palm tree photos is filled in. The search field says December 2025.
+  - key: search-saved
+    query: 2. Reopen
+    result: Tap December 2025 under Saved
+    detail: Next time you open PhotoSearcher, tap the empty search field. Choose the saved words to run the search again. We got the same two photos.
+    alt: Under Saved, an orange bookmark appears beside December 2025.
+  - key: search-recent
+    query: 3. Remove
+    result: The words can still appear in Recent
+    detail: Tap the filled bookmark in Results to remove it. In our test, December 2025 moved to Recent with a clock beside it. All eight photos stayed in the library.
+    alt: The same search now appears under Recent with a clock icon.
 samples:
   - Coffee outside
   - Sleeping retriever
@@ -60,6 +76,7 @@ samples:
       <li>To rank that month’s photos by what’s in them, open PhotoSearcher. Type a subject and a month, like <strong>dog in December</strong>. Check that the month appears under the heading.</li>
       <li>If the picture is missing, search for the subject alone. A saved copy can have a different date. If you remember the city, try <a href="{{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}">a place instead</a>.</li>
     </ol>
+    <p>Coming back to the same month? <a href="#saved-search">Save the search</a> so you can run it again without typing.</p>
     <p>Looking for a recording? <a href="{{ '/guides/find-iphone-videos-by-month/' | relative_url }}">Find the first video you took that month</a> by hiding the still photos and choosing Oldest.</p>
     <p>PhotoSearcher searches the photos and videos you allow. Free covers the latest 500 combined by capture date. For <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">older items</a>, indexing the full library takes a one-time purchase. Results depend on your photos.</p>
   </section>
@@ -100,8 +117,8 @@ samples:
       <p>Want to send all three together? Add each pick to an album before you change the search. Starting a new search clears the checkmarks.</p>
       <ol>
         <li>In PhotoSearcher, type <strong>December 2024</strong>. Touch and hold the puppy until you see <strong>1 selected</strong>.</li>
-        <li>Tap the <strong>square with the down arrow</strong> at the bottom. Wait for the album name to appear. The bookmark at the top saves your search.</li>
-        <li>Close the search with the back arrow. Repeat for the ball in <strong>December 2025</strong> and the sleeping dog in <strong>December 2026</strong>.</li>
+        <li>Tap the <strong>square with the down arrow</strong> at the bottom. Wait for the album name to appear. The <a href="#saved-search">bookmark at the top</a> saves your search words.</li>
+        <li>While the photo is checked, tap the back arrow to close the search. The × clears your selection. Repeat for the ball in <strong>December 2025</strong> and the sleeping dog in <strong>December 2026</strong>.</li>
         <li>In Apple Photos, open <a href="https://support.apple.com/guide/iphone/create-and-work-with-photo-albums-iphc0fc668ab/ios">Collections → Albums</a> and look for <strong>PhotoSearcher</strong>. All three picks are there together.</li>
       </ol>
     </div>
@@ -116,5 +133,11 @@ samples:
       {% include download.html %}
     </div>
   </section>
+  <div class="month-revisit" id="saved-search">
+    <p class="eyebrow">Saved searches</p>
+    {% include query-comparison.html folder="month" heading="revisit-heading" group="bookmark" options=page.bookmarks title="Find that month again" legend="Choose a step to see what happens when you bookmark a search." caption="PhotoSearcher 2.8.13 · iPhone simulator" jump="Try the same eight sample photos ↑" %}
+    <p>The bookmark keeps the words you typed. To keep just the photo of the dog, <a href="#album">add it to the album</a> with the down arrow.</p>
+    {% include download.html %}
+  </div>
 </article>
 {% include guides.html %}
