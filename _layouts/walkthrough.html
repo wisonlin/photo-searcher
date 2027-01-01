@@ -4,7 +4,7 @@ layout: default
 {% assign language = page.lang | default: 'en' %}
 {% assign labels = site.data.guide_labels[language] %}
 <article class="wrap article walkthrough">
-  <header class="copy">
+  <header class="copy{% if page.video_clues %} video-intro{% endif %}">
     {% if page.translation %}
     <a class="eyebrow" href="{{ page.translation | relative_url }}" hreflang="en">Ver la guía en inglés →</a>
     {% elsif language == 'ja' %}
@@ -15,7 +15,15 @@ layout: default
     <h1>{{ page.title | escape }}</h1>
     <p>{{ page.lead | escape }}</p>
     {% if page.pixel_check %}<p><a href="#pixels">Check your photo’s dimensions ↓</a></p>{% endif %}
-    {% if page.trial %}<p><a href="#{{ page.trial_anchor | default: 'try-three' | escape }}">{{ page.trial | escape }} ↓</a></p>{% endif %}
+    {% if page.video_clues %}
+    <nav class="video-clues" aria-labelledby="clue-title">
+      <h2 id="clue-title">Start with a clue</h2>
+      <a href="#from-still">A photo<span>Compare covers</span></a>
+      <a href="#bison">The scene<span>Try “bison in snow”</span></a>
+      <a href="{{ '/guides/find-iphone-videos-by-month/' | relative_url }}">A month<span>Sort by date</span></a>
+      <a href="#remember-the-street-but-forgot-the-date">A place<span>Use an address</span></a>
+    </nav>
+    {% elsif page.trial %}<p><a href="#{{ page.trial_anchor | default: 'try-three' | escape }}">{{ page.trial | escape }} ↓</a></p>{% endif %}
   </header>
   {% if page.walk_video %}
   {% assign film = page.walk_video | relative_url %}
@@ -27,7 +35,7 @@ layout: default
     </video>
     {% include chapter-store.html %}
     <figcaption>
-      {% if page.still_video %}<a href="#from-still">Try it here with three clips</a> · {% endif %}<a href="{{ film }}.mp4">Open video (24s)</a><br>
+      {% if page.still_video %}<a href="#from-still">Try it with three clips</a> · <a href="#clue-title">Other clues</a><br>{% endif %}<a href="{{ film }}.mp4">Open video (24s)</a><br>
       PhotoSearcher 2.8.12 · iPhone simulator<br>
       Yellowstone footage · NPS/Neal Herbert
     </figcaption>

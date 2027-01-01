@@ -78,3 +78,45 @@ html:lang(ja) #from-still h2 {line-height: 1.45; font-size: clamp(22px, 3vw, 36p
   .walk-steps.cover-movie {margin: 20px auto 30px}
   .cover-movie video {width: min(100%, 294px)}
 }
+
+/* The four starting points stay accessible without JavaScript. */
+.video-clues {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.video-clues #clue-title {
+  grid-column: 1 / -1;
+  margin: 6px 0 2px;
+  font-size: 19px;
+  letter-spacing: -.02em;
+  scroll-margin-top: 16px;
+}
+.video-clues a {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-size: 17px;
+  line-height: 1.35;
+  background: #fff;
+}
+.video-clues a:hover, .video-clues a:focus-visible { border-color: var(--rust) }
+.video-clues span {
+  display: block;
+  margin-top: 3px;
+  color: var(--rust);
+  font-weight: 500;
+  font-size: 14px;
+}
+@media(max-width: 380px) {
+  .video-clues a { padding: 9px }
+  .video-clues span { font-size: 13px }
+}
+#remember-the-street-but-forgot-the-date { scroll-margin-top: 18px }
+@media(max-width: 480px) {
+  .walkthrough:has(.video-intro) { padding-top: 12px }
+  .video-intro h1 { margin: 12px 0; font-size: clamp(32px, 9.25vw, 38px) }
+  .video-intro p { font-size: 16px; line-height: 1.47 }
+}

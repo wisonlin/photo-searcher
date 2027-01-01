@@ -3,16 +3,15 @@ layout: walkthrough
 still_video: true
 guide: 0.6
 title: How to find an iPhone video by its cover
-description: Find a video in your iPhone library using a photo from the same scene. Watch the 24-second demo, then try it with three photos and three short clips.
+description: Find an iPhone video from a photo, a description of the cover, the month or a location. Try the Yellowstone clips here or watch the 24-second demo.
 thumbnail: bison
 share_image: /assets/yellowstone/mixed.webp
 share_alt: A still photo and an eight-second video appear together in a search for bison in snow.
-trial: Pick a Yellowstone photo and play its match
-trial_anchor: from-still
+video_clues: true
 walk_video: /assets/from-still/cover
 clip_practice: true
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_cover_web_20261229&mt=8"
-lead: Found the photo but can’t find the video? Start with the photo. PhotoSearcher looks for videos in your iPhone library with a similar cover.
+lead: PhotoSearcher checks video covers. If you remember something later in the clip, try the month or place.
 ---
 ## Start with a photo
 
