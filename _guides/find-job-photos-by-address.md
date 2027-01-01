@@ -9,31 +9,47 @@ alt: A barista making coffee at 21:10 on May 12, 2024. The calendar icon is next
 caption: The calendar icon opens View That Day. The time on this photo is the starting point for the 30-minute view.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_job_address_20261220&mt=8"
 place_anchor: visit
-place_intro: Three visits to one café. Can you find the pastry photo from your first visit? It has no GPS tag.
-place_prompt: Try the four views in order
+place_intro: Three café visits. Find the pastry photo from the first visit. It has no GPS tag.
+place_prompt: Try the four views
+place_el:
+  title: Φωτογραφίες με βάση τη διεύθυνση
+  intro: Τρεις επισκέψεις στο ίδιο καφέ. Μπορείς να βρεις τα γλυκά της πρώτης επίσκεψης; Η φωτογραφία δεν έχει τοποθεσία.
+  prompt: Δοκίμασε τις 4 προβολές
 place_path: /assets/visit/
 place_practice:
   - key: distance
     name: Distance
     title: The closest photo is from 2025.
     detail: All three shots are within 300 meters. Tap Oldest to find the first visit.
+    title_el: Η πιο κοντινή λήψη είναι του 2025.
+    detail_el: Και οι τρεις είναι σε ακτίνα 300 μ. Πάτησε Oldest για την πρώτη επίσκεψη.
     alt: Flowers from 2025 at 22 meters, the café terrace from 2026 at 139 meters and a barista from 2024 at 278 meters.
   - key: oldest
     name: Oldest
     title: The barista comes first.
-    detail: Open All Day to see the other photos from May 12, 2024.
+    detail: Open the photo and tap the calendar in the app. Here, tap All Day.
+    title_el: Πρώτη είναι η φωτογραφία του μπαρίστα.
+    detail_el: Στην εφαρμογή άνοιξε τη φωτογραφία και πάτησε το ημερολόγιο. Εδώ πάτησε All Day.
     alt: The same café photos sorted by date. The barista is now first, followed by the flowers and the terrace.
   - key: allday
     name: All Day
     title: There are the pastries, at 21:13.
     detail: Tap ±30 min to leave out the Ferris wheel photo taken at 22:41.
+    title_el: Να τα γλυκά, στις 21:13.
+    detail_el: Πάτησε ±30 min για να μη βλέπεις τη ρόδα του λούνα παρκ που φωτογράφισες στις 22:41.
     alt: Two other photos on May 12. Pastries at 21:13 and a Ferris wheel at 22:41.
   - key: neighbor
     name: ±30 min
     title: Found it without GPS.
-    detail: The barista at 21:10 and the pastries at 21:13 were just three minutes apart.
+    detail: Only the barista photo had a pin. The shots were three minutes apart.
+    title_el: Μόλις τρία λεπτά διαφορά.
+    detail_el: Η λήψη στις 21:10 είχε τοποθεσία. Για τα γλυκά στις 21:13 αρκούσε η ώρα λήψης.
     alt: The 30-minute window around 21:10 shows just the pastry photo.
 ---
+## Try it with two photos on your iPhone
+
+Pick a photo that shows a map when you swipe up in Apple Photos, then one you took a few minutes later. You can [allow access to just those two]({{ '/support/#selected-photos' | relative_url }}). Wait for indexing to finish.
+
 ## Start with the café’s address
 
 1. In PhotoSearcher, tap the search field and choose **Search by Address**.

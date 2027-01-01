@@ -1,15 +1,25 @@
 {% assign samples = page.place_path | default: '/assets/seattle/' | relative_url %}
 <section{% if page.place_anchor %} id="{{ page.place_anchor | escape }}"{% endif %} class="wrap place-lab" aria-labelledby="place-title">
-  <div class="copy">
+  <div class="copy"{% if page.place_el %} id="kafe"{% endif %}>
     <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>
-    <h1 id="place-title">{{ page.title | escape }}</h1>
-    {% if page.place_intro %}
+    <h1 id="place-title">{% if page.place_el %}<span class="place-el" lang="el">{{ page.place_el.title | escape }}</span><span class="place-en">{{ page.title | escape }}</span>{% else %}{{ page.title | escape }}{% endif %}</h1>
+    {% if page.place_el %}
+    <p class="place-el" lang="el">{{ page.place_el.intro | escape }}</p>
+    <p class="place-en">{{ page.place_intro | escape }}</p>
+    {% elsif page.place_intro %}
     <p>{{ page.place_intro | escape }}</p>
     {% else %}
     <p>Six photos from a trip. A search for <strong>Seattle</strong> finds five. Can you find the missing photo of the pastries?</p>
     {% endif %}
     <fieldset id="radius">
+      {% if page.place_el %}
+      <legend>
+        <span class="place-en">{{ page.place_prompt | escape }} <a href="#kafe" lang="el">Ελληνικά</a></span>
+        <span class="place-el" lang="el">{{ page.place_el.prompt | escape }} <a href="#visit" lang="en">English</a></span>
+      </legend>
+      {% else %}
       <legend>{{ page.place_prompt | default: 'Try a different radius or search by month' | escape }}</legend>
+      {% endif %}
       {% for option in page.place_practice %}
       <input type="radio" id="pick-{{ option.key }}" name="sample-place"{% if forloop.first %} checked{% endif %}>
       <label for="pick-{{ option.key }}">{{ option.name }}</label>
@@ -20,12 +30,28 @@
           <a href="{{ samples }}{{ option.key }}.webp" class="phone" aria-label="Open full screenshot. {{ option.alt | escape }}">
             <img width="768" height="1670" src="{{ samples }}{{ option.key }}.webp" alt="{{ option.alt | escape }}">
           </a>
-          <p><strong>{{ option.title }}</strong> {{ option.detail }}</p>
+          <p{% if page.place_el %} class="place-en"{% endif %}><strong>{{ option.title }}</strong> {{ option.detail }}</p>
+          {% if page.place_el %}
+          <p class="place-el" lang="el"><strong>{{ option.title_el | escape }}</strong> {{ option.detail_el | escape }}</p>
+          {% endif %}
         </div>
         {% endfor %}
       </div>
     </fieldset>
-    <p class="place-note">PhotoSearcher 2.8.12 on an iPhone simulator. AI-generated photos with sample dates and locations. This exercise has no access to your library.</p>
+    {% if page.place_el %}
+    {% include download.html cafe=true %}
+    <p class="place-note place-el" lang="el">PhotoSearcher 2.8.12 σε προσομοιωτή iPhone. Εικόνες από τεχνητή νοημοσύνη με ενδεικτικές ημερομηνίες και τοποθεσίες. Η άσκηση δεν έχει πρόσβαση στις φωτογραφίες σου.</p>
+    <details class="place-steps place-el" lang="el">
+      <summary>Δοκίμασέ το με δύο φωτογραφίες στο iPhone</summary>
+      <ol>
+        <li>Στις Φωτογραφίες, σύρε προς τα πάνω για να δεις αν η πρώτη λήψη έχει χάρτη. Διάλεξε άλλη μία που τράβηξες λίγα λεπτά μετά. Μπορείς να δώσεις πρόσβαση μόνο σε αυτές τις δύο.</li>
+        <li>Όταν ολοκληρωθεί η ευρετηρίαση, πάτησε το πεδίο αναζήτησης στο PhotoSearcher και επίλεξε <b lang="en">Search by Address</b>. Γράψε διεύθυνση και πόλη και επίλεξε το σημείο στον χάρτη. Η αναζήτηση διεύθυνσης γίνεται μέσω των Χαρτών της Apple. Στο παράδειγμα βάλαμε συντεταγμένες.</li>
+        <li>Για την πρώτη επίσκεψη, πάτησε τα ρυθμιστικά πάνω δεξιά και επίλεξε <a href="{{ samples }}order.webp" lang="en">Oldest</a>. Άνοιξε τη φωτογραφία, πάτησε το ημερολόγιο και μετά <b lang="en">±30 min</b> για να δεις τι άλλο τράβηξες εκείνη την ώρα.</li>
+      </ol>
+      <p>Η εφαρμογή διατίθεται στα αγγλικά, ιαπωνικά και κινεζικά. Τα κουμπιά στο παράδειγμα είναι στα αγγλικά.</p>
+    </details>
+    {% endif %}
+    <p class="place-note{% if page.place_el %} place-en{% endif %}">PhotoSearcher 2.8.12 on an iPhone simulator. AI-generated photos with sample dates and locations. This exercise has no access to your library.</p>
     {% if page.seattle_samples %}
     <details class="place-steps">
       <summary>How to change the radius on your iPhone</summary>
@@ -56,6 +82,6 @@
       <p>Different results? In Photos, swipe up on a sample to check its date and map. You can remove the six samples after the test.</p>
     </details>
     {% endif %}
-    {% include download.html %}
+    {% unless page.place_el %}{% include download.html %}{% endunless %}
   </div>
 </section>

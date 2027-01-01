@@ -22,6 +22,7 @@
     ['iphoneness.com', 'ipness_web', '20270101'],
     ['duoproductivity.com', 'duoprod_web', '20270101'],
     ['slrlounge.com', 'slr_web', '20270101'],
+    ['appleworldhellas.com', 'awh_web', '20270101'],
     ['gadgetlistings.com', 'gadget_web', '20270101'],
     // Keep both Spotlight referrals distinct from the submitted App Store URLs.
     ['devscope.love', 'devscope_web', '20270101'],

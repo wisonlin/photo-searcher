@@ -10,7 +10,10 @@
   <p>写真と動画を合わせて<br>最新500件まで無料。<br>それ以前は買い切りです。</p>
   {% else %}
   <a href="{{ page.appstore_link | default: site.appstore_link | escape }}"><img src="{{ '/assets/appstore.png' | relative_url }}" width="158" height="54" alt="Download PhotoSearcher on the App Store"></a>
-  <p>Latest 500 photos and videos free.<br>Full library · $1.99 once&nbsp;(US).{% if include.scan %}<span class="scan-hint">Scan with your iPhone <span aria-hidden="true">→</span></span>{% endif %}</p>
+  {% if include.cafe %}
+  <p class="place-el" lang="el">Δωρεάν για τα 500 πιο πρόσφατα στοιχεία (φωτογραφίες και βίντεο). Εφάπαξ αγορά για τα παλαιότερα.</p>
+  {% endif %}
+  <p{% if include.cafe %} class="place-en"{% endif %}>Latest 500 photos and videos free.<br>Full library · $1.99 once&nbsp;(US).{% if include.scan %}<span class="scan-hint">Scan with your iPhone <span aria-hidden="true">→</span></span>{% endif %}</p>
   {% if include.scan %}
   <img class="store-code" src="{{ '/assets/home-app-store.svg' | relative_url }}" width="98" height="98" loading="lazy" alt="QR code for PhotoSearcher on the App Store">
   {% endif %}
