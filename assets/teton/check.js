@@ -37,11 +37,76 @@
     return valid ? n : 0;
   }
 
+  // A listing can require both sides to meet a minimum, even in portrait orientation.
+  function minimumAdvice(originals, options, width, height) {
+    const fits = p => p.x >= width && p.y >= height;
+    const gaps = originals.map(({x, y}, i) => {
+      const missing = [];
+      if (x < width) missing.push(fmt(width - x) + ' px too narrow');
+      if (y < height) missing.push(fmt(height - y) + ' px too short');
+      return missing.length ? (i ? 'B' : 'A') + ' is ' + missing.join(' and ') + '.' : '';
+    }).filter(Boolean);
+    if (gaps.length) {
+      return {
+        title: gaps.length === 2 ? 'Both originals fall short' : 'One original falls short',
+        why: gaps.join(' '), output: originals,
+        tip: 'These are the original sizes. Choose a larger source for each photo that falls short.'
+      };
+    }
+    const first = options.findIndex(pair => pair.every(fits));
+    if (first < 0) {
+      return {
+        title: 'Keep the originals', output: originals,
+        why: 'Both originals meet the minimum, but no single export preset works for both.',
+        tip: 'Check any file size limit separately before uploading.'
+      };
+    }
+    const output = options[first];
+    const changed = output.some((p, i) => p.x !== originals[i].x || p.y !== originals[i].y);
+    if (!changed) {
+      return {
+        title: 'Both originals fit', output: originals,
+        why: 'You can keep both photos at their original dimensions.',
+        tip: 'No shared preset reduces either photo while keeping both large enough.'
+      };
+    }
+    let why = 'Both originals meet the minimum. These are the smallest copies you can make together with the presets.';
+    if (first > 0) {
+      const prev = options[first - 1];
+      const i = prev.findIndex(p => !fits(p));
+      why = 'At ' + fmt(limits[first - 1]) + ' px, ' + (i ? 'B' : 'A') + ' would be ' +
+        size(prev[i].x, prev[i].y) + ', below the minimum of ' + size(width, height) + '.';
+    }
+    return {
+      title: 'Choose the ' + fmt(limits[first]) + ' px preset', why, output, exportable: true,
+      tip: 'These copies meet both minimums. Keep the originals if you want the most detail.'
+    };
+  }
+
   function setupPair(form) {
     const part = id => document.getElementById('pair-' + id);
     const inputs = Array.from(form.querySelectorAll('input'));
     const presets = form.querySelectorAll('[data-box]');
     const shots = document.querySelectorAll('.fit-shots > div');
+    const rule = part('rule');
+    const boxes = {maximum: [[1600, 1200], [1920, 1080]], minimum: [[1200, 800], [1024, 683]]};
+    const saved = {maximum: boxes.maximum[0], minimum: boxes.minimum[0]};
+    let mode = 'maximum';
+
+    function applyMode(value) {
+      saved[mode] = [inputs[0].value, inputs[1].value];
+      mode = value;
+      const prefix = mode === 'minimum' ? 'Min' : 'Max';
+      part('width').textContent = prefix + ' width (px)';
+      part('height').textContent = prefix + ' height (px)';
+      part('edge').hidden = mode === 'minimum';
+      [inputs[0].value, inputs[1].value] = saved[mode];
+      presets.forEach((button, i) => {
+        const box = boxes[mode][i];
+        button.dataset.box = box.join(',');
+        button.textContent = box.map(fmt).join(' × ');
+      });
+    }
 
     function refresh() {
       const values = inputs.map(pixels);
@@ -56,9 +121,19 @@
         why.textContent = 'Use whole numbers from 1 to 999,999 pixels.';
         return;
       }
-      const fits = ({x, y}) => x <= maxW && y <= maxH;
       const originals = [{x: w1, y: h1}, {x: w2, y: h2}];
       const options = limits.map(limit => originals.map(({x, y}) => resize(x, y, limit)));
+      if (mode === 'minimum') {
+        const result = minimumAdvice(originals, options, maxW, maxH);
+        headline.textContent = result.title;
+        why.textContent = result.why;
+        separate.textContent = result.tip;
+        part('actions').hidden = !result.exportable;
+        showCopies(result.output, values, Math.max(...result.output.map(p => p.x)),
+          Math.max(...result.output.map(p => p.y)));
+        return;
+      }
+      const fits = ({x, y}) => x <= maxW && y <= maxH;
       // Smaller caps always fit when a larger cap does.
       const counts = originals.map((_, i) => options.filter(pair => fits(pair[i])).length);
       const count = Math.min(...counts);
@@ -117,6 +192,14 @@
         });
         separate.textContent = larger.join(' ') || 'Separate exports with these presets won’t give you larger copies.';
       }
+      showCopies(output, values, maxW, maxH);
+      originals.forEach((original, i) => {
+        const advice = part('edge' + (i + 1));
+        if (advice) advice.textContent = edgeAdvice(original, maxW, maxH, options.map(pair => pair[i]));
+      });
+    }
+
+    function showCopies(output, values, maxW, maxH) {
       shots.forEach((shot, i) => {
         const {x, y} = output[i];
         const boundary = shot.querySelector('.fit-boundary');
@@ -129,18 +212,25 @@
         frame.querySelector('img').hidden = [2 + i * 2, 3 + i * 2].some(j =>
           values[j] !== Number(inputs[j].defaultValue));
         shot.querySelector('strong span').textContent = size(x, y);
-        const advice = part('edge' + (i + 1));
-        if (advice) advice.textContent = edgeAdvice(originals[i], maxW, maxH, options.map(pair => pair[i]));
       });
     }
 
-    form.addEventListener('input', refresh);
+    if (rule) {
+      rule.value = new URLSearchParams(location.search).get('rule') === 'minimum' ? 'minimum' : 'maximum';
+      applyMode(rule.value);
+      rule.addEventListener('change', () => {
+        applyMode(rule.value);
+        refresh();
+      });
+    }
+    form.addEventListener('input', e => { if (e.target !== rule) refresh(); });
     presets.forEach(button => button.addEventListener('click', () => {
       [inputs[0].value, inputs[1].value] = button.dataset.box.split(',');
       refresh();
     }));
     part('reset').addEventListener('click', () => {
       inputs.forEach(input => { input.value = input.defaultValue; });
+      [inputs[0].value, inputs[1].value] = boxes[mode][0];
       refresh();
     });
     refresh();

@@ -26,6 +26,7 @@
     ['tryutils.com', 'tryutils', '20270101'],
     ['freenosignup.com', 'freenosignup', '20270101'],
     ['richmondcameraclub.co.uk', 'rccuk', '20270101'],
+    ['ultimatefreetools.com', 'ultfree', '20270101'],
     ['appleworldhellas.com', 'awh_web', '20270101'],
     ['gadgetlistings.com', 'gadget_web', '20270101'],
     // Keep both Spotlight referrals distinct from the submitted App Store URLs.

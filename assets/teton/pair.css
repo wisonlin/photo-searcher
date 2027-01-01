@@ -9,6 +9,11 @@
 .fit-pair fieldset+fieldset{border-top:1px solid var(--line);margin-top:12px}
 .fit-pair legend{float:left;font-size:21px;font-weight:650;letter-spacing:-.035em;padding:0;margin-bottom:8px}
 .fit-pair fieldset+fieldset legend{margin-top:18px}
+.fit-pair fieldset:first-child legend{line-height:44px;margin-bottom:6px}
+.fit-rule{float:right;margin-bottom:6px}
+.fit-rule select{height:44px;font-size:16px;font-family:inherit;font-weight:600;color:var(--ink);background:#fff;border:1px solid #92a29e;border-radius:9px;padding:0 6px;cursor:pointer}
+.fit-rule select:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.fit-row b{font-weight:inherit}
 .fit-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;clear:both}
 .fit-photo{grid-template-columns:16px 1fr 1fr;align-items:end;margin-bottom:10px}
 .fit-photo strong{line-height:46px;color:var(--rust)}

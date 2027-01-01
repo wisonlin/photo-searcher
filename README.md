@@ -12,6 +12,8 @@ The [published English website](https://wisonlin.github.io/photo-searcher/) uses
 
 ## Editing
 
+Open [the photo size calculator in minimum mode](https://wisonlin.github.io/photo-searcher/photo-size-calculator/?rule=minimum) to check a room gallery. A minimum width and height must both be met by each photo in its own orientation. A photo that is too small needs a larger source. The default mode still checks maximum dimensions. The example sizes are editable and do not guarantee acceptance by a particular listing service.
+
 Each active guide should set `share_image` and `share_alt` to the example the reader will see. For a small square photo use `share_card: summary`. Set `thumbnail: share` to reuse that square in the guide list, or use the name of a smaller WebP in `assets/photos/`. The San Francisco share image belongs to the older trip comparison. Check the published guide URL as well as any tagged link, since a social network may keep an older preview.
 
 - Keep essential text and the download link available without JavaScript. The six examples open their own guides when scripting is off. With scripts enabled, each button switches the real app screen, description and guide link. Keep the first example consistent with the page title and share image.

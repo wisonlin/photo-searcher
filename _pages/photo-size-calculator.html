@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Photo size calculator for portrait and landscape photos
-description: Check two photos against a width and height limit in pixels. Compare one batch with separate exports, without uploading your photos.
+description: Check two photos against a minimum or maximum width and height in pixels. Compare export sizes without uploading your photos.
 pixel_pair: true
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_pairfit_web_20270101&mt=8"
 share_image: /assets/teton/Teton-002.jpg
@@ -21,14 +21,20 @@ examples:
   <header>
     <p class="eyebrow">Photo size calculator</p>
     <h1 id="pair-title">Will both photos <em>fit?</em></h1>
-    <p>Enter the pixel limits and two photo sizes. Your numbers stay in this tab. No upload or sign-up.</p>
+    <p>Check two photos against a width and height requirement. Your numbers stay in this tab. No upload or sign-up.</p>
   </header>
   <div id="pair-fields" hidden>
     <fieldset>
-      <legend>Submission limits</legend>
+      <legend>Pixel limits</legend>
+      <label class="fit-rule"><span>Type of pixel limit</span>
+        <select id="pair-rule">
+          <option value="maximum">Maximum size</option>
+          <option value="minimum">Minimum size</option>
+        </select>
+      </label>
       <div class="fit-row">
-        <label>Max width (px)<input id="pair-max-w" value="1600" inputmode="numeric" autocomplete="off"></label>
-        <label>Max height (px)<input id="pair-max-h" value="1200" inputmode="numeric" autocomplete="off"></label>
+        <label><b id="pair-width">Max width (px)</b><input id="pair-max-w" value="1600" inputmode="numeric" autocomplete="off"></label>
+        <label><b id="pair-height">Max height (px)</b><input id="pair-max-h" value="1200" inputmode="numeric" autocomplete="off"></label>
       </div>
       <div class="fit-presets">
         <button type="button" data-box="1600,1200">1,600 × 1,200</button>
@@ -73,7 +79,7 @@ examples:
         <a href="{{ guide }}#export">How to export on iPhone</a>
         <a class="get" href="{{ page.appstore_link | escape }}" aria-label="Get PhotoSearcher on the App Store">App Store <span aria-hidden="true">↗</span></a>
       </div>
-      <details class="fit-edge">
+      <details class="fit-edge" id="pair-edge">
         <summary>Must one side reach the limit?</summary>
         <p>Some camera clubs ask for the full width or height. Check each photo separately for projection.</p>
         <div aria-live="polite" aria-atomic="true">
@@ -84,10 +90,11 @@ examples:
       </details>
     </div>
   </section>
-  <p id="pair-fallback">This example uses a 3,648 × 5,472 portrait and a 3,504 × 2,336 landscape. The limit is 1,600 × 1,200 px. Turn on JavaScript to enter your own dimensions.</p>
+  <p id="pair-fallback">The example shows a maximum of 1,600 × 1,200 px. Turn on JavaScript to change the sizes or check a minimum.</p>
   <section class="fit-notes">
     <h2>How the sizes work</h2>
-    <p>PhotoSearcher can cap the long edge of each JPEG copy at 1,200, 1,600 or 2,400 px. The calculator picks the largest setting that fits both photos without cropping or enlarging either one. It also shows when you could keep more detail by exporting separately.</p>
+    <p>PhotoSearcher can cap the long edge of each JPEG copy at 1,200, 1,600 or 2,400 px. For a maximum, the calculator picks the largest setting that fits both photos. For a minimum, it finds the smallest setting that keeps both wide and tall enough. Neither option crops or enlarges a photo.</p>
+    <p>Preparing a room gallery? If the listing asks for at least 1,200 × 800 px, check the width first. A portrait that’s 800 × 1,200 px is tall enough but 400 px too narrow. Choose Minimum size and enter the limits from your listing.</p>
     <p>These are pixel estimates. Check the exported files for any other requirements, such as a limit in MB. <a href="{{ guide }}#order">Compare the example JPEGs</a> or <a href="{{ guide }}#pixels">check a minimum long edge for one photo</a>.</p>
     <p>The calculator is free. In the iPhone app, search covers the latest 500 photos and videos you allow, combined by capture date. Searching older items takes a one-time purchase.</p>
     <p class="fit-credit">Example photographs courtesy of Grand Teton National Park · A. Falgoust and M. Nall.</p>
