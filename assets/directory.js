@@ -9,6 +9,7 @@
     ['appnews.com', 'appnews', '20261231'],
     ['appbank.net', 'appbank', '20261231'],
     ['macdailynews.com', 'macdaily', '20270101'],
+    ['creatoraihub.io', 'caihub', '20270102'],
     ['creatorandtools.com', 'ctools', '20270101'],
     ['podwires.com', 'podwires', '20270101'],
     ['videotools.io', 'vtools', '20270102'],
