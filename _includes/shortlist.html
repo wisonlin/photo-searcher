@@ -1,0 +1,26 @@
+<div class="shortlist" hidden role="group" aria-label="Practice swapping one of 20 sample photos">
+  <div class="shortlist-heading">
+    <strong>Try a swap</strong>
+    <span>AI sample photos only</span>
+  </div>
+  <div class="shortlist-grid">
+    {% for item in page.shortlist %}
+    <button type="button" aria-label="Leave out {{ item[1] | escape }}">
+      <img src="{{ '/assets/demo/' | append: item[0] | append: '.jpg' | relative_url }}" alt="{{ item[1] | escape }}" width="306" height="306" loading="lazy">
+    </button>
+    {% endfor %}
+    <button type="button" hidden aria-label="Add the bikes at the end">
+      <img src="{{ '/assets/demo/coast/beach-09.jpg' | relative_url }}" alt="Two bikes against a pink wall" width="306" height="306" loading="lazy">
+      <span aria-hidden="true">+</span>
+    </button>
+  </div>
+  <div class="shortlist-row">
+    <div role="status" aria-atomic="true">
+      <strong>20 selected</strong>
+      <span>Tap one photo to leave it out of your shortlist.</span>
+    </div>
+    <button type="button" disabled>Reset</button>
+  </div>
+  <p hidden>Did the bikes land where you expected? <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20swap%20one%20of%2020">Tell us by email</a> if you tried this page or the iPhone app. No photos needed.</p>
+</div>
+<script src="{{ '/assets/shortlist.js' | relative_url }}" defer></script>

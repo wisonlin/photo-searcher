@@ -5,6 +5,27 @@ title: How to choose photos to share without deleting any
 description: Choose three travel photos with Smart Picks or select 20 by hand on iPhone. Swap one photo, keep the other 19 in order and check the count before sharing.
 trial: Pick a day and choose three here
 trial_anchor: choose-day
+shortlist:
+  - [coast/cafe-15, café at sunset]
+  - [coast/cafe-12, Ferris wheel]
+  - [coast/cafe-14, dog carrying a red disc]
+  - [coast/cafe-10, green camper van]
+  - [coast/cafe-06, iced coffee on the beach]
+  - [coast/cafe-09, sunflowers]
+  - [coast/cafe-08, yellow bike under flowers]
+  - [coast/cafe-02, croissant and jam]
+  - [coast/cafe-00, latte with leaf art]
+  - [coast/cafe-05, tray of pastries]
+  - [shore/beach-00, retriever by the sea]
+  - [coast/beach-14, pier at sunset]
+  - [shore/beach-05, dog sitting on grass]
+  - [shore/beach-10, dog facing the ocean]
+  - [shore/beach-03, dog carrying a ball]
+  - [shore/beach-13, dog splashing in the waves]
+  - [coast/beach-02, tulips]
+  - [shore/beach-15, puppy in a red bandana]
+  - [coast/beach-12, wildflowers on a hillside]
+  - [shore/beach-08, sleeping dog]
 coast:
   - key: weekend
     name: Weekend
@@ -74,7 +95,7 @@ steps:
 ---
 [日本語で日付を選び、旅行の写真を3枚に絞る]({{ '/guides/choose-photos-to-share-iphone-ja/' | relative_url }})
 
-Sending a bigger set? [See how to swap one photo out of 20](#more-than-nine).
+Already picked 20? [Try swapping one without starting over](#more-than-nine).
 
 ## Pick three photos {#choose-day}
 
@@ -124,11 +145,17 @@ In PhotoSearcher, open a photo and tap the **calendar** next to the date to revi
 
 **One iPhone burst.** If Apple Photos shows **Burst** with a count, tap that count [in Apple Photos](https://support.apple.com/en-euro/guide/iphone/ipha42c55cd0/27/ios/27) to see the whole sequence. PhotoSearcher may only see a representative shot and the frames you’ve picked.
 
-## How do I share more than nine photos? {#more-than-nine}
+## How do I swap one photo out of 20? {#more-than-nine}
 
 {% include chapter-store.html %}
 
-Smart Picks suggests up to nine. For a longer list, choose photos by hand in **Library**. We picked 20 sample photos, then swapped the café storefront for a bike against a pink wall.
+We picked 20 in **Library** and swapped the café for the bikes. Which shot would you leave out?
+
+{% include shortlist.html %}
+
+### On your iPhone
+
+Smart Picks suggests up to nine. For a longer list, open **Library** in PhotoSearcher.
 
 1. Touch and hold your first photo. Tap the others in the order you want to review them.
 2. Tap **20 selected** at the bottom. Tap the **minus** beside the shot you want to leave out. The count drops to 19. The photo stays in Apple Photos.

@@ -406,6 +406,33 @@ html:lang(ja) .get{white-space:nowrap}
  html:lang(ja) .walk-steps{margin-top:14px}
  html:lang(ja) .walk-steps .phone{--width:min(224px,100%,27vh)}
 }
+/* The web shortlist mirrors the order of the manual selection in Library. */
+.shortlist{max-width:392px;margin:20px 0;border-block:1px solid var(--line);padding:14px 0;font-size:15px;line-height:1.4}
+.shortlist-heading,.shortlist-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.shortlist-heading{flex-wrap:wrap;gap:4px 12px}
+.shortlist-heading span{color:var(--muted);font-size:14px}
+.shortlist strong{display:block;font-size:18px;letter-spacing:-.025em}
+.shortlist-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:12px 0}
+.shortlist button{font:inherit;border:none;background:none;padding:0;color:inherit;cursor:pointer}
+.shortlist button:disabled{opacity:1;cursor:auto}
+.shortlist button:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.shortlist-grid button{position:relative;border-radius:12%;aspect-ratio:1}
+.shortlist-grid img{display:block;border-radius:inherit;width:100%;height:auto}
+.shortlist-grid button:last-child{box-shadow:0 0 0 2px var(--rust)}
+.shortlist-grid button:last-child span{position:absolute;inset:0;display:grid;place-items:center;border-radius:inherit;background:#14272488;color:#fff;font-size:30px;font-weight:bold}
+.shortlist-grid button:last-child:disabled span{display:none}
+.shortlist-row [role=status]{min-height:4.6em}
+.shortlist-row button{min-width:62px;min-height:44px;border:1px solid var(--line);border-radius:24px;font-weight:650}
+.shortlist-row button:disabled{visibility:hidden}
+.copy .shortlist p{font-size:15px;line-height:1.45;margin-bottom:0}
+@media (min-width:761px){
+ .walk-steps.show-shortlist>:not(.shortlist-screen){display:none}
+ .walk-steps.show-shortlist .shortlist-screen{display:block;margin-top:0}
+ .shortlist-screen small{display:block;margin-top:12px}
+ #more-than-nine:target+.chapter-store{display:block}
+ #more-than-nine:target+.chapter-store a{display:inline-flex;padding:10px 16px;gap:14px;align-items:center;color:white;text-decoration:none;border-radius:30px;background:var(--ink);font-size:15px;font-weight:600}
+ #more-than-nine:target+.chapter-store a:hover{background:#34534c}
+}
 /* A standalone exercise with the same nine samples as the simulator. */
 #pick-three,#choose-day{scroll-margin-top:18px}
 .coast{max-width:402px;margin:12px 0}

@@ -47,6 +47,13 @@ layout: default
         <figcaption id="caption-{{ forloop.index }}">{{ step.caption | escape }}</figcaption>
       </figure>
     {% endfor %}
+    {% if page.shortlist %}
+    <figure class="shortlist-screen">
+      <div class="phone"><img src="{{ '/assets/screens/picks-en-review-twenty.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="In the list of 20 selected photos, the café is first. Each row has a minus button."></div>
+      <figcaption>Tap the minus to leave a photo out of the list. The original stays in Apple Photos.</figcaption>
+      <small>PhotoSearcher 2.8.13 · {{ labels.device }}<br>{{ page.credit | escape }}</small>
+    </figure>
+    {% endif -%}
     <small>PhotoSearcher {{ page.demo_version | default: '2.8.10' }} · {{ labels.device }}<br>{{ page.credit | escape }}</small>
   </div>
   {% endif %}
