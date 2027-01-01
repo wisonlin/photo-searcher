@@ -31,6 +31,7 @@
     ['richmondcameraclub.co.uk', 'rccuk', '20270101'],
     ['ultimatefreetools.com', 'ultfree', '20270101'],
     ['toolmakers.dev', 'toolmakers', '20270101'],
+    ['davidcleland.com', 'dcphoto', '20270102'],
     ['appleworldhellas.com', 'awh_web', '20270101'],
     ['dovelyne.com', 'dov_web', '20270101'],
     ['gadgetlistings.com', 'gadget_web', '20270101'],
