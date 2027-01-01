@@ -75,9 +75,16 @@ examples:
         {% endfor %}
       </div>
       <p id="pair-separate">Export B separately at 1,600 px to keep a larger copy of the river.</p>
-      <div class="fit-actions" id="pair-actions">
-        <a href="{{ guide }}#export">How to export on iPhone</a>
-        <a class="get" href="{{ page.appstore_link | escape }}" aria-label="Get PhotoSearcher on the App Store">App Store <span aria-hidden="true">↗</span></a>
+      <div id="pair-actions">
+        <details class="fit-edge">
+          <summary>How to export both at <span id="pair-preset">1,200 px</span> on iPhone</summary>
+          <p>In PhotoSearcher’s Library, touch and hold the first photo, then tap the second. Tap <b>2 selected</b> at the bottom left and choose <b>Batch Export</b>.</p>
+          <p>Select <b>JPEG</b> and set the long edge to the size above. Tap <b>Generate copies</b>, then <b>Share or Save Files</b>. Both originals stay in Apple Photos.</p>
+        </details>
+        <div class="fit-actions">
+          <a href="{{ guide }}#export">See the steps with photos</a>
+          <a class="get" href="{{ page.appstore_link | escape }}" aria-label="Get PhotoSearcher on the App Store">App Store <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
       <details class="fit-edge" id="pair-edge">
         <summary>Must one side reach the limit?</summary>
@@ -100,4 +107,4 @@ examples:
     <p class="fit-credit">Example photographs courtesy of Grand Teton National Park · A. Falgoust and M. Nall.</p>
   </section>
 </article>
-<script defer src="{{ '/assets/teton/check.js' | relative_url }}?v=2"></script>
+<script defer src="{{ '/assets/teton/check.js' | relative_url }}?v=3"></script>

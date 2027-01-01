@@ -94,7 +94,7 @@
         size(prev[i].x, prev[i].y) + ', below the minimum of ' + size(width, height) + '.';
     }
     return {
-      title: 'Choose the ' + fmt(limits[first]) + ' px preset', why, output, exportable: true,
+      title: 'Choose the ' + fmt(limits[first]) + ' px preset', why, output, preset: limits[first],
       tip: 'These copies meet both minimums. Keep the originals if you want the most detail.'
     };
   }
@@ -125,6 +125,11 @@
       });
     }
 
+    function showExport(preset) {
+      part('actions').hidden = !preset;
+      if (preset) part('preset').textContent = fmt(preset) + ' px';
+    }
+
     function refresh() {
       const values = inputs.map(pixels);
       const [maxW, maxH, w1, h1, w2, h2] = values;
@@ -145,7 +150,7 @@
         headline.textContent = result.title;
         why.textContent = result.why;
         separate.textContent = result.tip;
-        part('actions').hidden = !result.exportable;
+        showExport(result.preset);
         showCopies(result.output, values, Math.max(...result.output.map(p => p.x)),
           Math.max(...result.output.map(p => p.y)));
         return;
@@ -157,7 +162,7 @@
       const unchanged = originals.every(fits);
       const names = ['A', 'B'];
       let output;
-      part('actions').hidden = !count || unchanged;
+      showExport(!count || unchanged ? null : limits[count - 1]);
       if (unchanged) {
         headline.textContent = 'Both originals fit';
         why.textContent = 'You can keep both photos at their original dimensions.';
