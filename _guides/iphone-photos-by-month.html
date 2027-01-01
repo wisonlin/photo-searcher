@@ -101,21 +101,23 @@ samples:
     <div class="album-story">
       <p class="eyebrow">A year-by-year photo album</p>
       <h2 id="album-title">One photo from each December</h2>
+      <p data-swap-tip hidden>Tap the middle dog to swap in the palm trees. Tap again to undo. This demo uses AI samples and leaves your library alone.</p>
       <div class="album-photos">
-        <figure>
+        <figure data-alternate="8" data-date="Dec 4, 2024">
           <img src="{{ '/assets/demo/month/sample-7.jpg' | relative_url }}" alt="Puppy in a red bandana" width="306" height="306" loading="lazy">
           <figcaption>Dec 5, 2024</figcaption>
         </figure>
-        <figure>
+        <figure data-alternate="5" data-date="Dec 15, 2025">
           <img src="{{ '/assets/demo/month/sample-4.jpg' | relative_url }}" alt="Dog with a yellow ball" width="306" height="306" loading="lazy">
           <figcaption>Dec 16, 2025</figcaption>
         </figure>
-        <figure>
+        <figure data-alternate="1" data-date="Dec 25, 2026">
           <img src="{{ '/assets/demo/month/sample-2.jpg' | relative_url }}" alt="Sleeping retriever" width="306" height="306" loading="lazy">
           <figcaption>Dec 17, 2026</figcaption>
         </figure>
       </div>
-      <p>Want to send all three together? Add each pick to an album before you change the search. Starting a new search clears the checkmarks.</p>
+      <p role="status" class="album-update"></p>
+      <p><strong>On your iPhone</strong>, add each pick to an album before changing the search. A new search clears the checkmarks. Here’s how we kept all three dogs using the <a href="#practice">eight sample photos</a>.</p>
       <ol>
         <li>In PhotoSearcher, type <strong>December 2024</strong>. Touch and hold the puppy until you see <strong>1 selected</strong>.</li>
         <li>Tap the <strong>square with the down arrow</strong> at the bottom. Wait for the album name to appear. The <a href="#saved-search">bookmark at the top</a> saves your search words.</li>
@@ -127,13 +129,14 @@ samples:
       <a class="phone" href="{{ '/assets/demo/month/album.webp' | relative_url }}">
         <img src="{{ '/assets/demo/month/album.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="PhotoSearcher with the ball photo checked. The square with the down arrow is immediately left of the X on the bottom bar.">
       </a>
-      <figcaption>The second pick · December 2025</figcaption>
+      <figcaption>Our second pick · December 2025</figcaption>
     </figure>
     <div class="album-proof">
-      <p>We tried this in PhotoSearcher 2.8.12 on an iPhone simulator with access to all <a href="#practice">eight sample images</a>. The album held the three picks. All eight originals stayed in the library. Your earlier picks may already be in this album.</p>
+      <p>We tried this in PhotoSearcher 2.8.12 on an iPhone simulator with access to all eight samples. The album held the three dog photos. All eight originals stayed in the library. Your earlier picks may already be in this album.</p>
       {% include download.html %}
     </div>
   </section>
+  <script defer src="{{ '/assets/demo/month/album.js' | relative_url }}"></script>
   <div class="month-revisit" id="saved-search">
     <p class="eyebrow">Saved searches</p>
     {% include query-comparison.html folder="month" heading="revisit-heading" group="bookmark" options=page.bookmarks title="Find that month again" legend="Choose a step to see what happens when you bookmark a search." caption="PhotoSearcher 2.8.13 · iPhone simulator" jump="Try the same eight sample photos ↑" %}

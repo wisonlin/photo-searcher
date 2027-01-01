@@ -108,9 +108,11 @@ Look for the wand at the top of **Library** once at least two photos appear. One
 
 Using Limited Access? In PhotoSearcher 2.8.13, tap **Settings** → **Manage Selected Photos**. Keep the first photo selected and add the others. You can keep access limited. [Check the search index if a photo is missing]({{ '/support/#selected-photos' | relative_url }}).
 
-## Saving one favorite from each year?
+## How do I combine photos from different days? {#saving-one-favorite-from-each-year}
 
-In the search results, touch and hold a photo and tap the square with the down arrow before you move to the next year. [See how to put three Decembers in one Apple Photos album]({{ '/guides/iphone-photos-by-month/#album' | relative_url }}).
+If you can see both days in **Library**, touch and hold the first photo, then tap the others. We [picked 20 across two days](#more-than-nine) this way. Changing dates in Smart Picks starts a fresh selection.
+
+Searching one month at a time? Add each pick to the **PhotoSearcher** album before starting the next search. [Try choosing one photo from each December]({{ '/guides/iphone-photos-by-month/#album' | relative_url }}).
 
 ## Start with a smaller set
 
