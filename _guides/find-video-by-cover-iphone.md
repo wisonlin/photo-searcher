@@ -28,11 +28,13 @@ lead: PhotoSearcher checks video covers. If you remember something later in the 
 
 If you used [Save Video Frame as Photo in iOS 27](https://support.apple.com/guide/iphone/save-a-video-frame-as-a-photo-prpgpkjxvfn9/27/ios/27), try sorting Apple Photos by **Captured** first. The saved frame should sit beside the original video.
 
-To find other takes, open [the saved frame]({{ '/assets/yellowstone/frame-still.webp' | relative_url }}) in PhotoSearcher and tap the **calendar** beside its date. Switch from [All Day]({{ '/assets/yellowstone/frame-allday.webp' | relative_url }}) to [± 30 min]({{ '/assets/yellowstone/frame-neighbor.webp' | relative_url }}).
+To find other takes, open [the saved frame]({{ '/assets/yellowstone/frame-still.webp' | relative_url }}) in PhotoSearcher and tap the **calendar** beside its date. Switch from **All Day** to **± 30 min**.
+
+{% include clip-time.html %}
 
 Our 10:22 frame led to two videos. The **0:10** clip [played the original scene]({{ '/assets/yellowstone/frame-playing.webp' | relative_url }}). The **0:06** clip showed a closer view from 17 minutes earlier. The 3:45 p.m. clip dropped out.
 
-This uses capture times. Check that both the frame and clips are in the library you’ve allowed. A screenshot can carry a different date.
+This uses capture times. Check that both the frame and clips are in the library you’ve allowed. A screenshot can carry a different date. We set the times for this exercise on an iPhone simulator running PhotoSearcher 2.8.12. Public domain footage by NPS / Neal Herbert.
 
 [Try PhotoSearcher on iPhone]({{ page.appstore_link }}). Search the newest 500 photos and videos you allow for free. Older items need a one-time unlock.
 

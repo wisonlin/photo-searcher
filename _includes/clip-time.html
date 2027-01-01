@@ -1,0 +1,23 @@
+{% assign park = '/assets/yellowstone/' | relative_url %}
+<figure id="clip-time" class="scope-example">
+  <figcaption>
+    {% if page.lang == 'ja' %}
+    <strong>10時22分の前後30分に残るのは？</strong>「終日」では動画が3本。画像をタップすると英語版の画面全体が開きます。
+    {% else %}
+    <strong>Which clips are within 30 minutes of 10:22 am?</strong>All Day shows three videos. Tap the image for the full screen.
+    {% endif %}
+  </figcaption>
+  <details>
+    <summary>
+      <span class="scope-narrow">{% if page.lang == 'ja' %}前後30分に絞る{% else %}Show ± 30 min{% endif %}</span>
+      <span class="scope-restore">{% if page.lang == 'ja' %}終日に戻す{% else %}Back to All Day{% endif %}</span>
+    </summary>
+    <a href="{{ park }}frame-neighbor.webp"><img src="{{ park }}frame-neighbor.webp" width="1206" height="2622" loading="lazy" alt="{% if page.lang == 'ja' %}前後30分の画面。長さが6秒と10秒の動画が残ります。{% else %}The 6-second and 10-second videos remain in the half-hour view.{% endif %}"></a>
+  </details>
+  <a href="{{ park }}frame-allday.webp"><img src="{{ park }}frame-allday.webp" width="1206" height="2622" loading="lazy" alt="{% if page.lang == 'ja' %}終日の画面。6秒、10秒、8秒の動画があります。{% else %}All Day includes the 6-second, 10-second and 8-second videos.{% endif %}"></a>
+  <div class="scope-links">
+    <a href="{{ park }}graze.mp4" data-frame="{{ park }}graze-frame.webp" data-title="{% if page.lang == 'ja' %}10:05 · 6秒（音声なし）{% else %}10:05 am · 6 seconds, silent{% endif %}">{% if page.lang == 'ja' %}6秒を再生{% else %}Play 0:06{% endif %}</a>
+    <a href="{{ park }}bison.mp4" data-frame="{{ park }}bison-frame.webp" data-title="{% if page.lang == 'ja' %}10:22 · 10秒（音声なし）{% else %}10:22 am · 10 seconds, silent{% endif %}">{% if page.lang == 'ja' %}10秒を再生{% else %}Play 0:10{% endif %}</a>
+    <a href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
+  </div>
+</figure>
