@@ -44,7 +44,14 @@ description: Describe a scene, add a place or year, or find photos like one you 
       <p class="eyebrow">Search by photo</p>
       <h2 id="chat-title">Which shot did I send?</h2>
       <p class="lead">A friend sends back a chat screenshot. <a href="{{ '/guides/find-original-photo-from-crop-iphone/#chat-photo' | relative_url }}">Frame the photo in the screenshot</a> to look for the full shot in the iPhone photos you allow.</p>
-      <a class="compare-link" href="{{ chat_exercise }}">Try it with the dog photos <span aria-hidden="true">→</span></a>
+      <a class="compare-link" href="{{ chat_exercise }}"
+         data-entry="aitoolsportal aisotools launchsignal scoutforge"
+         data-intro="Have a cropped photo from a chat?"
+         data-prompt="Try finding the full shot with three sample images"
+         data-screen="{{ '/assets/screens/chat-three-frame.webp' | relative_url }}"
+         data-alt="A crop frame around the dog in a sample screenshot leaves the chat bubbles out."
+         data-summary="Frame just the picture to search the photos you’ve allowed. In our sample, the full shot shows the dog’s paws."
+         data-action="Try the beach photos">Try it with the dog photos <span aria-hidden="true">→</span></a>
     </div>
     <div class="stage" aria-label="PhotoSearcher on iPhone">
       <a id="watch" class="beach-demo" href="{{ '/assets/demo/find-original.mp4' | relative_url }}" aria-controls="original-demo">
@@ -106,8 +113,9 @@ description: Describe a scene, add a place or year, or find photos like one you 
     const summary = document.getElementById('example-summary');
     const links = Array.from(document.querySelectorAll('[data-example]'));
     const source = new URL(guide.href).searchParams.get('ps_from');
-    const entry = !location.hash && source && links.find(link =>
-      link.dataset.entry?.split(' ').includes(source));
+    // The chat walkthrough can also open in the preview without adding a seventh button.
+    const entry = !location.hash && source && Array.from(document.querySelectorAll('a[data-entry]'))
+      .find(link => link.dataset.entry.split(' ').includes(source));
 
     function show(link) {
       buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(links[i] === link)));
