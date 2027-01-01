@@ -200,6 +200,7 @@
   campaigns.set('visit_qr', 'ps_visit_qr_20270101');
   campaigns.set('th_size', 'ps_th_size_20270101');
   campaigns.set('th_twenty', 'ps_th_twenty_20270101');
+  campaigns.set('th_oneclip', 'ps_th_oneclip_20270102');
   // A new link to a public trio has no information about the person who copied it.
   campaigns.set('trio_en', 'ps_trio_en_20261231');
   campaigns.set('trio_ja', 'ps_trio_ja_20261231');
