@@ -1,5 +1,5 @@
 - name: Scene & year
-  summary: You remember the city and the year. Try “bridge in San Francisco 2020” and look for gold reflections on the water.
+  summary: We used Pro to search all 565 photos in our sample library. Ten fit the city and year. Can you spot the gold reflections?
   screen: bridge
   thumbnail: bridge
   alt: A grid of bridge photos filtered to San Francisco in 2020, with the full query below.

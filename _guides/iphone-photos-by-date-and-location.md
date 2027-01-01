@@ -49,7 +49,7 @@ thumbnail: bridge
 <section id="bridge" aria-labelledby="combine-the-clues">
   <div class="bridge-question">
     <h2 id="combine-the-clues">When did you take that bridge photo?</h2>
-    <p>In PhotoSearcher, we tried <strong>bridge in San Francisco 2020</strong>. Look for gold reflections next to dark rocks.</p>
+    <p>We searched all 565 sample photos with Pro for <strong>bridge in San Francisco 2020</strong>. Look for gold reflections next to dark rocks.</p>
   </div>
   <figure>
     <a class="phone" href="{{ '/assets/screens/bridge.webp' | relative_url }}" aria-label="Enlarge the ten sample search results">
@@ -63,7 +63,7 @@ thumbnail: bridge
       <p><strong>May 22 at 10:55.</strong> Look in the middle of the third row. The shot above it has the sun on the horizon. This one has lights along the bridge.</p>
       <p><a href="{{ page.appstore_link | escape }}">Try PhotoSearcher on your iPhone <span aria-hidden="true">↗</span></a></p>
     </details>
-    <p>Trying this with an older trip? Free search covers the newest 500 photos and videos you allow. <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">Compare the same search with Free and Pro</a>.</p>
+    <p>Free search covers the newest 500 photos and videos you allow. All ten results here were older, so this search needed the one-time Pro unlock. <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">Compare the same search with Free and Pro</a>.</p>
     <a href="#radius">Try the Seattle exercise ↑</a>
   </div>
 </section>
