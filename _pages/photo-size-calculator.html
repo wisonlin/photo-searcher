@@ -1,0 +1,87 @@
+---
+layout: default
+title: Photo size calculator for portrait and landscape photos
+description: Check two photos against a width and height limit in pixels. Compare one batch with separate exports, without uploading your photos.
+pixel_pair: true
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_pairfit_web_20270101&mt=8"
+share_image: /assets/teton/Teton-002.jpg
+share_alt: The Teton Range reflected in a bend in the Snake River.
+examples:
+  - name: A
+    photo: road
+    width: 3648
+    height: 5472
+  - name: B
+    photo: bend
+    width: 3504
+    height: 2336
+---
+{% assign guide = '/guides/batch-resize-iphone-photos/' | relative_url %}
+<article class="wrap fit-pair" aria-labelledby="pair-title">
+  <header>
+    <p class="eyebrow">Photo size calculator</p>
+    <h1 id="pair-title">Will both photos <em>fit?</em></h1>
+    <p>Enter the pixel limits and two photo sizes. Your numbers stay in this tab. No upload or sign-up.</p>
+  </header>
+  <div id="pair-fields" hidden>
+    <fieldset>
+      <legend>Submission limits</legend>
+      <div class="fit-row">
+        <label>Max width (px)<input id="pair-max-w" value="1600" inputmode="numeric" autocomplete="off"></label>
+        <label>Max height (px)<input id="pair-max-h" value="1200" inputmode="numeric" autocomplete="off"></label>
+      </div>
+      <div class="fit-presets">
+        <button type="button" data-box="1600,1200">1,600 × 1,200</button>
+        <button type="button" data-box="1920,1080">1,920 × 1,080</button>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Original sizes</legend>
+      {% for item in page.examples %}
+      <div class="fit-row fit-photo">
+        <strong aria-hidden="true">{{ item.name }}</strong>
+        <label><span>Photo {{ item.name }} </span>Width (px)<input id="pair-w{{ forloop.index }}" value="{{ item.width }}" inputmode="numeric" autocomplete="off"></label>
+        <label><span>Photo {{ item.name }} </span>Height (px)<input id="pair-h{{ forloop.index }}" value="{{ item.height }}" inputmode="numeric" autocomplete="off"></label>
+      </div>
+      {% endfor %}
+    </fieldset>
+    <div class="fit-hint">
+      <p>On iPhone, swipe up on a photo to see its size.</p>
+      <button type="button" id="pair-reset">Reset example</button>
+    </div>
+  </div>
+  <section class="fit-out" aria-label="Size comparison">
+    <div role="status" aria-live="polite" aria-atomic="true">
+      <h2 id="pair-result">Use 1,200 px for both</h2>
+      <p id="pair-why">A 1,600 px long edge makes the portrait 400 px too tall. At 1,200 px both photos fit.</p>
+    </div>
+    <div id="pair-details">
+      <div class="fit-shots">
+        {% for item in page.examples %}
+        <div>
+          <div class="fit-boundary" aria-hidden="true">
+            <div class="fit-frame">
+              <img src="{{ '/assets/teton/' | relative_url }}{{ item.photo }}.webp" alt="">
+            </div>
+          </div>
+          <strong>{{ item.name }} <span>{% if forloop.first %}800 × 1,200{% else %}1,200 × 800{% endif %} px</span></strong>
+        </div>
+        {% endfor %}
+      </div>
+      <p id="pair-separate">Export B separately at 1,600 px to keep a larger copy of the river.</p>
+      <div class="fit-actions" id="pair-actions">
+        <a href="{{ guide }}#export">How to export on iPhone</a>
+        <a class="get" href="{{ page.appstore_link | escape }}" aria-label="Get PhotoSearcher on the App Store">App Store <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+  <p id="pair-fallback">This example uses a 3,648 × 5,472 portrait and a 3,504 × 2,336 landscape. The limit is 1,600 × 1,200 px. Turn on JavaScript to enter your own dimensions.</p>
+  <section class="fit-notes">
+    <h2>How the sizes work</h2>
+    <p>PhotoSearcher can cap the long edge of each JPEG copy at 1,200, 1,600 or 2,400 px. The calculator picks the largest setting that fits both photos without cropping or enlarging either one. It also shows when you could keep more detail by exporting separately.</p>
+    <p>These are pixel estimates. Check the exported files for any other requirements, such as a limit in MB. <a href="{{ guide }}#order">Compare the example JPEGs</a> or <a href="{{ guide }}#pixels">check a minimum long edge for one photo</a>.</p>
+    <p>The calculator is free. In the iPhone app, search covers the latest 500 photos and videos you allow, combined by capture date. Searching older items takes a one-time purchase.</p>
+    <p class="fit-credit">Example photographs courtesy of Grand Teton National Park · A. Falgoust and M. Nall.</p>
+  </section>
+</article>
+<script defer src="{{ '/assets/teton/check.js' | relative_url }}"></script>

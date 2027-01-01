@@ -84,7 +84,7 @@ Up to **1,600 px wide × 1,200 px tall**.
   </fieldset>
 </fieldset>
 
-[Check a different photo size](#pixels)
+[Check one photo](#pixels) or [find one size for two different photos]({{ '/photo-size-calculator/' | relative_url }}).
 
 **Want to keep the larger river photo?** Export it at 1,600 px, then export the road separately at 1,200 px. Use a different prefix for each batch because numbering starts at 001 each time.
 
