@@ -28,6 +28,12 @@
           {% assign item = matches | where: "slug", slug | first %}
           {% if item %}{% include guide-link.html %}{% endif %}
         {% endfor %}
+        {% if topic.id == 'guide-share' %}
+          <a href="{{ '/photo-size-calculator/' | relative_url }}">
+            <img src="{{ '/assets/teton/road.webp' | relative_url }}" width="72" height="72" loading="lazy" alt="">
+            <span>Free photo size calculator</span><span aria-hidden="true">↗</span>
+          </a>
+        {% endif %}
       </div>
     </section>
     {% endif %}

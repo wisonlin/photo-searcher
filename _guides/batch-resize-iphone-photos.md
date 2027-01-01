@@ -84,7 +84,9 @@ Up to **1,600 px wide × 1,200 px tall**.
   </fieldset>
 </fieldset>
 
-[Check one photo](#pixels) or [find one size for two different photos]({{ '/photo-size-calculator/' | relative_url }}).
+[Check one photo](#pixels) or [compare two photos]({{ '/photo-size-calculator/' | relative_url }}).
+
+**Does the upload form say “at least 1,200 × 800”?** A portrait copy at 1,067 × 1,600 px is tall enough but 133 px too narrow. [Check both minimum dimensions]({{ '/photo-size-calculator/' | relative_url }}?rule=minimum).
 
 **Want to keep the larger river photo?** Export it at 1,600 px, then export the road separately at 1,200 px. Use a different prefix for each batch because numbering starts at 001 each time.
 

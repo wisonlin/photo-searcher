@@ -4,7 +4,7 @@
     <a href="#order">See real JPEGs ↑</a>
   </div>
   <h2 id="px-title">Will my photo fit?</h2>
-  <p>Swipe up in Photos to see the pixel dimensions. No upload needed.</p>
+  <p>Swipe up in Photos for dimensions. No upload. <a data-size-link href="{{ '/photo-size-calculator/' | relative_url }}">Compare two photos</a>.</p>
   <div id="px-controls" hidden>
     <fieldset>
       <legend>Original photo <span>· px</span></legend>
@@ -17,6 +17,7 @@
     <label class="px-mode">Size requirement
       <select id="px-rule">
         <option value="box">Maximum width and height</option>
+        <option value="min-box">Minimum width and height</option>
         <option value="max">Maximum long edge</option>
         <option value="min">Minimum long edge</option>
       </select>
@@ -24,6 +25,10 @@
     <div class="px-pair" id="px-box">
       <label>Max width (px)<input id="px-max-w" type="text" inputmode="numeric" autocomplete="off" value="1600"></label>
       <label>Max height (px)<input id="px-max-h" type="text" inputmode="numeric" autocomplete="off" value="1200"></label>
+    </div>
+    <div class="px-pair" id="px-min-box" hidden>
+      <label>Min width (px)<input id="px-min-w" type="text" inputmode="numeric" autocomplete="off" value="1200"></label>
+      <label>Min height (px)<input id="px-min-h" type="text" inputmode="numeric" autocomplete="off" value="800"></label>
     </div>
     <label id="px-limit" hidden>Long edge (px)<input id="px-long" type="text" inputmode="numeric" autocomplete="off" value="1200"></label>
     <div class="px-answer" role="status" aria-live="polite" aria-atomic="true">
@@ -46,4 +51,4 @@
   </div>
   <p id="px-fallback">For a 1,600 × 1,200 px limit, check both sides. A 1,600 px portrait can be too tall. A 1,200 px long edge fits either way. If a form says <strong>at least</strong> 1,200 px, avoid shrinking below that size. <a href="#order">Compare two examples</a>.</p>
 </section>
-<script defer src="{{ '/assets/teton/check.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/teton/check.js' | relative_url }}?v=2"></script>

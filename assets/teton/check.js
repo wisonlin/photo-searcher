@@ -10,6 +10,17 @@
     return { x: Math.max(1, Math.round(w * scale)), y: Math.max(1, Math.round(h * scale)) };
   }
 
+  // Keep the kind of limit when switching tools, never put personal dimensions in a URL.
+  const startMinimum = new URLSearchParams(location.search).get('rule') === 'minimum';
+  function linkTools(minimum) {
+    const link = document.querySelector('a[data-size-link]');
+    if (!link) return;
+    const url = new URL(link.href);
+    if (minimum) url.searchParams.set('rule', 'minimum');
+    else url.searchParams.delete('rule');
+    link.href = url.href;
+  }
+
   // A club can ask that an image actually touch one edge of its projection box.
   // Test the app presets as exported, including pixel rounding, before suggesting a custom size.
   function edgeAdvice({x, y}, maxW, maxH, copies) {
@@ -37,14 +48,19 @@
     return valid ? n : 0;
   }
 
+  function shortfall({x, y}, width, height) {
+    const missing = [];
+    if (x < width) missing.push(fmt(width - x) + ' px too narrow');
+    if (y < height) missing.push(fmt(height - y) + ' px too short');
+    return missing.join(' and ');
+  }
+
   // A listing can require both sides to meet a minimum, even in portrait orientation.
   function minimumAdvice(originals, options, width, height) {
     const fits = p => p.x >= width && p.y >= height;
-    const gaps = originals.map(({x, y}, i) => {
-      const missing = [];
-      if (x < width) missing.push(fmt(width - x) + ' px too narrow');
-      if (y < height) missing.push(fmt(height - y) + ' px too short');
-      return missing.length ? (i ? 'B' : 'A') + ' is ' + missing.join(' and ') + '.' : '';
+    const gaps = originals.map((p, i) => {
+      const gap = shortfall(p, width, height);
+      return gap ? (i ? 'B' : 'A') + ' is ' + gap + '.' : '';
     }).filter(Boolean);
     if (gaps.length) {
       return {
@@ -96,6 +112,7 @@
     function applyMode(value) {
       saved[mode] = [inputs[0].value, inputs[1].value];
       mode = value;
+      linkTools(mode === 'minimum');
       const prefix = mode === 'minimum' ? 'Min' : 'Max';
       part('width').textContent = prefix + ' width (px)';
       part('height').textContent = prefix + ' height (px)';
@@ -216,7 +233,7 @@
     }
 
     if (rule) {
-      rule.value = new URLSearchParams(location.search).get('rule') === 'minimum' ? 'minimum' : 'maximum';
+      rule.value = startMinimum ? 'minimum' : 'maximum';
       applyMode(rule.value);
       rule.addEventListener('change', () => {
         applyMode(rule.value);
@@ -244,16 +261,24 @@
   const controls = byId('controls');
   if (!controls) return;
   const rule = byId('rule');
-  const fields = ['w', 'h', 'max-w', 'max-h', 'long'].map(byId);
-  const [width, height] = fields;
+  const width = byId('w'), height = byId('h');
+  const minimumBox = byId('min-box');
+  if (startMinimum && minimumBox) rule.value = 'min-box';
 
   function update() {
-    const box = rule.value === 'box';
-    const minimum = rule.value === 'min';
-    byId('box').hidden = !box;
+    const lower = rule.value === 'min-box';
+    const box = rule.value === 'box' || lower;
+    const minimum = rule.value === 'min' || lower;
+    byId('box').hidden = rule.value !== 'box';
+    if (minimumBox) minimumBox.hidden = !lower;
     byId('limit').hidden = box;
-    const [w, h, maxW, maxH, edge] = fields.map(pixels);
-    const valid = w && h && (box ? maxW && maxH : edge);
+    linkTools(lower);
+    const [w, h] = [pixels(width), pixels(height)];
+    const prefix = lower ? 'min-' : 'max-';
+    const limitW = box && pixels(byId(prefix + 'w'));
+    const limitH = box && pixels(byId(prefix + 'h'));
+    const edge = !box && pixels(byId('long'));
+    const valid = w && h && (box ? limitW && limitH : edge);
     const result = byId('result');
     const detail = byId('detail');
     const rows = controls.querySelector('tbody');
@@ -268,8 +293,11 @@
     }
 
     const original = Math.max(w, h);
-    const fits = (x, y) => box ? x <= maxW && y <= maxH :
-      minimum ? Math.max(x, y) >= edge : Math.max(x, y) <= edge;
+    function fits(x, y) {
+      if (lower) return x >= limitW && y >= limitH;
+      if (box) return x <= limitW && y <= limitH;
+      return minimum ? Math.max(x, y) >= edge : Math.max(x, y) <= edge;
+    }
     const choices = limits.map(limit => {
       const { x, y } = resize(w, h, limit);
       const ok = fits(x, y);
@@ -285,13 +313,19 @@
 
     const good = choices.filter(c => c.ok);
     if (!good.length) {
-      if (minimum) {
+      if (lower) {
+        const gap = shortfall({x: w, y: h}, limitW, limitH);
+        result.textContent = gap ? 'This photo is too small' : 'Keep the original size';
+        detail.textContent = gap ? 'The original is ' + gap + '. Choose a larger photo.'
+          : 'The original meets both minimums. Even the 2,400 px copy would be ' +
+            shortfall(choices[choices.length - 1], limitW, limitH) + '.';
+      } else if (minimum) {
         result.textContent = original < edge ? 'This photo is too small' : 'Keep the original size';
         detail.textContent = original < edge
           ? 'The long edge is ' + fmt(original) + ' px. Choose a photo at least ' + fmt(edge) + ' px on its longer side.'
           : 'Your photo meets the minimum. The largest Batch Export setting is 2,400 px, which is below it.';
       } else {
-        const max = box ? Math.floor(Math.min(maxW * original / w, maxH * original / h)) : edge;
+        const max = box ? Math.floor(Math.min(limitW * original / w, limitH * original / h)) : edge;
         result.textContent = 'No preset fits';
         detail.textContent = 'Use a custom resize tool and set the long edge to ' + fmt(max) + ' px or less.';
       }
@@ -312,8 +346,8 @@
     } else {
       result.textContent = 'Choose ' + fmt(pick.limit) + ' px';
       detail.textContent = size(pick.x, pick.y) + (minimum
-        ? ' is the smallest preset result that meets the minimum.'
-        : ' is the largest preset result that fits.');
+        ? ' is the smallest preset that fits.'
+        : ' is the largest preset that fits.');
     }
   }
 
