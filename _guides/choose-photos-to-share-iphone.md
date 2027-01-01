@@ -2,11 +2,11 @@
 layout: walkthrough
 guide: 0.8
 title: How to choose photos to share without deleting any
-description: Choose three travel photos with Smart Picks or select 20 by hand on iPhone. Swap one photo, keep the other 19 in order and check the count before sharing.
+description: Choose between similar iPhone photos for a travel photo book. Try three shots, swap one in Smart Picks or select 20 by hand. Keep every original.
 pick_tasks:
   - [share-two, Share 2 of 3, Check the count]
   - [choose-day, Pick 3 of 9, Try travel photos]
-  - [compare-shots, Similar shots, Compare a stack]
+  - [photo-book, Photo book, Compare 3 shots]
   - [more-than-nine, Picked 20?, Swap one photo]
 shortlist:
   - [coast/cafe-15, café at sunset]
@@ -142,9 +142,21 @@ Searching one month at a time? Add each pick to the **PhotoSearcher** album befo
 
 In PhotoSearcher, open a photo and tap the **calendar** next to the date to review other shots from that day. Or touch and hold a photo in the grid, then tap others to select them. With at least two photos, tap the wand for **Smart Picks**.
 
-## Which shot should I keep? {#compare-shots}
+## Which photo belongs in the book? {#photo-book}
 
-**Separate photos.** Smart Picks suggests up to nine photos. See a number on a stack? Tap the picture to compare shots, then tap **Use This Photo** on your favorite. Clearing its checkmark leaves the whole group out of the selection. In [our example]({{ '/assets/screens/compare-dog.webp' | relative_url }}), we replaced the puppy portrait with the dog carrying the ball. Both originals stayed in Photos.
+{% include chapter-store.html %}
+
+The cliffs show where you went. Which shot of the dog would you put on the facing page?
+
+{% include photo-book.html %}
+
+We picked **Fetch**. The wet ears and tennis ball tell us what happened just before the photo. Try the same trick with your trip. Pick a view, then look for one thing you did there.
+
+### Compare similar shots on iPhone {#compare-shots}
+
+In **PhotoSearcher**, tap the wand in **Library** and choose a day. Smart Picks suggests up to nine photos. When similar shots appear in a numbered stack, tap the picture to [compare them]({{ '/assets/screens/compare-dog.webp' | relative_url }}), then tap **Use This Photo**. You can [change the selection]({{ '/assets/screens/swap-dog.webp' | relative_url }}) and keep every original in Apple Photos.
+
+[Try Smart Picks on iPhone ↗]({{ page.appstore_link }}). Search the newest 500 photos and videos you allow for free, counted together by capture date. Older items need a one-time purchase. Smart Picks uses photos only.
 
 **One iPhone burst.** If Apple Photos shows **Burst** with a count, tap that count [in Apple Photos](https://support.apple.com/en-euro/guide/iphone/ipha42c55cd0/27/ios/27) to see the whole sequence. PhotoSearcher may only see a representative shot and the frames you’ve picked.
 

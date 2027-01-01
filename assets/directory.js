@@ -191,7 +191,8 @@
   // The Japanese listing has a separate direct App Store button.
   campaigns.set('senden_help', 'ps_senden_help_20261230');
   campaigns.set('helpmarq', 'ps_helpmarq_20261230');
-  // External sources replace this sample link's default tag on the home page.
+  // Keep a recognized external source in preference to these links between guides.
+  campaigns.set('similar_book', 'ps_similar_book_20270102');
   campaigns.set('home_chat', 'ps_home_chat_20261231');
   campaigns.set('home_picks', 'ps_home_picks_20261231');
   campaigns.set('home_video', 'ps_home_video_20270101');

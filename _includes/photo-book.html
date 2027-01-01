@@ -1,0 +1,16 @@
+<fieldset class="book-pick">
+  <legend>Right page · choose a shot</legend>
+  <input type="radio" name="book-shot" id="book-portrait" checked>
+  <label for="book-portrait">Portrait</label>
+  <input type="radio" name="book-shot" id="book-fetch">
+  <label for="book-fetch">Fetch</label>
+  <input type="radio" name="book-shot" id="book-splash">
+  <label for="book-splash">Splash</label>
+  <div class="book-pages">
+    <img src="{{ '/assets/demo/coast/beach-01.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Left page, a trail above the ocean cliffs">
+    <img class="portrait" src="{{ '/assets/demo/shore/beach-00.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Right page, a close-up of the dog in a red bandana">
+    <img class="fetch" src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Right page, the dog returning with a yellow tennis ball">
+    <img class="splash" src="{{ '/assets/demo/shore/beach-13.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="Right page, the dog splashing through the waves">
+  </div>
+  <small>Web exercise with AI-generated samples. PhotoSearcher helps you select photos. You make the book separately.</small>
+</fieldset>

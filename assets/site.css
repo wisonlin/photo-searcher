@@ -432,6 +432,18 @@ html:lang(ja) .get{white-space:nowrap}
  .pick-tasks a{font-size:16px;padding:10px}
  .pick-tasks span{font-size:13px}
 }
+#photo-book,#compare-shots{scroll-margin-top:18px}
+.book-pick{border:0;padding:0;min-width:0;margin:18px 0;display:flex;flex-wrap:wrap;gap:8px}
+.book-pick legend,.book-pick small{padding:0;color:var(--muted);font-size:15px;line-height:1.4}
+.book-pick legend{margin-bottom:8px}
+.book-pick input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+.book-pick label{display:grid;place-items:center;flex:1 1 auto;min-height:44px;padding:6px 9px;font-size:16px;cursor:pointer;border:1px solid var(--line);border-radius:12px;background:white}
+.book-pick input:focus-visible+label{outline:3px solid var(--rust);outline-offset:2px}
+.book-pick input:checked+label{color:white;background:var(--ink);border-color:var(--ink);font-weight:600}
+.book-pages{display:grid;grid-template-columns:1fr 1fr;width:100%;margin:6px 0;padding:5% 3%;gap:6%;background:linear-gradient(90deg,#fff 42%,#f1ede5 49%,#d0c8ba 50%,#f9f6ef 52%,white 58%);border:1px solid #dfdacd;border-radius:4px;box-shadow:0 4px 7px #31290d14}
+.book-pages img{display:block;width:100%;height:auto}
+.book-pages img+img{display:none}
+#book-portrait:checked~.book-pages .portrait,#book-fetch:checked~.book-pages .fetch,#book-splash:checked~.book-pages .splash{display:block}
 .shortlist{max-width:392px;margin:20px 0;border-block:1px solid var(--line);padding:14px 0;font-size:15px;line-height:1.4}
 .shortlist-heading,.shortlist-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .shortlist-heading{flex-wrap:wrap;gap:4px 12px}
