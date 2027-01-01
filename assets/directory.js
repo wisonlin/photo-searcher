@@ -200,9 +200,4 @@
     link.href = url.href;
   }
   document.querySelectorAll('a[href]').forEach(applySource);
-  const guide = document.getElementById('example-guide');
-  if (guide) {
-    document.querySelectorAll('[data-example]').forEach(link =>
-      link.addEventListener('click', () => applySource(guide)));
-  }
 })();

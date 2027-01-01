@@ -16,6 +16,7 @@ description: Describe a scene, add a place or year, or find photos like one you 
       {% for example in site.data.examples %}
         {% assign screen = '/assets/screens/' | append: example.screen | append: '.webp' %}
         <a class="choice" data-example href="{{ example.guide | relative_url }}"
+           {% if example.source %}data-entry="{{ example.source | escape }}" data-intro="{{ example.intro | escape }}" data-prompt="{{ example.prompt | escape }}"{% endif %}
            data-screen="{{ example.screen_path | default: screen | relative_url }}"
            data-alt="{{ example.alt | escape }}" data-summary="{{ example.summary | escape }}" data-action="{{ example.action | escape }}">
           <img src="{{ '/assets/photos/' | append: example.thumbnail | append: '.webp' | relative_url }}" alt="" width="36" height="36">
@@ -97,32 +98,51 @@ description: Describe a scene, add a place or year, or find photos like one you 
     });
   }
 
-  // Plain links still reach each walkthrough when scripting is off.
-  const preview = document.getElementById('example');
-  const guide = document.getElementById('example-guide');
-  const summary = document.getElementById('example-summary');
-  const examples = Array.from(document.querySelectorAll('[data-example]'), (link, index) => {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = link.className;
-    button.setAttribute('data-example', '');
-    button.setAttribute('aria-pressed', String(index === 0));
-    button.setAttribute('aria-controls', 'example-description example');
-    button.append(...link.childNodes);
-    button.addEventListener('click', () => {
-      examples.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  // The deferred directory script tags the original links before DOMContentLoaded.
+  // With scripts off, each plain link still opens its walkthrough.
+  document.addEventListener('DOMContentLoaded', () => {
+    const preview = document.getElementById('example');
+    const guide = document.getElementById('example-guide');
+    const summary = document.getElementById('example-summary');
+    const links = Array.from(document.querySelectorAll('[data-example]'));
+    const source = new URL(guide.href).searchParams.get('ps_from');
+    const entry = !location.hash && source && links.find(link => link.dataset.entry === source);
+
+    function show(link) {
+      buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(links[i] === link)));
       preview.alt = link.dataset.alt;
       preview.src = link.dataset.screen;
       summary.textContent = link.dataset.summary;
       guide.href = link.href;
       guide.textContent = link.dataset.action;
-      // Show the new action without scrolling the selected button off screen.
-      const bottom = guide.getBoundingClientRect().bottom;
-      if (bottom > innerHeight && bottom - button.getBoundingClientRect().top + 16 <= innerHeight) {
-        guide.scrollIntoView({block: 'nearest', inline: 'nearest'});
-      }
+    }
+
+    const buttons = links.map((link, index) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = link.className;
+      button.setAttribute('data-example', '');
+      button.setAttribute('aria-pressed', String(index === 0));
+      button.setAttribute('aria-controls', 'example-description example');
+      button.append(...link.childNodes);
+      button.addEventListener('click', () => {
+        show(link);
+        // Keep the selected button in view as the action becomes visible.
+        const bottom = guide.getBoundingClientRect().bottom;
+        if (bottom > innerHeight && bottom - button.getBoundingClientRect().top + 16 <= innerHeight) {
+          guide.scrollIntoView({block: 'nearest', inline: 'nearest'});
+        }
+      });
+      link.replaceWith(button);
+      return button;
     });
-    link.replaceWith(button);
-    return button;
+
+    if (entry) {
+      const prompt = document.createElement('a');
+      prompt.href = entry.href;
+      prompt.textContent = entry.dataset.prompt;
+      document.querySelector('.explore .lead').replaceChildren(entry.dataset.intro + ' ', prompt, '.');
+      show(entry);
+    }
   });
 </script>

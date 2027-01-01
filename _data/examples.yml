@@ -34,6 +34,9 @@
   guide: /guides/find-photos-taken-minutes-apart-iphone/?ps_from=home_midnight
   action: Find the lighthouse at 11:59 p.m.
 - name: Pick photos
+  source: iapp4me
+  intro: Found your trip photos? Choose a few to share and keep every original.
+  prompt: Pick three from nine beach shots
   summary: One beach day, 16 photos. Smart Picks suggested nine. We kept the flowers, the coffee and the dog. Which three would you send?
   screen: picks-en-three
   thumbnail: sunset
