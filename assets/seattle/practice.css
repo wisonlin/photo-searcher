@@ -123,10 +123,12 @@
 #bridge summary {min-height: 44px; padding: 9px 0; cursor: pointer; font-weight: 650; color: var(--rust)}
 #bridge summary:focus-visible {outline: 3px solid var(--rust); outline-offset: 2px}
 #bridge details p {margin-top: 2px}
+#bridge .bridge-store a {display: block; width: fit-content}
 #bridge .bridge-answer > p, #bridge .bridge-answer > a {font-size: 16px}
 #bridge .bridge-answer > a {display: inline-block; color: var(--rust); padding: 10px 0}
 @media (max-width: 760px) {
   #bridge {grid-template-columns: 100%; scroll-margin-top: 14px; gap: 10px}
+  #bridge:target .bridge-store {display: none}
   #bridge h2 {font-size: 24px}
   #bridge .bridge-question p {margin-top: 7px; line-height: 1.4}
   #bridge figure {grid-area: auto}

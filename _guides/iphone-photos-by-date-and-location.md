@@ -50,6 +50,7 @@ share_alt: The red and yellow Ferris wheel that stays in the Seattle results whe
 share_card: summary
 ---
 <section id="bridge" aria-labelledby="combine-the-clues">
+  {% include chapter-store.html %}
   <div class="bridge-question">
     <h2 id="combine-the-clues">When did you take that bridge photo?</h2>
     <p>We searched all 565 sample photos with Pro for <strong>bridge in San Francisco 2020</strong>. Look for gold reflections next to dark rocks.</p>
@@ -64,24 +65,28 @@ share_card: summary
     <details>
       <summary>Show the date</summary>
       <p><strong>May 22 at 10:55.</strong> Look in the middle of the third row. The shot above it has the sun on the horizon. This one has lights along the bridge.</p>
-      <p><a href="{{ page.appstore_link | escape }}">Try PhotoSearcher on your iPhone <span aria-hidden="true">↗</span></a></p>
     </details>
     <p>Free search covers the newest 500 photos and videos you allow. All ten results here were older, so this search needed the one-time Pro unlock. <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">Compare the same search with Free and Pro</a>.</p>
+    <div class="bridge-store">
+      <a href="{{ page.appstore_link | escape }}"><img src="{{ '/assets/appstore.png' | relative_url }}" width="158" height="54" alt="Download PhotoSearcher on the App Store"></a>
+    </div>
     <a href="#radius">Try the Seattle exercise ↑</a>
   </div>
 </section>
 
 ## Try a scene, city and year on your iPhone
 
-1. In PhotoSearcher, type a subject, a city and a year in one search. For our example, enter **bridge in San Francisco 2020**.
-2. Check the heading for **Bridge**, **Near San Francisco**, and **2020**. The app narrows the list by capture date and location, then ranks the pictures by how closely they match the scene.
-3. Tap a result to check its date. Use the sort menu to see the newest or oldest shots first.
+1. Pick a recent photo that shows a date and a map when you swipe up in Apple Photos. Make sure PhotoSearcher can see it.
+2. In PhotoSearcher, type what’s in your picture, the city where you took it and the year. For the example above, we typed **bridge in San Francisco 2020**.
+3. Check the heading for the city and year. The app uses the date and location to narrow the list, then ranks the pictures by how closely they match the scene. Tap a result to check its date.
 
 Try the same pattern with something you shot recently, like **coffee in New York yesterday**. You can also start with **Last weekend** or one of the cities above the keyboard.
 
 Did the party go past midnight? The next morning, try **fireworks last 2 days**. [See what “last night” leaves out]({{ '/guides/find-photos-taken-minutes-apart-iphone/#last-night' | relative_url }}).
 
 If you’ve found one picture from the trip, tap the **calendar** beside its date. Choose **± 30 min** to [see what you took just before or after it]({{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}).
+
+Ready to send a few photos home? [Choose three from our weekend away]({{ '/guides/choose-photos-to-share-iphone/#choose-day' | relative_url }}) and swap one without deleting any originals.
 
 ## When a picture is missing
 
