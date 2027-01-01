@@ -139,6 +139,10 @@ If you remember the month, enter it with the year, choose **Videos**, then tap t
 
 If you remember the thumbnail, you can also describe it in the search box. [See the 12-second coffee example]({{ '/guides/find-video-by-cover-iphone/#coffee' | relative_url }}).
 
+## What should I type if I only remember the scene? {#description}
+
+Start with an object, then add a detail you can see. If **coffee** shows a barista, try **iced coffee** or **coffee by the water**. [Compare all three searches on the same six photos]({{ '/guides/search-camera-roll-with-ai/' | relative_url }}).
+
 ## Can I search for words printed in a picture?
 
 PhotoSearcher matches visual content. It can’t look up the exact text in a picture. Try describing the scene in your language and tap the globe to choose how to interpret the search.

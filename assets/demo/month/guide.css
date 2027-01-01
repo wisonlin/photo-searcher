@@ -33,7 +33,7 @@
 .month-guide li::marker{color:var(--rust);font-weight:600}
 .month-guide section>p{color:var(--muted)}
 .month-guide [data-samples]{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:20px 0}
-.month-guide:lang(fr) [data-samples]{grid-template-columns:repeat(3,1fr)}
+.month-guide:is(:lang(fr),.description-guide) [data-samples]{grid-template-columns:repeat(3,1fr)}
 .month-guide [data-samples] img{width:100%;height:auto;display:block;border-radius:7px}
 .month-practice .sample-save p,.month-practice .save-individually{font-size:16px;margin-top:8px}
 @media(min-width:761px) and (max-width:970px){
@@ -58,11 +58,11 @@
 .query-target{display:flex;justify-content:space-between;align-items:center;gap:10px;max-width:510px}
 .query-target img{width:22%;height:auto;border-radius:18%;transform:rotate(3deg);box-shadow:0 4px 14px #1427241a}
 @media(max-width:760px){
- .month-guide:lang(fr) .month-demo input:checked+label+p+figure{order:1}
- .month-guide:lang(fr) .month-demo input:checked+label+.month-note{order:2}
- .month-guide:lang(fr) .month-demo label{padding-inline:9px;font-size:14px}
- .month-guide:lang(fr) legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
- .month-guide:lang(fr) .month-demo h2{margin:0 0 12px}
+ .month-guide:is(:lang(fr),.description-guide) .month-demo input:checked+label+p+figure{order:1}
+ .month-guide:is(:lang(fr),.description-guide) .month-demo input:checked+label+.month-note{order:2}
+ .month-guide:is(:lang(fr),.description-guide) .month-demo label{padding-inline:9px;font-size:14px}
+ .month-guide:is(:lang(fr),.description-guide) legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .month-guide:is(:lang(fr),.description-guide) .month-demo h2{margin:0 0 12px}
 }
 .month-album{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(262px,1fr);column-gap:7%;margin-top:58px;padding-top:40px;border-top:1px solid var(--line)}
 .month-album .eyebrow{margin-top:0}
@@ -93,3 +93,7 @@
 @media(max-width:390px){
  .month-revisit .month-demo label{font-size:14px;padding-inline:7px}
 }
+.description-guide h3{margin:24px 0 6px;letter-spacing:-.02em;font-size:21px}
+.description-guide .flower-test{grid-column:1/-1;margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}
+.flower-test p,.flower-test details{max-width:64ch}
+.flower-test summary{min-height:44px;font-weight:600;cursor:pointer;color:var(--rust);padding-block:10px}

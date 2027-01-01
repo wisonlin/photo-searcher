@@ -1,0 +1,87 @@
+---
+layout: default
+guide: 3
+title: How to search iPhone photos by description
+description: "Remember the scene but not the date? See what happens when you change “coffee” to “iced coffee” or “coffee by the water” in the same six photos. Try them on your iPhone."
+thumbnail: coffee
+query_practice: true
+share_image: /assets/demo/seattle/sample-coffee.jpg
+share_alt: A hand holding an iced coffee at the beach
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_visual_web_20261227&mt=8"
+searches:
+  - key: coffee
+    query: coffee
+    result: The barista comes first.
+    detail: The drink is second. What else do you remember about it?
+    alt: In the six results for coffee, the barista is first and the beach photo is second.
+  - key: ice
+    query: iced coffee
+    result: The cup gets its own close-up.
+    detail: One extra word puts the beach photo first. The other five are still there under More results.
+    alt: Iced coffee shows the beach photo on its own above five more results.
+  - key: water
+    query: coffee by the water
+    result: Same cup, different clue.
+    detail: The waves help describe the scene. The cup is first in Results to check, alongside other possibilities.
+    alt: Coffee by the water lists the cup, café counter and barista in the first row of Results to check.
+samples:
+  - [wheel, Ferris wheel]
+  - [coffee, Iced coffee by the waves]
+  - [barista, Barista at work]
+  - [flowers, Pink tulips on a café counter]
+  - [sunflowers, Bucket of sunflowers]
+  - [pastries, Pastries]
+---
+<article class="month-guide wrap description-guide">
+  <header>
+    <p class="eyebrow">iPhone · Search by description</p>
+    <div class="query-target">
+      <h1>Find the <em>iced coffee.</em></h1>
+      <img src="{{ page.share_image | relative_url }}" alt="{{ page.share_alt | escape }}" width="108" height="108">
+    </div>
+    <p class="lead">You remember a cold drink by the waves. What would you type to find that photo in your own camera roll?</p>
+  </header>
+  {% include query-comparison.html folder="description" title="Which words put the cup first?" legend="Pick a phrase to see the result from the same six photos." caption="PhotoSearcher 2.8.13 · iPhone simulator" jump="Try the six photos on your iPhone ↓" %}
+  <div class="month-actions">{% include download.html %}</div>
+
+  <section class="month-method">
+    <h2 id="how-can-i-narrow-down-thousands-of-iphone-photos">How can I narrow down thousands of iPhone photos?</h2>
+    <p>In PhotoSearcher, tap the search field and describe something visible in the photo. The app searches the photos and video covers you’ve given it access to on your device. Check that the ones you want are indexed.</p>
+    <h3 id="start-with-what-you-can-see">Start with what you can see</h3>
+    <p>Try the object first, then its color, shape or surroundings. With a lot of travel photos, add a <a href="{{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}">place or time</a> like <strong>coffee in New York</strong> or <strong>coffee last weekend</strong>. A place filter needs location data. If the photo has no map pin, try describing the background instead.</p>
+    <h3 id="if-a-word-has-two-meanings">If a word has two meanings</h3>
+    <p>“Orange” could be a color or a city. If you see both options, switch between <strong>Image matches</strong> and <strong>Near Orange</strong> to check which makes more sense.</p>
+    <h3 id="find-more-shots-like-one-you-have">Find more shots like one you have</h3>
+    <p>Open a photo and tap <strong>More Like This</strong> to look for another angle. If you have a screenshot, <a href="{{ '/guides/find-original-photo-from-crop-iphone/' | relative_url }}">use part of it as a reference</a>.</p>
+  </section>
+
+  <section class="month-practice" id="practice" data-exercise>
+    <h2>Try it on your iPhone</h2>
+    <p>These six AI-generated pictures have example dates and locations. This page shows recorded searches and has no access to your library.</p>
+    <div data-samples>
+      {% for sample in page.samples %}
+      <img src="{{ '/assets/demo/seattle/sample-' | append: sample[0] | append: '.jpg' | relative_url }}" width="306" height="306" alt="{{ sample[1] }}" loading="lazy">
+      {% endfor %}
+    </div>
+    {% include save-samples.html count=6 %}
+    <ol>
+      <li>Save the six pictures in Photos. When you first open PhotoSearcher, you can give it access to just these six.</li>
+      <li>Already using limited access? In PhotoSearcher 2.8.13, open <strong>Settings → Manage Selected Photos</strong> to add the pictures. If you’re on 2.8.12, use <a href="{{ '/support/#picker' | relative_url }}">iPhone Settings</a>.</li>
+      <li>Once indexing finishes, search for <strong>coffee</strong>, then <strong>iced coffee</strong>. Your results can change with the other pictures in your library.</li>
+    </ol>
+    <p>You can search your newest 500 authorized photos and videos free, ordered by capture date. A one-time purchase includes older items.</p>
+    {% include download.html %}
+  </section>
+
+  <section class="flower-test" id="flowers">
+    <h2>Now find the pink tulips</h2>
+    <p>Try <strong>flowers</strong> first. Can you put the tulips ahead of the sunflowers without typing “tulips”?</p>
+    <details>
+      <summary>See what worked in our six photos</summary>
+      <p><a href="{{ '/assets/demo/description/flowers.webp' | relative_url }}">flowers</a> and <a href="{{ '/assets/demo/description/yellow.webp' | relative_url }}">yellow flowers</a> both put the sunflowers first. The color describes the bouquet we’re trying to skip.</p>
+      <p><a href="{{ '/assets/demo/description/pink.webp' | relative_url }}">pink flowers</a> moved the tulips to first place. <a href="{{ '/assets/demo/description/counter.webp' | relative_url }}">flowers on a counter</a> showed them above the other five. Tap any phrase here to see the full result.</p>
+      <p>You can also <a href="{{ '/guides/recherche-photo-iphone/' | relative_url }}" hreflang="fr">try the same pictures in French</a>.</p>
+    </details>
+  </section>
+</article>
+{% include guides.html %}

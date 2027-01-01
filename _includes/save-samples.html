@@ -23,7 +23,7 @@
 </div>
 <p class="save-individually">En Safari también puedes guardar cada imagen por separado si la mantienes pulsada.</p>
 {% else %}
-<div class="sample-save" hidden>
+<div class="sample-save" hidden data-error="The share sheet couldn’t open. In Safari, touch and hold each photo to save it separately.">
   <button type="button" aria-describedby="{{ include.hint | default: 'sample-save-hint' }}">{% if include.button %}{{ include.button | escape }}{% else %}Open {{ include.count }} photos in the share sheet{% endif %}</button>
   <p id="{{ include.hint | default: 'sample-save-hint' }}" role="status">Choose <strong>Save {{ include.count }} Images</strong> on your iPhone.</p>
 </div>
