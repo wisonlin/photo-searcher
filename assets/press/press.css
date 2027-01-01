@@ -35,9 +35,17 @@
   .press .tasks{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px;margin-top:20px}
   .press .notes,.press .dog{grid-template-columns:1fr;gap:30px}
 }
+/* On a phone the full portrait screenshot can fill the entire viewport. */
+@media(max-width:760px){
+  .press>.tasks{grid-template-columns:1fr;max-width:480px;margin-inline:auto}
+  .press>.tasks .task h2{margin-top:0}
+  .press>.tasks .task img{order:1;width:min(100%,310px);margin:16px auto 0}
+  .press>.tasks .task-links{display:flex;flex-wrap:wrap;gap:0 16px;justify-content:space-between;margin-top:8px}
+  .press>.tasks .task-links a{padding-block:11px;min-height:44px}
+}
 @media(max-width:590px){
   .press{padding:16px 0 32px}
-  .press .tasks{grid-template-columns:1fr;gap:36px;margin:28px 0 36px}
+  .press .tasks{grid-template-columns:1fr;gap:36px;margin-block:28px 36px}
   .press .task img{width:min(100%,310px);align-self:center}
   .press .task h2{font-size:28px}
   .press dl{grid-template-columns:1fr;gap:7px}

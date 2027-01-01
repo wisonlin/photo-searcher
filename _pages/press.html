@@ -46,7 +46,7 @@ examples:
     alt: A snowy bison photo beside a similar video with an eight-second duration badge.
     step: Search for “bison in snow”. Look for the eight-second badge or filter by Videos. Search uses the cover image. Play the clip to see what happens next.
     path: "#bison-samples"
-    action: Get the photos and clips
+    action: Get all six samples
   - asset: 04-city
     key: place
     label: Place
@@ -77,7 +77,7 @@ examples:
     {% for item in page.examples %}
       {% assign shot = '/assets/press/' | append: item.asset | relative_url %}
       <section class="task" id="{{ item.key }}" aria-labelledby="task-{{ forloop.index }}">
-        {% if item.key == 'picks' %}{% include chapter-store.html %}{% endif %}
+        {% include chapter-store.html %}
         <img src="{{ shot }}.webp" alt="{{ item.alt | escape }}" width="576" height="1248">
         <h2 id="task-{{ forloop.index }}">{{ item.task }}</h2>
         <p>{{ item.step }}</p>
