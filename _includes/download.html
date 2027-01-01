@@ -1,19 +1,19 @@
 <div class="download">
   {% if page.lang == 'fr' %}
   <a class="get" href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
-  <p>500 photos et vidéos récentes gratuites.<br>Achat unique pour le reste.</p>
+  <p>Recherche gratuite parmi les 500 photos et vidéos autorisées les plus récentes.<br>Achat unique pour les plus anciennes.</p>
   {% elsif page.lang == 'es' %}
   <a class="get" href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
-  <p>Tus 500 fotos y vídeos más recientes, gratis.<br>Un solo pago para el resto.</p>
+  <p>Busca gratis entre las 500 fotos y vídeos más recientes a los que des acceso.<br>Un solo pago para los anteriores.</p>
   {% elsif page.lang == 'ja' %}
   <a class="get" href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
-  <p>写真と動画を合わせて<br>最新500件まで無料。<br>それ以前は買い切りです。</p>
+  <p>アクセスを許可した写真と動画のうち、最新500件まで無料で検索できます。<br>それ以前の分は買い切りです。</p>
   {% else %}
   <a href="{{ page.appstore_link | default: site.appstore_link | escape }}"><img src="{{ '/assets/appstore.png' | relative_url }}" width="158" height="54" alt="Download PhotoSearcher on the App Store"></a>
   {% if include.cafe %}
-  <p class="place-el" lang="el">Δωρεάν για τα 500 πιο πρόσφατα στοιχεία (φωτογραφίες και βίντεο). Εφάπαξ αγορά για τα παλαιότερα.</p>
+  <p class="place-el" lang="el">Δωρεάν αναζήτηση στα 500 πιο πρόσφατα στοιχεία (φωτογραφίες και βίντεο) στα οποία επιτρέπετε την πρόσβαση. Εφάπαξ αγορά για τα παλαιότερα.</p>
   {% endif %}
-  <p{% if include.cafe %} class="place-en"{% endif %}>Latest 500 photos and videos free.<br>Full library · $1.99 once&nbsp;(US).{% if include.scan %}<span class="scan-hint">Scan with your iPhone <span aria-hidden="true">→</span></span>{% endif %}</p>
+  <p{% if include.cafe %} class="place-en"{% endif %}>Free for the newest 500 photos and videos you allow.<br>Older items · $1.99 once&nbsp;(US).{% if include.scan %}<span class="scan-hint">Scan with your iPhone <span aria-hidden="true">→</span></span>{% endif %}</p>
   {% if include.scan %}
   <img class="store-code" src="{{ '/assets/home-app-store.svg' | relative_url }}" width="98" height="98" loading="lazy" alt="QR code for PhotoSearcher on the App Store">
   {% endif %}
