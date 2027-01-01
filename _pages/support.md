@@ -8,6 +8,13 @@ description: Get help with PhotoSearcher indexing, iCloud Photos, missing locati
 
 For help, email [{{ site.email_address }}](mailto:{{ site.email_address }}). Include your iOS version, PhotoSearcher version and the steps that led to the issue. You don’t need to send personal photos, private searches or exact addresses.
 
+## Can I search while my photos are still indexing?
+{: #first-search }
+
+Yes. Type what you remember about a recent photo. You can search items that are ready. Leave the search open and PhotoSearcher will check again when the current scan finishes. Switching apps pauses indexing.
+
+Tap the gear in **Library** → **Search index status**. [See what “120 / 500” means in a library of 10,000 items]({{ '/guides/private-photo-search-iphone/#first-search' | relative_url }}). <a lang="ja" hreflang="ja" href="{{ '/guides/iphone-photo-search-ja/#first-search' | relative_url }}">準備中に検索する方法を日本語で読む</a>
+
 ## Can I search with a screenshot from a chat?
 
 Tap **Search by Photo** (or **By Photo**) and open **Screenshots**. Choose a screenshot and frame just the picture. Tap **Find Original** and compare the matches. The original must still be in your indexed library.

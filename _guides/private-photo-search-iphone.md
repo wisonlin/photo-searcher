@@ -13,7 +13,10 @@ caption: The two photos look square in Library. Open the closer view of the tram
 ---
 PhotoSearcher builds a search index on your iPhone. You can search your camera roll without creating a PhotoSearcher account or sending your library to a photo search service.
 
+Have a large library? [See what you can search while the first scan runs](#first-search).
+
 ## Try it with just two photos
+{: #two-photos }
 
 You can try a search without sharing any personal photos. Save [both tram samples]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}) to Photos. One is a close crop of the other.
 
@@ -23,6 +26,18 @@ You can try a search without sharing any personal photos. Save [both tram sample
 
 Both photos fit in the free tier. If you’ve already granted limited access, [edit your selection in Settings]({{ '/support/#selected-photos' | relative_url }}).
 
+## Can I search before all 10,000 photos are ready?
+{: #first-search }
+
+Yes. Try typing a scene from a recent photo, such as **a dog on the beach**. PhotoSearcher can show matches from items it has already indexed. Leave the search open and it will check again when the current scan finishes.
+
+In **Library**, tap the gear → **Search index status**. Suppose you allow 10,000 photos and videos and see **Indexed 120 / 500** on the free plan.
+
+- **120** items are ready to search. The rest of the 500 may include items that still need a preview from iCloud.
+- **500** is the free limit, counting photos and videos together by capture date, newest first. The other 9,500 appear under **Older items (Pro)**. Waiting longer won’t add them to free search.
+
+The time depends on your iPhone and which previews need downloading. Keep PhotoSearcher on screen while it works. Switching apps pauses the scan. For a small first test, [allow just the two tram photos](#two-photos).
+
 ## Does PhotoSearcher need every full-size iCloud original?
 {: #icloud-indexing }
 
@@ -30,9 +45,7 @@ No. The search index uses small previews. PhotoSearcher checks for previews alre
 
 If you use [Optimize iPhone Storage](https://support.apple.com/en-us/108782), this can use data before you open a result. For a small test, select just the two samples above. For a large library, start on Wi-Fi.
 
-In **Library**, tap the gear and choose **Search index status** to see progress. A photo can be missing from results until its preview is indexed.
-
-Free search covers the latest 500 photos and videos you allow, counted together by capture date. The one-time Pro purchase covers older items within that same permission. [Check which photos you've allowed]({{ '/support/#selected-photos' | relative_url }}) before deciding whether you need Pro.
+The one-time Pro purchase includes older items within the access you grant. [Check which photos you’ve allowed]({{ '/support/#selected-photos' | relative_url }}) before deciding whether you need Pro.
 
 ## When else might I need a connection?
 
