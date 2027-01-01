@@ -103,6 +103,18 @@
     if (pictures[0].complete) load();
     else pictures[0].addEventListener('load', load, { once: true });
   }
-  if (scope.tagName === 'DETAILS' && !scope.open) scope.addEventListener('toggle', afterPreview, { once: true });
-  else afterPreview();
+  if (scope.tagName === 'DETAILS' && !scope.open) {
+    scope.addEventListener('toggle', afterPreview, { once: true });
+  } else if (scope !== document && location.hash === '#from-still' && 'IntersectionObserver' in window) {
+    // Don't move the linked video exercise by inserting the photo controls above it.
+    const nearby = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        nearby.disconnect();
+        afterPreview();
+      }
+    }, { rootMargin: '400px 0px' });
+    nearby.observe(scope);
+  } else {
+    afterPreview();
+  }
 })();

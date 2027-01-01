@@ -5,13 +5,11 @@
     {% if language == 'ja' %}
     <span class="eyebrow" lang="en">Yellowstone · PhotoSearcher 2.8.12</span>
     <h2 id="still-title">写真はある。動画はどこ？</h2>
-    <p>旅先で撮った写真はあるのに、あの動画が見当たらない。写真を手がかりに、iPhoneの中からサムネイルが似ている動画を探せます。</p>
-    <p id="still-prompt">写真を1枚選ぶと、アプリでの検索結果が切り替わります。</p>
+    <p id="still-prompt">写真を1枚選ぶと、サムネイルが最も似ていた動画を再生できます。</p>
     {% else %}
     <span class="eyebrow">Yellowstone · PhotoSearcher 2.8.12</span>
     <h2 id="still-title">I have the photo. Where’s the video?</h2>
-    <p>You took both on the same trip. Start with the photo you found and look for a video in your iPhone library with a similar cover.</p>
-    <p id="still-prompt">Pick a photo to see the results we got in the app.</p>
+    <p id="still-prompt">Pick a photo. See which of three video covers matched it best in our test.</p>
     {% endif %}
   </div>
   <div class="still-choices" role="group" aria-labelledby="still-prompt">
@@ -37,6 +35,7 @@
     </div>
     {% endfor %}
   </div>
+  {% include download.html %}
   <div class="copy still-steps">
     {% if language == 'ja' %}
     <h3>自分のiPhoneで試す</h3>
@@ -57,7 +56,6 @@
     </ol>
     <p class="still-note">Each photo shows a moment outside the short clip, from the same recording. We searched just these six items. Your results will vary. <a href="{{ '/press/#bison-samples' | relative_url }}">Try the same files with a text search.</a></p>
     {% endif %}
-    {% include download.html %}
     <small>{% if language == 'ja' %}映像と写真{% else %}Footage and stills{% endif %} · NPS/Neal Herbert · {% if language == 'ja' %}パブリックドメイン{% else %}Public domain{% endif %}</small>
   </div>
   {% unless page.clip_practice %}{% include clip-player.html %}{% endunless %}
