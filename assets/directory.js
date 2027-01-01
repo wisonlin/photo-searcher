@@ -10,6 +10,7 @@
     ['appbank.net', 'appbank', '20261231'],
     ['macdailynews.com', 'macdaily', '20270101'],
     ['creatorandtools.com', 'ctools', '20270101'],
+    ['podwires.com', 'podwires', '20270101'],
     ['duo-ready.com', 'duoready', '20270101'],
     ['intouchwithios.com', 'intouch', '20270101'],
     ['yourtechmakeover.com', 'ytm', '20270101'],
