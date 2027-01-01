@@ -139,6 +139,10 @@
     [key, 'ps_' + key + '_' + date]));
   // The submitted guide URL uses ?ps_from=devscope.
   campaigns.set('devscope', campaigns.get('devscope_web'));
+  // Only website visits use the new tags. The directories keep their
+  // December tags on the direct App Store buttons.
+  campaigns.set('everydayapps', 'ps_everyday_web_20270101');
+  campaigns.set('listed', 'ps_listed_web_20270101');
   // These individual links do not represent all visits from their social networks.
   campaigns.set('pin_recorte', 'ps_pin_recorte_20261229');
   campaigns.set('th_five', 'ps_th_five_20261230');

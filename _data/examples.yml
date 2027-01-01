@@ -13,6 +13,9 @@
   guide: /guides/find-job-photos-by-address/?ps_from=home_address#visit
   action: Find the first café visit
 - name: Similar shots
+  sources: [everydayapps, listed]
+  intro: Use one photo to find similar shots in your own library.
+  prompt: Spot the tennis ball in six matches
   summary: You have one beach photo of your dog. Use More Like This to look for the one with the tennis ball.
   screen: similar-closest
   thumbnail: retriever
@@ -34,7 +37,7 @@
   guide: /guides/find-photos-taken-minutes-apart-iphone/?ps_from=home_midnight
   action: Find the lighthouse at 11:59 p.m.
 - name: Pick photos
-  source: iapp4me
+  sources: [iapp4me]
   intro: Found your trip photos? Choose a few to share and keep every original.
   prompt: Pick three from nine beach shots
   summary: One beach day, 16 photos. Smart Picks suggested nine. We kept the flowers, the coffee and the dog. Which three would you send?
