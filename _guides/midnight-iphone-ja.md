@@ -41,6 +41,8 @@ steps:
 
 ## 写真4枚で試す {#try-midnight}
 
+{% include chapter-store.html %}
+
 {% include midnight-photos.html handoff="midja-qr" qr_size=147 %}
 
 1. iPhoneの「写真」で、金色の花火が1月1日、灯台が12月31日になっているか確認します。保存した日付や時刻に変わっていたら、数分おきに撮った手元の写真でも試せます。

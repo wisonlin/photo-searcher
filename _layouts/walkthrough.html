@@ -25,6 +25,7 @@ layout: default
       <source src="{{ film }}.mp4" type="video/mp4">
       <track kind="captions" src="{{ film }}.vtt" srclang="en" label="English">
     </video>
+    {% include chapter-store.html %}
     <figcaption>
       <a href="{{ film }}.mp4">Open the 24-second recording</a><br>
       PhotoSearcher 2.8.12 · iPhone simulator<br>

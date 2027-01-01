@@ -31,6 +31,8 @@ Still looking for the fireworks? [Compare two searches for last night’s photos
 
 ## What if the photo was 31 minutes earlier? {#how-far-back-can-you-go}
 
+{% include chapter-store.html %}
+
 Start with the **12:01 a.m. fireworks** in PhotoSearcher. Tap the calendar, then **00:01 ± 30 min**. The lighthouse at 11:59 p.m. appears, but the hot chocolate at 11:30 p.m. misses the window by one minute.
 
 Open the **lighthouse**. Tap the calendar (**View That Day** in VoiceOver) again, then **23:59 ± 30 min**. Now the hot chocolate is just 29 minutes away. Try the switch below.

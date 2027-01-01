@@ -17,6 +17,16 @@ nav a,.brand,.guide-list a,.choice,.eyebrow{text-decoration:none}
 .brand img{border-radius:23%}
 .get{border-radius:30px;background:var(--ink);color:white;padding:10px 20px;gap:12px}
 .get:hover{background:#34534c;color:white}
+/* A direct link to a deep section skips the download link in the page header. */
+.chapter-store{display:none}
+@media screen and (max-width:760px){
+ :target>.chapter-store,h2:target+.chapter-store{display:block;width:100%;max-width:420px;margin:0 auto 16px}
+ .chapter-store a[href]{display:flex;align-items:center;gap:9px;min-height:46px;color:var(--ink);font-size:16px;font-weight:690;letter-spacing:-.035em;text-decoration:none}
+ .chapter-store a::before{content:"";flex:0 0 30px;height:30px;border-radius:23%;background:url(icon.png) center/cover}
+ .chapter-store a>span{margin-left:auto;padding:7px 13px;border-radius:24px;background:var(--ink);color:white;font-size:14px;letter-spacing:0;white-space:nowrap}
+ .chapter-store a:hover>span{background:#34534c}
+ .cover-movie:target>.chapter-store{max-width:294px;margin-bottom:0}
+}
 .hero,.demo,.with-screen{display:grid;align-items:center}
 .hero{grid-template-columns:53% 47%;padding:44px 0 92px}
 h1,h2,h3,p,figure{margin:0}

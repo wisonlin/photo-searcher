@@ -124,6 +124,8 @@ In PhotoSearcher, open a photo and tap the **calendar** next to the date to revi
 
 ## How do I share more than nine photos? {#more-than-nine}
 
+{% include chapter-store.html %}
+
 Smart Picks suggests up to nine. For a longer list, choose photos by hand in **Library**. We picked 20 sample photos, then swapped the café storefront for a bike against a pink wall.
 
 1. Touch and hold your first photo. Tap the others in the order you want to review them.
