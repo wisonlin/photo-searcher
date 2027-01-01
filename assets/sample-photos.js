@@ -15,6 +15,7 @@
     ['shore/beach-00.jpg', 'shore/beach-03.jpg', 'shore/beach-08.jpg'],
     ['shore/beach-00.jpg', 'shore/beach-03.jpg', 'shore/beach-08.jpg', 'tram-street.jpg'],
     ['shore/beach-03.jpg', 'shore/beach-08.jpg', 'shore/beach-15.jpg'],
+    ['midnight/cocoa.jpg', 'midnight/lighthouse.jpg', 'shore/beach-15.jpg', 'shore/beach-08.jpg', 'shore/beach-03.jpg'],
     ['seattle/sample-wheel.jpg', 'seattle/sample-coffee.jpg', 'seattle/sample-barista.jpg', 'seattle/sample-flowers.jpg', 'seattle/sample-sunflowers.jpg', 'seattle/sample-pastries.jpg'],
     ['visit/visit-barista.jpg', 'visit/visit-pastries.jpg', 'visit/visit-wheel.jpg', 'visit/visit-flowers.jpg', 'visit/visit-terrace.jpg'],
     Array.from({ length: 8 }, (_, i) => 'month/sample-' + (i + 1) + '.jpg'),
