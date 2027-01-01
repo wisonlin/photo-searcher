@@ -2,7 +2,7 @@
 layout: walkthrough
 guide: 0.8
 title: How to choose photos to share without deleting any
-description: Pick three photos to send home from a trip. Try two days of iPhone photos, swap a pick and check the share count while keeping every original.
+description: Choose three travel photos with Smart Picks or select 20 by hand on iPhone. Swap one photo, keep the other 19 in order and check the count before sharing.
 trial: Pick a day and choose three here
 trial_anchor: choose-day
 coast:
@@ -74,6 +74,8 @@ steps:
 ---
 [日本語で日付を選び、旅行の写真を3枚に絞る]({{ '/guides/choose-photos-to-share-iphone-ja/' | relative_url }})
 
+Sending a bigger set? [See how to swap one photo out of 20](#more-than-nine).
+
 ## Pick three photos {#choose-day}
 
 <p id="pick-three">Choose a place, a moment and a detail. Tap the other six photos to leave them out. Tap again to bring one back. This uses sample photos only.</p>
@@ -119,6 +121,29 @@ In PhotoSearcher, open a photo and tap the **calendar** next to the date to revi
 **Separate photos.** Smart Picks suggests up to nine photos. See a number on a stack? Tap the picture to compare shots, then tap **Use This Photo** on your favorite. Clearing its checkmark leaves the whole group out of the selection. In [our example]({{ '/assets/screens/compare-dog.webp' | relative_url }}), we replaced the puppy portrait with the dog carrying the ball. Both originals stayed in Photos.
 
 **One iPhone burst.** If Apple Photos shows **Burst** with a count, tap that count [in Apple Photos](https://support.apple.com/en-euro/guide/iphone/ipha42c55cd0/27/ios/27) to see the whole sequence. PhotoSearcher may only see a representative shot and the frames you’ve picked.
+
+## How do I share more than nine photos? {#more-than-nine}
+
+Smart Picks suggests up to nine. For a longer list, choose photos by hand in **Library**. We picked 20 sample photos, then swapped the café storefront for a bike against a pink wall.
+
+1. Touch and hold your first photo. Tap the others in the order you want to review them.
+2. Tap **20 selected** at the bottom. Tap the **minus** beside the shot you want to leave out. The count drops to 19. The photo stays in Apple Photos.
+3. Tap **Done**, then tap a replacement in Library. It goes at the end of the list. The other 19 stay in order.
+4. Check for **20 selected**, then tap **Share** (the square with an arrow pointing up). You can close the share sheet without sending anything.
+
+<figure class="tram-proof">
+  <a href="{{ '/assets/screens/picks-en-review-twenty.webp' | relative_url }}">
+    <img src="{{ '/assets/screens/picks-en-review-twenty.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="The list shows 20 selected. The café storefront is Photo 1, with a minus button on the right.">
+    Remove the café from the list
+  </a>
+  <a href="{{ '/assets/screens/picks-en-library-twenty.webp' | relative_url }}">
+    <img src="{{ '/assets/screens/picks-en-library-twenty.webp' | relative_url }}" width="768" height="1670" loading="lazy" alt="The bike against the pink wall is checked in Library. The bottom bar says 20 selected beside the search and share buttons.">
+    Add the bike to bring it back to 20
+  </a>
+  <figcaption>We tried this in PhotoSearcher 2.8.13 on an iPhone simulator with 32 AI-generated photos. The share sheet offered “Save 20 Images”. We closed it and reopened the app. All 32 originals were still there.</figcaption>
+</figure>
+
+[Try PhotoSearcher on iPhone]({{ page.appstore_link }}). Search your latest 500 accessible photos and videos free. A one-time purchase unlocks older items.
 
 ## Need smaller files in a specific order?
 
