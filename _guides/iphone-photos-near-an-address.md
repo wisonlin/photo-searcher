@@ -5,6 +5,9 @@ guide: 2
 title: How to find a place from an iPhone photo
 description: Check the address where you took a photo, then use the same spot to find other pictures taken nearby on your iPhone.
 thumbnail: coffee
+share_image: /assets/photos/coffee.webp
+share_alt: The blue cup and saucer in the photo used to look up the café’s address
+share_card: summary
 screen: coffee
 alt: A latte in a blue cup at the top right of the results for coffee in New York.
 caption: The blue cup is at the top right. Dates and locations in this sample library are for the demo.

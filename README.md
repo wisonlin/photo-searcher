@@ -12,6 +12,8 @@ The [published English website](https://wisonlin.github.io/photo-searcher/) uses
 
 ## Editing
 
+Each active guide should set `share_image` and `share_alt` to the example the reader will see. For a small square photo use `share_card: summary`. Set `thumbnail: share` to reuse that square in the guide list, or use the name of a smaller WebP in `assets/photos/`. The San Francisco share image belongs to the older trip comparison. Check the published guide URL as well as any tagged link, since a social network may keep an older preview.
+
 - Keep essential text and the download link available without JavaScript. The six examples open their own guides when scripting is off. With scripts enabled, each button switches the real app screen, description and guide link. Keep the first example consistent with the page title and share image.
 - [The midnight video](https://wisonlin.github.io/photo-searcher/watch/before-midnight/) uses four 2.8.10 simulator screens and the same four photos as the [written exercise](https://wisonlin.github.io/photo-searcher/guides/find-photos-taken-minutes-apart-iphone/#try-midnight). Both include `midnight-photos.html`. Keep their Apple campaign names separate. Preserve the WebVTT timings, dated poster, direct video chapter links and the accurate 2.8.10 date caveat. Guide and film buttons identify the page. They cannot confirm playback or identify the visitor.
 - Edit the default Apple campaign link in `_config.yml` and the examples in `_data/examples.yml`. A guide can set `appstore_link` in its front matter for both download buttons. Keep the app and provider IDs unchanged. Only the campaign token varies.

@@ -44,7 +44,10 @@ seattle_samples:
   - file: sample-pastries.jpg
     name: Pastries
     alt: Pastries in the bakery
-thumbnail: bridge
+thumbnail: share
+share_image: /assets/demo/seattle/sample-wheel.jpg
+share_alt: The red and yellow Ferris wheel that stays in the Seattle results when the radius shrinks to one kilometer
+share_card: summary
 ---
 <section id="bridge" aria-labelledby="combine-the-clues">
   <div class="bridge-question">

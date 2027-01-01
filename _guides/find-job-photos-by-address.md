@@ -3,7 +3,10 @@ layout: page
 guide: 5
 title: How to find iPhone photos by address
 description: Search near an address, sort three café visits by date and use the time on a nearby shot to find a photo with no GPS. Try it with four iPhone screens.
-thumbnail: latte
+thumbnail: share
+share_image: /assets/demo/seattle/sample-pastries.jpg
+share_alt: The tray of pastries from the first café visit, photographed three minutes after the barista
+share_card: summary
 screen: visit-barista
 alt: A barista making coffee at 21:10 on May 12, 2024. The calendar icon is next to the map icon.
 caption: The calendar icon opens View That Day. The time on this photo is the starting point for the 30-minute view.

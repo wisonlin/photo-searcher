@@ -4,7 +4,9 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
 guide: 4
 title: How to search iPhone photos without uploading your library
 description: Try a private search with two sample photos. See when PhotoSearcher may need iCloud downloads if you use Optimize iPhone Storage.
-thumbnail: fog
+thumbnail: tram
+share_image: /assets/demo/tram.jpg
+share_alt: The full photo of a yellow tram beside blue tiles, one of the two pictures used for the limited access exercise
 screen: tram-pair
 alt: PhotoSearcher shows 2 items indexed. The tram fills more of the thumbnail on the left.
 caption: The two photos look square in Library. Open the closer view of the tram first.

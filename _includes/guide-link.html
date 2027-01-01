@@ -1,4 +1,9 @@
 <a href="{{ item.url | relative_url }}"{% if item.lang %} lang="{{ item.lang }}" hreflang="{{ item.lang }}"{% endif %}>
-  <img src="{{ '/assets/photos/' | append: item.thumbnail | append: '.webp' | relative_url }}" width="72" height="72" loading="lazy" alt="">
+  {% if item.thumbnail == 'share' %}
+    {% assign guide_thumb = item.share_image %}
+  {% else %}
+    {% assign guide_thumb = '/assets/photos/' | append: item.thumbnail | append: '.webp' %}
+  {% endif %}
+  <img src="{{ guide_thumb | relative_url }}" width="72" height="72" loading="lazy" alt="">
   <span>{{ item.title | escape }}</span><span aria-hidden="true">↗</span>
 </a>
