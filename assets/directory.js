@@ -14,6 +14,7 @@
     ['videotools.io', 'vtools', '20270102'],
     ['videomaker.com', 'vmaker', '20270102'],
     ['photofocus.com', 'pfocus', '20270102'],
+    ['techgranddad.com', 'techgranddad', '20270102'],
     ['ia.pixfan.fr', 'pixfan', '20270101'],
     ['pixfan.com', 'pixfan', '20270101'],
     ['duo-ready.com', 'duoready', '20270101'],
