@@ -51,6 +51,7 @@
     ['nicklaunches.com', 'nicklaunches'],
     ['theresanaiforthat.com', 'taaft'],
     ['launchllama.com', 'launchllama'],
+    ['coderhype.com', 'coderhype', '20270101'],
     ['codehype.com', 'codehype'],
     ['aidirectori.es', 'aidirectories'],
     ['producthunt.com', 'producthunt'],
