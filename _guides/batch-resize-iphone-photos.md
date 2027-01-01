@@ -84,6 +84,8 @@ Up to **1,600 px wide × 1,200 px tall**.
   </fieldset>
 </fieldset>
 
+[Have a file size limit like 2 MB?](#file-size) Check the size of each JPEG.
+
 [Check one photo](#pixels) or [compare two photos]({{ '/photo-size-calculator/' | relative_url }}).
 
 **Does the upload form say “at least 1,200 × 800”?** A portrait copy at 1,067 × 1,600 px is tall enough but 133 px too narrow. [Check both minimum dimensions]({{ '/photo-size-calculator/' | relative_url }}?rule=minimum).
@@ -102,6 +104,8 @@ These are actual JPEGs from PhotoSearcher on the iPhone simulator. We tried both
 4. Check how many files are ready. Tap **Share or Save Files** → [**Save to Files**]({{ '/assets/screens/teton-system.webp' | relative_url }}). Choose a folder, then tap [**Save**]({{ '/assets/screens/teton-location.webp' | relative_url }}).
 
 **Can’t see them in Recents?** That happened in our test. Open **Files** → **Browse** and go to the folder you chose. Sort by **Name** to see the numbers in order.
+
+{% include jpeg-limits.html %}
 
 ## How small were the copies?
 

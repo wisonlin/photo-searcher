@@ -1,0 +1,41 @@
+<div class="size-brand" id="file-size">
+  <a href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" width="30" height="30" alt="">PhotoSearcher</a>
+  <a href="{{ page.appstore_link | escape }}" class="get" aria-label="Get PhotoSearcher on the App Store">App Store <span aria-hidden="true">↗</span></a>
+</div>
+<h2>Which JPEGs fit the upload limit?</h2>
+<p>Both photos have the same number of pixels at each setting. Try a 600 KB limit and see which one needs a smaller copy.</p>
+<fieldset class="size-check jpeg-limit">
+  <legend>Upload limit per file</legend>
+  <input type="radio" name="cap" id="cap2m" checked aria-describedby="fits2m">
+  <label for="cap2m">2 MB</label>
+  <input type="radio" name="cap" id="cap600" aria-describedby="fits600">
+  <label for="cap600">600 KB</label>
+  <input type="radio" name="cap" id="cap400" aria-describedby="fits400">
+  <label for="cap400">400 KB</label>
+  <table>
+    <caption>Tap a file size to open the actual JPEG.</caption>
+    <thead><tr>
+      <th scope="col">Long edge</th>
+      <th scope="col"><img src="{{ '/assets/teton/road.webp' | relative_url }}" alt="" width="287" height="430">Road</th>
+      <th scope="col"><img src="{{ '/assets/teton/bend.webp' | relative_url }}" alt="" width="568" height="379">River</th>
+    </tr></thead>
+    <tbody>
+      <tr><th scope="row">1,600 px</th>
+        <td class="over400"><a href="{{ '/assets/teton/Teton-001.jpg' | relative_url }}" aria-label="Road, 1,600 px, 591,460 bytes">591 KB</a></td>
+        <td class="over600"><a href="{{ '/assets/teton/Teton-002.jpg' | relative_url }}" aria-label="River, 1,600 px, 698,935 bytes">699 KB</a></td>
+      </tr>
+      <tr><th scope="row">1,200 px</th>
+        <td><a href="{{ '/assets/teton/1200/Teton-001.jpg' | relative_url }}" aria-label="Road, 1,200 px, 342,389 bytes">342 KB</a></td>
+        <td class="over400"><a href="{{ '/assets/teton/1200/Teton-002.jpg' | relative_url }}" aria-label="River, 1,200 px, 404,520 bytes">405 KB</a></td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="jpeg-answer" role="status">
+    <div id="fits2m"><strong>All four files fit.</strong> You can keep both 1,600 px copies if the only limit is 2 MB per file.</div>
+    <div id="fits600"><strong>Three files fit.</strong> Keep the road at 1,600 px and use the 1,200 px river. For one batch, choose 1,200 px for both.</div>
+    <div id="fits400"><strong>Only the 1,200 px road fits.</strong> The smaller river file is still 4,520 bytes over. You’ll need to compress it further.</div>
+  </div>
+</fieldset>
+<p class="jpeg-unit">Rounded sizes use 1 KB = 1,000 bytes and 1 MB = 1,000,000 bytes. These four copies came from our iPhone simulator tests.</p>
+<p><strong>Check your own files.</strong> PhotoSearcher sets a pixel limit. JPEG file sizes vary with the picture. <a href="#export">Save copies to Files</a>, then <a href="{{ '/assets/screens/teton-browse.webp' | relative_url }}">check each size in Browse</a>. If one is too large, try a smaller long edge and check again.</p>
+<p>For a photo club, check the filename and color profile rules too. To change a numbered name, touch and hold the copy in Files and tap Rename.</p>

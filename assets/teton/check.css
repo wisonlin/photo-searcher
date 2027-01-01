@@ -41,3 +41,19 @@
  .px-byline,#px-next{font-size:14px;gap:3px}
  #px-next .get{padding-inline:12px}
 }
+
+/* The JPEG exercise uses measured files at two long-edge settings. */
+#file-size{margin-top:36px}
+.jpeg-limit{font-size:16px;line-height:1.4}
+.jpeg-limit>label{min-width:0;width:29%;max-width:135px;font-size:clamp(14px,4vw,16px)}
+.jpeg-limit table{table-layout:fixed;width:100%;border-collapse:collapse;margin-top:14px;text-align:center;font-variant-numeric:tabular-nums}
+.jpeg-limit caption{caption-side:bottom;font-size:14px;color:var(--muted);padding:8px 0 12px}
+.jpeg-limit th,.jpeg-limit td{padding:0;border-bottom:1px solid var(--line);font-size:clamp(14px,4vw,16px);text-align:center}
+.jpeg-limit thead th{vertical-align:bottom;padding-bottom:8px}
+.jpeg-limit th:first-child{text-align:left}
+.jpeg-limit th img{display:block;width:100%;height:clamp(68px,19vw,108px);object-fit:contain;margin:0 auto 5px}
+.jpeg-limit td a{display:grid;place-items:center;min-height:48px;color:#1d554e;font-weight:650}
+#cap400:checked~table .over400 a,#cap400:checked~table .over600 a,#cap600:checked~table .over600 a{color:#973012;background:#ffe6d7}
+.jpeg-answer{padding:14px 16px;background:#e8eeea;color:var(--ink);border-radius:14px}
+#cap2m:not(:checked)~.jpeg-answer #fits2m,#cap600:not(:checked)~.jpeg-answer #fits600,#cap400:not(:checked)~.jpeg-answer #fits400{display:none}
+.copy .jpeg-unit{font-size:14px;color:var(--muted);margin-top:10px}
