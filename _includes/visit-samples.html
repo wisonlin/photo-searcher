@@ -20,9 +20,24 @@
         </div>
       </li>
       <li>Three photos should be within 300 meters. Tap the sliders, choose <strong>Oldest</strong> and open the barista photo.</li>
-      <li>Tap the calendar and choose <strong>±30 min</strong>. Look for the pastries three minutes later. The clock times may differ in your time zone.</li>
+      <li>Tap the calendar and choose <strong>±30 min</strong>. The pastries are three minutes later. The Ferris wheel is 91 minutes later, outside the window.</li>
     </ol>
-    <p class="visit-help">Different results? Swipe up in Photos to check the barista’s map and the three-minute gap. If you allow more than 500 items, these older samples may be outside the free range.</p>
+    <p class="visit-help">Missing photos? Swipe up in Photos to check the barista’s map and the capture times. If you allow more than 500 items, these older samples may be outside the free range.</p>
   </div>
+  <section class="visit-clock" id="visit-time" aria-labelledby="visit-clock-title">
+    <div class="copy">
+      <h3 id="visit-clock-title">Seeing a different time?</h3>
+      <p>Our sample visit starts at 06:10 in Seattle on May 12, 2024. The demo uses Shanghai time. The pastries are still three minutes later, even if the wheel falls on the next day.</p>
+    </div>
+    <table>
+      <caption>Capture times on a 24-hour clock<span hidden> · Your time uses this browser’s time zone</span></caption>
+      <thead><tr><th scope="col">Photo</th><th scope="col">Seattle</th><th scope="col">Demo</th><th scope="col" hidden>Your time</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Barista</th><td><time datetime="2024-05-12T06:10:00-07:00">06:10</time></td><td>21:10</td><td hidden></td></tr>
+        <tr><th scope="row">Pastries</th><td><time datetime="2024-05-12T06:13:00-07:00">06:13</time></td><td>21:13</td><td hidden></td></tr>
+        <tr><th scope="row">Wheel</th><td><time datetime="2024-05-12T07:41:00-07:00">07:41</time></td><td>22:41</td><td hidden></td></tr>
+      </tbody>
+    </table>
+  </section>
 </section>
 <script defer src="{{ '/assets/visit/coordinates.js' | relative_url }}"></script>

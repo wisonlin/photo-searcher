@@ -55,14 +55,16 @@ place_practice:
   - key: neighbor
     name: ±30 min
     title: Found it without GPS.
-    detail: The pastries were just three minutes later.
+    detail: Three minutes after the barista. The clock on your phone may show a different hour.
     title_el: Μόλις τρία λεπτά διαφορά.
     detail_el: Η λήψη στις 21:10 είχε τοποθεσία. Για τα γλυκά στις 21:13 αρκούσε η ώρα λήψης.
     alt: The 30-minute window around 21:10 shows just the pastry photo.
 ---
 ## Try it with your own photos
 
-Pick a photo that shows a map when you swipe up in Apple Photos, then one you took a few minutes later. You can [allow access to just those two]({{ '/support/#selected-photos' | relative_url }}). Wait for indexing to finish.
+In Apple Photos, open a shot from the trip, swipe up and tap the map. Try [Show Nearby Photos](https://support.apple.com/guide/iphone/browse-photos-and-videos-by-location-iph390138909/ios). If the picture you want has no location, check the time on a photo you took just before or after it.
+
+Already found that first photo? Open it in PhotoSearcher, tap the calendar and choose **±30 min**. The other shot needs a capture time, even if it has no map pin. You can [allow access to just those two]({{ '/support/#selected-photos' | relative_url }}) for a free test.
 
 ## Start with the café’s address
 
