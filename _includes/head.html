@@ -39,6 +39,7 @@
   <meta name="twitter:card" content="{{ page.share_card | default: 'summary_large_image' | escape }}">
   {% endunless %}
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  {% if page.url == '/describe-a-photo/' %}<link rel="stylesheet" href="{{ '/assets/photo-words.css' | relative_url }}">{% endif %}
   {% if page.calendar_query %}<link rel="stylesheet" href="{{ '/assets/calendar-query.css' | relative_url }}">{% endif %}
   {% if page.url == '/press/' %}<link rel="stylesheet" href="{{ '/assets/press/press.css' | relative_url }}">
   {% endif %}{% if page.place_practice %}<link rel="stylesheet" href="{{ '/assets/seattle/practice.css' | relative_url }}">{% endif %}

@@ -1,0 +1,73 @@
+.photo-words { max-width:1000px; padding:clamp(20px,4vw,60px) 0 52px }
+.photo-words .eyebrow { margin:0 0 12px }
+.photo-words h1 { font-size:clamp(43px,6vw,75px); line-height:1.08 }
+.photo-words header p:last-child { color:var(--muted); margin-top:12px; text-wrap:pretty }
+.word-board { margin-top:28px; display:grid; grid-template-columns:1fr 1.65fr; gap:clamp(20px,4vw,60px); align-items:center; scroll-margin-block:12px }
+.word-photos { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(8px,1.1vw,14px) }
+.word-photos li { position:relative; min-width:0 }
+.word-photos img,.word-photos button { display:block; width:100%; height:auto; border-radius:14px }
+.word-photos button { border:0; padding:0; background:none; color:inherit; font:inherit; cursor:pointer }
+.word-photos button[aria-disabled] { cursor:default }
+.word-photos span { position:absolute; bottom:7px; left:7px; font-size:14px; background:var(--paper); padding:3px 9px; border-radius:16px; font-weight:750; box-shadow:0 1px 6px #14272440 }
+.word-photos .match span { color:white; background:#026042 }
+.word-photos .match span::after { content:" ✓" }
+.word-photos .retry span { color:white; background:#963618 }
+.word-photos .retry span::after { content:" ×" }
+.word-photos .match { box-shadow:0 0 0 4px #026042 }
+.word-photos .retry { box-shadow:0 0 0 3px #963618 }
+.photo-words button:focus-visible,.photo-words summary:focus-visible { outline:3px solid #1c508f; outline-offset:4px }
+.photo-words #clue:focus { outline:none }
+.photo-words h2 { font-size:clamp(24px,3.1vw,39px); letter-spacing:-.046em; line-height:1.14 }
+.clue-panel:not([hidden]) { display:grid; gap:10px; justify-items:start }
+.clue-panel .eyebrow { margin:0 }
+.clue-panel #result { color:var(--muted); font-size:16px; line-height:1.45 }
+.clue-panel #result:empty { display:none }
+#advance { background:var(--ink); color:white; cursor:pointer; border:0; border-radius:28px; padding:11px 22px; line-height:1.4; min-height:44px; font-size:16px; font-weight:650 }
+#advance:hover { background:#34534c }
+.word-source { font-size:14px; color:var(--muted); margin-top:15px }
+.word-pair { display:grid; grid-template-columns:1fr 1fr; padding:36px 0; margin:34px 0; gap:clamp(24px,7vw,90px); border-block:1px solid var(--line) }
+.word-pair h2 + p,.word-more p { margin-top:14px }
+.word-talk { border-left:3px solid var(--rust); padding-left:22px }
+.word-talk p + p { margin-top:8px }
+.word-talk strong { color:var(--rust); margin-right:10px }
+.photo-words summary { cursor:pointer; padding:10px 0; font-weight:660 }
+.photo-words details p { color:var(--muted) }
+.word-more { max-width:730px }
+.word-more .download { margin-top:24px }
+.word-more .download p { margin:0 }
+.word-board:has(.clue-sheet:not([hidden])) { grid-template-columns:1fr }
+.word-board:has(.clue-sheet:not([hidden])) .word-photos { max-width:550px }
+@media (max-width:760px) {
+  .photo-words { padding-top:13px }
+  .photo-words h1 { font-size:clamp(32px,8.7vw,48px) }
+  .photo-words header p:last-child { font-size:16px; line-height:1.36; margin-top:7px }
+  .photo-words .eyebrow { font-size:11px; margin-bottom:6px }
+  .word-board,.word-pair { grid-template-columns:1fr; gap:16px; margin-top:19px }
+  .word-board { max-width:510px; margin-inline:auto; gap:9px }
+  .word-photos span { bottom:4px; left:4px; font-size:12px; line-height:1.55; padding:2px 7px }
+  .clue-panel:not([hidden]) { display:contents }
+  .clue-panel:not([hidden]) + .word-photos { grid-row:3 }
+  #advance { justify-self:start; scroll-margin:8px }
+  .clue-panel .eyebrow { margin:0 }
+  .clue-panel #result { font-size:15px }
+  .photo-words #clue { font-size:clamp(21px,5.6vw,27px) }
+  .word-pair { padding:22px 0 }
+}
+@media print {
+  body::before,.top,footer,.word-more,.clue-panel,.word-talk details,.clue-sheet details,.skip { display:none!important }
+  body { font-size:11pt }
+  .photo-words { width:100%; padding:0 }
+  .photo-words h1 { font-size:25pt }
+  .photo-words h2 { font-size:15pt }
+  .word-board { display:block; margin-top:12pt }
+  .word-photos { max-width:120mm; gap:6pt; margin:auto }
+  .word-photos span { color:black!important; background:white!important; border:1pt solid black; font-size:10pt; line-height:1; padding:3pt; bottom:3pt; left:3pt; print-color-adjust:exact }
+  .word-photos span::after { display:none }
+  .word-photos button { box-shadow:none!important; outline:none!important }
+  .word-source { font-size:9pt; margin:6pt 0 }
+  .clue-sheet[hidden],.clue-sheet { display:block!important; margin-top:10pt }
+  .clue-sheet ol { margin:5pt 0; line-height:1.4 }
+  .word-pair { grid-template-columns:1fr 1fr; gap:14pt; margin:0; padding:8pt 0 }
+  .word-pair h2+p,.word-talk p+p,.photo-words .eyebrow,.photo-words header p:last-child { margin:4pt 0; font-size:11pt; line-height:1.35 }
+  .word-talk { padding-left:10pt }
+}

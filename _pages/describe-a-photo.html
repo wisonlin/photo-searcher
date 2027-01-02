@@ -1,0 +1,80 @@
+---
+layout: default
+title: Describe a photo in English · Six picture clues
+description: "Can a partner find your picture from a few words? Practice colors, objects and places in English with six sample photos, then compare two recorded iPhone searches."
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_wordpic_web_20270102&mt=8"
+share_image: /assets/demo/seattle/sample-coffee.jpg
+share_alt: A hand holds a cup of iced coffee in front of the waves.
+pictures:
+  - [A, flowers, "A vase of tulips on a café counter next to a coffee grinder."]
+  - [B, barista, "A man in a black shirt making coffee at a machine."]
+  - [C, wheel, "Red and yellow seats on a Ferris wheel against a blue sky."]
+  - [D, pastries, "Metal tongs resting on a tray of pastries."]
+  - [E, coffee, "A hand holding an iced drink with a straw by the sea."]
+  - [F, sunflowers, "A metal bucket full of sunflowers at an outdoor market."]
+clues:
+  - ["I see a drink. There are waves behind it.", E, "Look for a straw and the sea.", "The waves put the drink at the beach."]
+  - ["There are flowers on a counter, next to a machine.", A, "Look inside the café.", "The tulips are beside a coffee grinder."]
+  - ["Something yellow is high above me. It has a seat.", C, "Look for the blue sky.", "The wheel has both red and yellow seats."]
+  - ["Someone in a black shirt is making a hot drink.", B, "Which photo shows someone working?", "The barista is making coffee."]
+  - ["These yellow flowers are in a bucket outside.", F, "Look for the metal bucket.", "The sunflowers are at the market."]
+  - ["There is something sweet under a pair of tongs.", D, "Tongs are a tool for picking up food.", "You can use the tongs to pick up a pastry."]
+---
+<article class="wrap photo-words">
+  <header>
+    <p class="eyebrow">English practice · Six clues</p>
+    <h1>Which photo <em>is it?</em></h1>
+    <p>Read a clue and pick a picture. Then describe one for a partner.</p>
+  </header>
+
+  <section class="word-board" aria-label="Match each clue to a picture">
+    <div class="clue-panel" hidden>
+      <p class="eyebrow" id="round"></p>
+      <h2 id="clue" tabindex="-1"></h2>
+      <p id="result" role="status" aria-atomic="true"></p>
+      <button type="button" id="advance" aria-describedby="result" hidden>Next clue</button>
+    </div>
+    <ol class="word-photos" aria-label="Six sample pictures">
+      {% for item in page.pictures %}
+      <li data-letter="{{ item[0] }}">
+        <img src="{{ '/assets/demo/seattle/sample-' | append: item[1] | append: '.jpg' | relative_url }}"
+             width="306" height="306" alt="{{ item[2] | escape }}">
+        <span>{{ item[0] }}</span>
+      </li>
+      {% endfor %}
+    </ol>
+    <div class="clue-sheet">
+      <h2>Match each clue to a letter</h2>
+      <ol>{% for clue in page.clues %}
+        <li data-answer="{{ clue[1] }}" data-hint="{{ clue[2] | escape }}" data-detail="{{ clue[3] | escape }}">{{ clue[0] | escape }}</li>
+      {% endfor %}</ol>
+      <details><summary>Check your answers</summary>
+        <p>{% for clue in page.clues %}{{ forloop.index }}. {{ clue[1] }}{% unless forloop.last %} &nbsp; {% endunless %}{% endfor %}</p>
+      </details>
+    </div>
+  </section>
+  <p class="word-source">Six AI-generated practice pictures. No app, account or upload needed.</p>
+  <section class="word-pair" id="partner" aria-labelledby="partner-title">
+    <div>
+      <p class="eyebrow">Your turn</p>
+      <h2 id="partner-title">Give just one more clue</h2>
+      <p>Choose a picture in secret. Say “I see something yellow.” Let your partner ask a question before they point. Switch roles.</p>
+    </div>
+    <div class="word-talk">
+      <p><strong>A</strong> I see something yellow.</p>
+      <p><strong>B</strong> Is it in the sky?</p>
+      <p><strong>A</strong> No, it’s in a bucket.</p>
+      <details><summary>Which detail helped?</summary>
+        <p>Both C and F have something yellow. “In a bucket” points to F. Try the same idea with coffee in B and E.</p>
+      </details>
+    </div>
+  </section>
+  <section class="word-more" aria-labelledby="word-search">
+    <h2 id="word-search">Can one word change a photo search?</h2>
+    <p>We tried these six photos in PhotoSearcher. <strong>Coffee</strong> put the barista first. <strong>Iced coffee</strong> put the cup first.</p>
+    <p><a href="{{ '/guides/search-camera-roll-with-ai/' | relative_url }}">Compare the recorded iPhone results</a> or try describing the same photos in <a lang="es" hreflang="es" href="{{ '/guides/buscar-fotos-por-descripcion-iphone/' | relative_url }}">español</a> or <a lang="fr" hreflang="fr" href="{{ '/guides/recherche-photo-iphone/' | relative_url }}">français</a>.</p>
+    <p class="word-source">The exercise uses fixed answers. To search your own library, open PhotoSearcher on iPhone. Your results will depend on the photos you allow.</p>
+    {% include download.html %}
+  </section>
+</article>
+<script defer src="{{ '/assets/photo-words.js' | relative_url }}"></script>
