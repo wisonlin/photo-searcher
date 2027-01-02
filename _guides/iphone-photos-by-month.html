@@ -60,13 +60,20 @@ samples:
   - Puppy in a red bandana
   - Ferris wheel
 ---
-<article class="month-guide wrap">
+<article class="month-guide december-guide wrap">
   <header>
     <p class="eyebrow">Search by month · iPhone</p>
     <h1>It was December. <em>Which year?</em></h1>
-    <p class="lead">You remember a dog carrying a yellow ball out of the sea. Try <strong>dog in December</strong> in PhotoSearcher. Leave the year out to search across years.</p>
+    <p class="lead">Find the dog with the yellow ball. What changes if you add <strong>2026</strong>?</p>
+    <details id="on-device">
+      <summary>Where does the search run?</summary>
+      <p>On your iPhone. When you search for <strong>dog in December</strong>, PhotoSearcher checks the dates of the photos you allow, then ranks the December photos by how closely they match <strong>dog</strong>. We don’t receive your photos.</p>
+      <p>iCloud may download photos to your phone. Looking up a place or address can use Apple Maps. <a href="{{ '/privacypolicy/' | relative_url }}">How PhotoSearcher handles your data</a></p>
+      <p>You can <a href="#practice">try it free with just these eight samples</a> by choosing limited photo access.</p>
+    </details>
   </header>
-{% include query-comparison.html folder="month" title="Compare five searches" legend="Choose a search to see the result from the same eight photos." caption="PhotoSearcher 2.8.12 · iPhone simulator" jump="Try the eight photos on your iPhone ↓" %}  <div class="month-actions">{% include download.html %}
+  {% include query-comparison.html folder="month" title="Compare five searches" legend="Tap a phrase to switch screenshots. This page can’t see your photos." caption="PhotoSearcher 2.8.12 · iPhone simulator" jump="Try the eight photos on your iPhone ↓" %}
+  <div class="month-actions">{% include download.html %}
     <a class="month-jump" href="#album">Keep one photo from each December in one album ↓</a>
   </div>
   <section class="month-method">
