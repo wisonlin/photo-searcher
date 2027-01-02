@@ -83,6 +83,12 @@ description: Describe a scene, add a place or year, or find photos like one you 
   <p>Visual matching and indexing run on your device. For some places, PhotoSearcher asks Apple Maps to locate a name or address. <a href="{{ '/privacypolicy/' | relative_url }}">How privacy works</a></p>
   {% include download.html %}
 </section>
+<template id="trip-tr">
+  <span data-slot=".eyebrow">Arayüz dilleri · İngilizce, Japonca, Çince</span>
+  <span data-slot="#headline">O video<br><em>nerede?</em></span>
+  <span data-slot=".lead">Bir tatil fotoğrafı seçin. PhotoSearcher, iPhone arşivinizde benzer kapaklı videoları arar. <a hreflang="en">Üç örnekten birini deneyin</a> (İngilizce).</span>
+  <span data-slot=".download p">İzin verdiğiniz en yeni 500 fotoğraf ve videoda arama ücretsiz. Daha eskiler için tek seferlik ödeme.<span class="scan-hint">iPhone ile tarayın →</span></span>
+</template>
 <template id="listing-pair">
   <span class="listing-pair">
     <span><img width="108" height="108" src="{{ '/assets/demo/bags/blue-front.jpg' | relative_url }}" alt="Blue backpack with an orange front pocket.">10:12 · Front</span>
@@ -164,6 +170,17 @@ description: Describe a scene, add a place or year, or find photos like one you 
         caption.textContent = entry.dataset.prompt;
         prompt.className = 'listing-link';
         prompt.replaceChildren(pair.content.cloneNode(true), caption);
+      }
+      if (source === 'appkesfet') {
+        const trip = document.getElementById('trip-tr').content.cloneNode(true);
+        const exercise = new URL(entry.href);
+        exercise.hash = 'from-still';
+        trip.querySelector('a').href = exercise.href;
+        for (const slot of trip.querySelectorAll('[data-slot]')) {
+          const target = document.querySelector('.explore ' + slot.dataset.slot);
+          target.lang = 'tr';
+          target.replaceChildren(...slot.childNodes);
+        }
       }
       show(entry);
     }
