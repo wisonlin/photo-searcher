@@ -1,0 +1,89 @@
+---
+layout: default
+lang: es
+guide: 3.15
+title: Cómo buscar fotos en el iPhone con palabras en español
+description: "¿Recuerdas lo que salía en la foto, pero no la fecha? Compara cuatro búsquedas en español para encontrar un café con hielo frente al mar en tu fototeca."
+thumbnail: share
+query_practice: true
+share_image: /assets/demo/seattle/sample-coffee.jpg
+share_alt: Una mano sostiene un vaso de café con hielo frente al mar.
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_cafe_es_web_20270102&mt=8"
+searches:
+  - key: cup
+    query: taza de cafe
+    result: El vaso queda en cuarto lugar
+    detail: Arriba aparece el barista. Aunque la app avisa que no hay una coincidencia clara, el vaso se ve abajo a la izquierda.
+    alt: La pantalla dice No clear match. El vaso está al principio de la segunda fila, debajo del barista.
+  - key: accent
+    query: taza de café
+    result: La misma foto sube al primer lugar
+    detail: Solo añadimos la tilde. En esta prueba cambió el orden incluso sin mencionar la playa.
+    alt: El café con hielo pasa a la primera posición, a la izquierda del barista.
+  - key: iced
+    query: cafe con hielo
+    result: La pista era el hielo
+    detail: También sin tilde, describir la bebida nos llevó al vaso en la primera foto.
+    alt: El primer resultado muestra un vaso de café con hielo y el mar al fondo.
+  - key: shore
+    query: un café en la playa
+    result: La playa distingue la foto
+    detail: La app destaca el vaso frente al mar. Las otras cinco fotos siguen debajo.
+    alt: Primer plano del vaso frente al mar. Debajo se ven las otras cinco fotos.
+samples:
+  - [wheel, Rueda de la fortuna]
+  - [coffee, Café con hielo frente al mar]
+  - [barista, Barista en la barra]
+  - [flowers, Tulipanes rosados en una cafetería]
+  - [sunflowers, Girasoles en un cubo metálico]
+  - [pastries, Pan dulce en una vitrina]
+---
+<article class="month-guide wrap" lang="es">
+  <header>
+    <p class="eyebrow">Fotos del iPhone · Búsqueda en español</p>
+    <div class="query-target">
+      <h1>El café <em>en la playa</em></h1>
+      <img src="{{ page.share_image | relative_url }}" alt="{{ page.share_alt | escape }}" width="108" height="108">
+    </div>
+    <p class="lead">Recuerdas el hielo y el mar, pero se te olvidó la fecha. ¿Qué escribirías para encontrar esta foto entre las de la cafetería?</p>
+  </header>
+  {% include query-comparison.html folder="cafe-es" title="Prueba otra pista" legend="Elige una frase para ver el resultado con las mismas seis fotos." caption="PhotoSearcher 2.8.13 · Simulador de iPhone" jump="Probar con estas seis fotos en mi iPhone ↓" %}
+  <div class="month-actions">{% include download.html %}</div>
+  <section class="month-method">
+    <h2>Si solo recuerdas la escena</h2>
+    <ol>
+      <li>Abre <a href="https://support.apple.com/es-mx/guide/iphone/iph392d77d5f/ios">Fotos en el iPhone</a> y busca algo que se vea en el fondo, como la playa. Si encuentras la foto, ya terminaste.</li>
+      <li>Para probar otra búsqueda, abre PhotoSearcher. Escribe en español aunque los botones estén en inglés. La interfaz está disponible en inglés, chino y japonés.</li>
+      <li>Si aparece <strong lang="en">No clear match</strong>, revisa las miniaturas. Toca <strong lang="en">Edit Search</strong> y prueba con un detalle que distinga la foto de las demás.</li>
+    </ol>
+    <p>Repetimos las dos búsquedas con «taza» en orden inverso y obtuvimos los mismos resultados. Con «cafe con hielo» y «café con hielo» el vaso quedó primero en ambos casos. La tilde por sí sola no garantiza un mejor resultado.</p>
+    <div class="copy" id="girasoles">
+      <h3>Ahora busca los girasoles</h3>
+      <p>Entre las seis fotos hay dos ramos. ¿Qué color los distingue?</p>
+      <details>
+        <summary>Ver cómo nos fue</summary>
+        <p>Con <a href="{{ '/assets/demo/cafe-es/seeds.webp' | relative_url }}">girasoles</a> vimos pan dulce en primer lugar y el ramo en quinto. Con <a href="{{ '/assets/demo/cafe-es/yellow.webp' | relative_url }}">flores amarillas</a> el ramo quedó primero. El orden puede variar en tu fototeca.</p>
+      </details>
+      <p>Si ya tienes una imagen de referencia, puedes <a href="{{ '/guides/buscar-foto-original-captura-iphone/' | relative_url }}">buscar la foto completa a partir de una captura</a>.</p>
+    </div>
+  </section>
+  <section class="month-practice" id="practice" data-exercise>
+    {% include chapter-store.html %}
+    <h2>Prueba con seis fotos</h2>
+    <p>Esta página muestra búsquedas grabadas y no accede a tu fototeca. Las seis imágenes se crearon con IA. Las fechas y ubicaciones son de ejemplo.</p>
+    <div data-samples>
+      {% for sample in page.samples %}
+      <img src="{{ '/assets/demo/seattle/sample-' | append: sample[0] | append: '.jpg' | relative_url }}" width="306" height="306" alt="{{ sample[1] }}" loading="lazy">
+      {% endfor %}
+    </div>
+    {% include save-samples.html count=6 hint="cafe-save" %}
+    <ol>
+      <li>Guarda las imágenes en Fotos. Si usas PhotoSearcher por primera vez, puedes darle acceso solo a estas seis imágenes para probar gratis.</li>
+      <li>¿Ya le diste acceso limitado? Para añadir las fotos, abre <strong lang="en">Settings</strong> y toca <strong lang="en">Manage Selected Photos</strong> en PhotoSearcher.</li>
+      <li>Espera a que termine la indexación. Busca <strong>taza de cafe</strong> y luego <strong>cafe con hielo</strong>. ¿En qué posición aparece el vaso cada vez?</li>
+    </ol>
+    <p>La app busca gratis entre tus 500 fotos y videos autorizados más recientes, según la fecha de captura. Si añades estas fotos de ejemplo a una fototeca grande, su fecha de 2024 puede dejarlas fuera. Las fotos y los videos anteriores se incluyen con un pago único.</p>
+    <p>La indexación y la comparación se hacen en tu dispositivo. Si usas iCloud, puede ser necesario descargar imágenes.</p>
+    <p><a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20-%20Caf%C3%A9%20en%20la%20playa">Cuéntanos qué pasó</a>. Indica si probaste en la web o en la app, las dos posiciones y la versión de la app si la usaste. No hace falta enviar fotos.</p>
+  </section>
+</article>

@@ -12,6 +12,8 @@ The [published English website](https://wisonlin.github.io/photo-searcher/) uses
 
 ## Editing
 
+The [Spanish beach coffee exercise](https://wisonlin.github.io/photo-searcher/guides/buscar-fotos-por-descripcion-iphone/) uses six full 2.8.13 simulator captures in `assets/demo/cafe-es/`. Leave the missing accents in the two recorded searches as entered. The glass ranks fourth for “taza de cafe” and first for “taza de café” in this sample. The two searches with “hielo” both rank it first. These results describe the six examples, with the simulated 2024 dates used by the Seattle exercise. Keep their names and order in sync with `assets/sample-photos.js`.
+
 The [JPEG size checker](https://wisonlin.github.io/photo-searcher/jpeg-size-checker/) compares the byte count strictly below the MB limit and accepts a long side equal to the pixel limit. Its sample values must match the four exports in `assets/teton`. Keep the page local to the browser. It reads up to 256 KiB of each selected file to check the JPEG frame dimensions. Never use the file names or contents in URLs, analytics or storage. A successful check does not validate the entire JPEG or guarantee an upload will be accepted.
 
 Open [the photo size calculator in minimum mode](https://wisonlin.github.io/photo-searcher/photo-size-calculator/?rule=minimum) to check a room gallery. A minimum width and height must both be met by each photo in its own orientation. A photo that is too small needs a larger source. The default mode still checks maximum dimensions. The example sizes are editable and do not guarantee acceptance by a particular listing service.
