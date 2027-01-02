@@ -30,6 +30,27 @@ searches:
     result: La playa distingue la foto
     detail: La app destaca el vaso frente al mar. Las otras cinco fotos siguen debajo.
     alt: Primer plano del vaso frente al mar. Debajo se ven las otras cinco fotos.
+idioma:
+  - key: weak
+    query: 1. Editar
+    result: Deja la frase tal como está
+    detail: Si ves «No clear match», toca «Edit Search». Aquí el vaso está en la segunda fila.
+    alt: El botón Edit Search aparece debajo de No clear match, encima de las seis fotos.
+  - key: globe
+    query: 2. Idioma
+    result: Busca el globo de arriba
+    detail: Toca el globo naranja a la derecha de «taza de cafe», arriba de «Text in Photos». El globo del teclado solo cambia el teclado.
+    alt: La primera sugerencia muestra la frase y tiene un globo naranja a la derecha. Abajo está el teclado.
+  - key: menu
+    query: 3. Escena
+    result: Elige «Match the scene in my language»
+    detail: Es la primera opción. Úsala cuando quieras buscar la escena con las palabras que escribiste.
+    alt: Menú con tres opciones. Match the scene in my language aparece arriba de Search as English.
+  - key: original
+    query: 4. Resultado
+    result: Del cuarto lugar al primero
+    detail: El texto sigue siendo «taza de cafe», sin tilde. En estas seis fotos, el vaso ya aparece antes que el barista.
+    alt: La foto del vaso aparece arriba a la izquierda y el buscador sigue mostrando taza de cafe.
 samples:
   - [wheel, Rueda de la fortuna]
   - [coffee, Café con hielo frente al mar]
@@ -54,7 +75,7 @@ samples:
     <ol>
       <li>Abre <a href="https://support.apple.com/es-mx/guide/iphone/iph392d77d5f/ios">Fotos en el iPhone</a> y busca algo que se vea en el fondo, como la playa. Si encuentras la foto, ya terminaste.</li>
       <li>Para probar otra búsqueda, abre PhotoSearcher. Escribe en español aunque los botones estén en inglés. La interfaz está disponible en inglés, chino y japonés.</li>
-      <li>Si aparece <strong lang="en">No clear match</strong>, revisa las miniaturas. Toca <strong lang="en">Edit Search</strong> y prueba con un detalle que distinga la foto de las demás.</li>
+      <li>Si aparece <strong lang="en">No clear match</strong>, revisa las miniaturas. Toca <strong lang="en">Edit Search</strong> y prueba con un detalle que distinga la foto de las demás. También puedes <a href="#idioma">probar la misma frase sin cambiar una letra</a>.</li>
     </ol>
     <p>Repetimos las dos búsquedas con «taza» en orden inverso y obtuvimos los mismos resultados. Con «cafe con hielo» y «café con hielo» el vaso quedó primero en ambos casos. La tilde por sí sola no garantiza un mejor resultado.</p>
     <div class="copy" id="girasoles">
@@ -86,4 +107,10 @@ samples:
     <p>La indexación y la comparación se hacen en tu dispositivo. Si usas iCloud, puede ser necesario descargar imágenes.</p>
     <p><a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20-%20Caf%C3%A9%20en%20la%20playa">Cuéntanos qué pasó</a>. Indica si probaste en la web o en la app, las dos posiciones y la versión de la app si la usaste. No hace falta enviar fotos.</p>
   </section>
+  <div class="month-revisit" id="idioma">
+    <p class="eyebrow">Búsqueda en español · Paso a paso</p>
+    {% include query-comparison.html folder="cafe-es" heading="sin-cambios" group="idioma" options=page.idioma title="La misma frase, otro resultado" legend="Usamos «taza de cafe» sin tilde en los cuatro pasos." caption="PhotoSearcher 2.8.13 · Simulador de iPhone" jump="Volver a las seis fotos ↓" %}
+    <p>Este menú permite buscar por lo que se ve en la foto. Si quieres limitar los resultados por fecha o lugar, vuelve a la búsqueda normal.</p>
+    <p><a href="{{ page.appstore_link | escape }}">Ver PhotoSearcher en el App Store</a></p>
+  </div>
 </article>

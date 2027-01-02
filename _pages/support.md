@@ -156,7 +156,13 @@ Start with an object, then add a detail you can see. If **coffee** shows a baris
 
 ## Can I search for words printed in a picture?
 
-PhotoSearcher matches visual content. It can’t look up the exact text in a picture. Try describing the scene in your language and tap the globe to choose how to interpret the search.
+PhotoSearcher matches visual content. It can’t look up the exact text in a picture. Try describing the scene in your language.
+
+## What if the app reads my search as English? {#my-language}
+
+For a visual search, type the phrase and tap the globe next to the matching suggestion **above the keyboard**. Choose **Match the scene in my language**. If you already see **No clear match**, tap **Edit Search** first. Use the normal search if you need a date or location filter.
+
+[See the four steps in Spanish]({{ "/guides/buscar-fotos-por-descripcion-iphone/" | relative_url }}#idioma). In a test with six example images, the same words found the beach photo in fourth place with automatic detection and first place with the language option. Your results can vary.
 
 ## Why do I see only one photo from a burst? {#burst}
 
