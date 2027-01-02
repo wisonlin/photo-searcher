@@ -142,6 +142,7 @@
     ['raied.tech', 'raied', '20261227'],
     ['novai.ai', 'novai', '20261227'],
     ['appkesfet.com', 'appkesfet', '20261227'],
+    ['teknoblog.com', 'teknoblog_web', '20270102'],
     ['fuel.ia.br', 'fuelbr', '20261228'],
     ['lunarisagency.fr', 'lunaris', '20261228'],
     ['ainiche.net', 'ainiche', '20261228'],

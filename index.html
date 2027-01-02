@@ -171,7 +171,7 @@ description: Describe a scene, add a place or year, or find photos like one you 
         prompt.className = 'listing-link';
         prompt.replaceChildren(pair.content.cloneNode(true), caption);
       }
-      if (source === 'appkesfet') {
+      if (source === 'appkesfet' || source === 'teknoblog_web') {
         const trip = document.getElementById('trip-tr').content.cloneNode(true);
         const exercise = new URL(entry.href);
         exercise.hash = 'from-still';

@@ -26,7 +26,7 @@
   guide: /guides/find-similar-photos-iphone/?ps_from=home_similar#try
   action: Find the tennis ball in six photos
 - name: Find a video
-  sources: [vtools, vmaker, appkesfet]
+  sources: [vtools, vmaker, appkesfet, teknoblog_web]
   intro: Need a clip for your edit? Start with a photo of the same scene.
   prompt: See how we found the bison video
   summary: We tried three photos and three videos. A photo of a bison in tall grass led us to the six-second clip with a similar cover.
