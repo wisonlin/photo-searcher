@@ -1,6 +1,6 @@
 <head>
   <meta charset="utf-8">
-  {% if page.jpeg_checker %}<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  {% if page.jpeg_checker or page.clip_check %}<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; {% if page.clip_check %}media-src blob:; {% endif %}connect-src 'none'; form-action 'none'; base-uri 'none'">
   {% endif %}<meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }} | PhotoSearcher</title>
   <meta name="description" content="{{ page.description | escape }}">
@@ -45,6 +45,7 @@
   {% endif %}{% if page.place_practice %}<link rel="stylesheet" href="{{ '/assets/seattle/practice.css' | relative_url }}">{% endif %}
   {% if page.index_example %}<link rel="stylesheet" href="{{ '/assets/demo/one-more.css' | relative_url }}">{% endif %}{% if page.pixel_check %}<link rel="stylesheet" href="{{ '/assets/teton/check.css' | relative_url }}">{% endif %}
   {% if page.pixel_pair %}<link rel="stylesheet" href="{{ '/assets/teton/pair.css' | relative_url }}">{% endif %}
+  {% if page.clip_check %}<link rel="stylesheet" href="{{ '/assets/yellowstone/compare.css' | relative_url }}">{% endif %}
   {% if page.jpeg_checker %}<link rel="stylesheet" href="{{ '/assets/teton/jpeg.css' | relative_url }}">
   {% endif %}{% if page.query_practice %}<link rel="stylesheet" href="{{ '/assets/demo/month/guide.css' | relative_url }}">{% endif %}
   {% if page.shore_time %}<link rel="stylesheet" href="{{ '/assets/demo/shore/time.css' | relative_url }}">{% endif %}{% if page.time_handoff %}<link rel="stylesheet" href="{{ '/assets/yellowstone/nearby.css' | relative_url }}">{% endif %}

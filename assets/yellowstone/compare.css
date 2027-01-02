@@ -1,0 +1,70 @@
+.clip-check {
+  display:grid;
+  grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
+  gap:48px 6%;
+  align-items:start;
+  padding:clamp(28px,6vw,78px) 0 56px;
+}
+.clip-check [hidden]{display:none}
+.clip-check h1{font-size:clamp(44px,5.1vw,72px);line-height:1.06;margin-bottom:20px}
+.clip-check h1 em{display:block}
+.clip-check header>p:not(.eyebrow){color:var(--muted);max-width:31em}
+.clip-check button,.clip-actions label{
+  cursor:pointer;font:inherit;font-weight:600;padding:9px 16px;min-height:46px;
+  color:var(--ink);background:transparent;border:0;border-radius:12px;
+}
+.clip-actions,.clip-sort{display:flex;gap:6px;flex-wrap:wrap}
+.clip-actions{margin:22px 0 12px}
+.clip-actions label{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.clip-actions input{cursor:pointer;position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px}
+.clip-actions button{padding-inline:10px;text-decoration:underline;text-underline-offset:4px}
+.clip-actions label:focus-within,.clip-check button:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.clip-actions label:hover{background:var(--rust)}
+.clip-check .clip-note{font-size:14px;color:var(--muted);line-height:1.45}
+.clips{border:1px solid var(--line);border-radius:24px;background:#fff;padding:clamp(18px,2.3vw,32px);box-shadow:0 16px 44px #1427240c}
+.clips h2,.clip-more h2{font-size:clamp(24px,2.4vw,32px);line-height:1.14;letter-spacing:-.035em}
+#clip-total{margin:6px 0 18px}
+.clip-sort{background:#edf1ee;border-radius:14px;padding:4px;gap:0}
+.clip-sort button{flex:1;min-height:44px;font-size:15px;padding:6px}
+.clip-sort button[aria-pressed=true]{background:var(--ink);color:#fff}
+#clip-status{color:var(--rust);margin:16px 0;font-size:15px;line-height:1.45;font-weight:550}
+.clips table{border-collapse:collapse;width:100%;table-layout:fixed}
+.clips th,.clips td{
+  text-align:right;font-size:16px;line-height:1.35;padding:13px 0;
+  border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;
+}
+.clips th:first-child{width:43%;text-align:left}
+.clips th:nth-child(2){width:32%}
+.clips thead th{font-size:13px;color:var(--muted);padding:4px 0 9px}
+.clips th[aria-sort=descending]{color:var(--rust)}
+.clips th[aria-sort=descending]::after{content:" ↓"}
+.clips tbody th{font-weight:550}
+.clips tbody img{object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:10px}
+.clips small{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+#clip-credit,.clip-more p,.clip-more .download{margin-top:16px}
+.clip-more{border-top:1px solid var(--line);padding-top:22px}
+.clip-more p{color:var(--muted)}
+.clip-more .download p{margin:0}
+.clip-more a{color:var(--ink);font-weight:550}
+@media(max-width:860px){
+  .clip-check{grid-template-columns:100%;max-width:600px;gap:26px;padding:20px 0 40px}
+  .clip-check h1{font-size:clamp(38px,8.4vw,52px);margin-bottom:12px}
+  .clip-check .eyebrow{margin-bottom:12px}
+  .clip-check header>p:not(.eyebrow){font-size:16px}
+  .clip-actions{margin:14px 0 8px}
+}
+@media(max-width:520px){
+  .clips{padding:16px;border-radius:18px}
+  .clips th,.clips td{font-size:14px}
+  .clips th:first-child{width:38%}
+  .clips th:nth-child(2){width:36%}
+  .clips tbody img{display:block;width:64px;height:38px;margin:0 0 5px}
+  .clip-sort button{font-size:14px}
+  .clip-check .clip-note{font-size:13px}
+}
+@media(max-width:360px){
+  .clip-check h1{font-size:35px}
+  .clip-actions label,.clip-actions button{font-size:15px}
+  .clips{padding-inline:12px}
+  .clips th,.clips td,.clips thead th{font-size:13px}
+}

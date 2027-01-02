@@ -1,0 +1,53 @@
+---
+layout: default
+title: Compare video file sizes and lengths on iPhone
+description: "Sort selected videos by file size or duration in your browser. Try three Yellowstone clips or check your own files locally, with no upload or sign-up."
+clip_check: true
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_vbytes_web_20270102&mt=8"
+share_image: /assets/yellowstone/graze-frame.webp
+share_alt: A bison grazing in Yellowstone National Park.
+---
+<article class="wrap clip-check">
+  <header>
+    <p class="eyebrow">Free video file checker</p>
+    <h1>Largest file or <em>longest clip?</em></h1>
+    <p>Sort up to 12 videos by file size or running time. Your browser checks the files locally without uploading them.</p>
+    <div id="clip-controls" hidden>
+      <div class="clip-actions">
+        <label>Choose videos<input id="clips" type="file" accept="video/*,.mov,.mp4,.m4v" multiple aria-describedby="clip-help"></label>
+        <button type="button" id="restore" hidden>Reset list</button>
+      </div>
+      <p class="clip-note" id="clip-help">Choose from Files to check an exported copy. A phone can convert a video when you select it from Photos.</p>
+    </div>
+    <noscript><p>Turn on JavaScript to compare your own files, or use the iPhone steps below.</p></noscript>
+  </header>
+  <section class="clips" aria-labelledby="clip-heading">
+    <h2 id="clip-heading">Yellowstone samples</h2>
+    <p class="clip-note" id="clip-total">3 clips · 2.41 MB total</p>
+    <div class="clip-sort" role="group" aria-label="Sort videos" hidden>
+      <button type="button" id="biggest" aria-pressed="true">Largest first</button>
+      <button type="button" id="longest" aria-pressed="false">Longest first</button>
+    </div>
+    <p role="status" id="clip-status">The six-second clip is 3.8 times the size of the ten-second clip.</p>
+    <table aria-labelledby="clip-heading">
+      <thead><tr><th scope="col">Clip</th><th scope="col" aria-sort="descending">File size</th><th scope="col">Length</th></tr></thead>
+      <tbody id="clip-list">
+        <tr data-bytes="1252490" data-sec="6"><th scope="row"><img src="{{ '/assets/yellowstone/graze-frame.webp' | relative_url }}" width="72" height="48" alt="">Grazing</th><td>1.25 MB<small>1,252,490 bytes</small></td><td>0:06</td></tr>
+        <tr data-bytes="831644" data-sec="8"><th scope="row"><img src="{{ '/assets/yellowstone/snow-frame.webp' | relative_url }}" width="72" height="48" alt="">Snow</th><td>832 KB<small>831,644 bytes</small></td><td>0:08</td></tr>
+        <tr data-bytes="327389" data-sec="10"><th scope="row"><img src="{{ '/assets/yellowstone/bison-frame.webp' | relative_url }}" width="72" height="48" alt="">Herd</th><td>327 KB<small>327,389 bytes</small></td><td>0:10</td></tr>
+      </tbody>
+    </table>
+    <p class="clip-note" id="clip-credit">Yellowstone footage by Neal Herbert, National Park Service. <a href="{{ '/guides/sort-iphone-videos-by-length/#practice' | relative_url }}">Get the three clips</a>.</p>
+  </section>
+  <section class="clip-more" id="iphone">
+    <h2>Check size on your iPhone</h2>
+    <p>For one video, open it in <a href="https://support.apple.com/guide/iphone/iph0edb9c18f/ios">Photos</a> and swipe up. Look for the size in KB, MB or GB if available. For videos already in a folder in <a href="https://support.apple.com/guide/iphone/iphe4bff8827/ios">Files</a>, tap the three dots and choose Size.</p>
+    <p>This checker shows the size of each selected file. The space used on your phone can differ. One MB is 1,000,000 bytes. If your browser can’t read a duration, the file still appears with its size.</p>
+  </section>
+  <section class="clip-more">
+    <h2>Looking for a longer take?</h2>
+    <p>In PhotoSearcher, choose Videos and <a href="{{ '/guides/sort-iphone-videos-by-length/' | relative_url }}">sort by length</a> within your results. Play the clip to check the ending. Use this web page for file sizes.</p>
+    {% include download.html %}
+  </section>
+</article>
+<script defer src="{{ '/assets/yellowstone/compare.js' | relative_url }}"></script>
