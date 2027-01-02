@@ -49,9 +49,31 @@
 <section id="duo" class="wrap article" aria-labelledby="duo-title">
   {% include chapter-store.html %}
   <div class="copy">
-    <span class="eyebrow">iPhone Duo simulator · PhotoSearcher 2.8.12</span>
-    <h2 id="duo-title">Find the clip on the cover screen. Unfold to play it.</h2>
-    <p>We opened the photo of a bison in tall grass and tapped <strong>More Like This</strong>. On the right edge of the cover screen, we tapped the sliders and chose <strong>Media Type → Videos</strong>.</p>
+    <span class="eyebrow">iPhone Duo simulator · PhotoSearcher 2.8.14</span>
+    <h2 id="duo-title">Find the clip on the cover screen. Unfold to see more.</h2>
+    <p>Look for the six-second clip. It stayed first when we unfolded the screen. In 2.8.14, the preview now fills the row.</p>
+  </div>
+  <div class="duo-grid">
+    <details>
+      <summary><span>Show the 2.8.12 grid</span><span>Back to the 2.8.14 grid</span></summary>
+      <figure>
+        <a href="{{ '/assets/from-still/duo-grid-2812.webp' | relative_url }}">
+          <img src="{{ '/assets/from-still/duo-grid-2812.webp' | relative_url }}" width="900" height="634" loading="lazy"
+               alt="In 2.8.12, three video results sit on the left with over half the screen empty.">
+        </a>
+        <figcaption>2.8.12 · The results kept the cover screen width.</figcaption>
+      </figure>
+    </details>
+    <figure>
+      <a href="{{ '/assets/from-still/duo-grid-2814.webp' | relative_url }}">
+        <img src="{{ '/assets/from-still/duo-grid-2814.webp' | relative_url }}" width="900" height="634" loading="lazy"
+             alt="In 2.8.14, the six-second bison preview spans the row. The ten- and eight-second clips stay in order below it.">
+      </a>
+      <figcaption>2.8.14 · The first clip expands to fit the inside screen.</figcaption>
+    </figure>
+  </div>
+  <div class="copy">
+    <p>Try it with <a href="#from-still">the bison photo and clips</a>. On the cover screen, open the tall grass photo and tap <strong>More Like This</strong>. Tap the sliders on the right and choose <strong>Media Type → Videos</strong>. Unfold, tap <strong>0:06</strong> and press play.</p>
   </div>
   <div class="duo-screens">
     <figure>
@@ -59,19 +81,18 @@
         <img src="{{ '/assets/from-still/duo-cover.webp' | relative_url }}" width="699" height="1017" loading="lazy"
              alt="On the cover screen, the orange sliders sit below the wand. The first clip is six seconds long.">
       </a>
-      <figcaption>Cover screen · Look for 0:06</figcaption>
+      <figcaption>2.8.12 · Cover screen · Look for 0:06</figcaption>
     </figure>
     <figure>
       <a href="{{ '/assets/from-still/duo-playback.webp' | relative_url }}">
         <img src="{{ '/assets/from-still/duo-playback.webp' | relative_url }}" width="1140" height="802" loading="lazy"
              alt="On the inside screen, the six-second bison clip is paused three seconds in.">
       </a>
-      <figcaption>Inside screen · Paused halfway through</figcaption>
+      <figcaption>2.8.12 · Inside screen · Paused halfway through</figcaption>
     </figure>
   </div>
   <div class="copy">
-    <p>After we unfolded the simulator, the same three clips were still in order. The results stayed narrow, but tapping the first clip and pressing play opened the video across the larger screen.</p>
-    <p><a href="{{ park }}graze.mp4" data-frame="{{ park }}graze-frame.webp" data-title="Tall grass · 6 seconds">Play the six-second clip</a> or <a href="#from-still">try the three pairs of sample files</a>. PhotoSearcher compares video covers, so it can miss a scene that only appears later.</p>
+    <p><a href="{{ park }}graze.mp4" data-frame="{{ park }}graze-frame.webp" data-title="Tall grass · 6 seconds">Play the six-second clip here</a>. PhotoSearcher compares video covers, so it can miss a scene that only appears later.</p>
     {% include download.html %}
     <small>Yellowstone footage · NPS/Neal Herbert · Public domain</small>
   </div>
