@@ -176,6 +176,8 @@ If you remember the thumbnail, you can also describe it in the search box. [See 
 
 Start with an object, then add a detail you can see. If **coffee** shows a barista, try **iced coffee** or **coffee by the water**. [Compare all three searches on the same six photos]({{ '/guides/search-camera-roll-with-ai/' | relative_url }}).
 
+If two photos show the same thing, describe the action. To find the dog in midair, try **a dog jumping for a tennis ball**. [See which photos came first with three different phrases]({{ '/press/#dog-photos' | relative_url }}).
+
 ## Can I search for words printed in a picture?
 
 Yes. Tap the empty search field, choose **Text in Photos**, type a word you see in the picture and tap **Search**. Choose **Screenshots** for iPhone screenshots. Keep **All Photos** for photos of signs or images you saved from a chat. [Compare two searches on sample screenshots]({{ '/guides/search-iphone-screenshots-by-text/' | relative_url }}).

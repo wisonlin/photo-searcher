@@ -30,7 +30,7 @@ examples:
     alt: Results for a dog with a tennis ball. The two closest photos show a dog carrying the ball and jumping for it.
     step: Try “a dog with a tennis ball”. In this library of 33 items, the first two shots show the dog carrying the ball and jumping for it.
     path: "#dog-photos"
-    action: Get both sample photos
+    action: Try the dog search
   - asset: 02-choose
     key: picks
     label: Smart Picks
@@ -120,13 +120,25 @@ examples:
   <section class="dog" id="dog-photos" aria-labelledby="dog-heading">
     <div>
       <p class="eyebrow">Try it on your iPhone</p>
-      <h2 id="dog-heading">Two photos, one tennis ball</h2>
-      <p>Open each sample, then touch and hold it to save it to Photos. Open PhotoSearcher and allow access to both pictures. Once indexing finishes, search for <strong>a dog with a tennis ball</strong>. Compare the two poses. Your results depend on the photos the app can search.</p>
-      <a href="{{ '/support/#selected-photos' | relative_url }}">How to change photo access</a>
+      <h2 id="dog-heading">Find the dog in midair</h2>
+      <p>Two shots show a tennis ball. What would you type to get the jump first?</p>
+      <p>Open each sample, then touch and hold it to save it to Photos. Give PhotoSearcher <a href="{{ '/support/#selected-photos' | relative_url }}">access to just these four pictures</a>.</p>
     </div>
     <div class="samples">
-      <a href="{{ '/assets/demo/ball/catch.jpg' | relative_url }}"><img loading="lazy" src="{{ '/assets/demo/ball/catch.jpg' | relative_url }}" alt="Golden retriever carrying a tennis ball at the beach">Open the first photo</a>
-      <a href="{{ '/assets/demo/ball/jump.jpg' | relative_url }}"><img loading="lazy" src="{{ '/assets/demo/ball/jump.jpg' | relative_url }}" alt="Golden retriever jumping for the ball against a blue sky">Open the second photo</a>
+      <a href="{{ '/assets/demo/ball/catch.jpg' | relative_url }}"><img loading="lazy" src="{{ '/assets/demo/ball/catch.jpg' | relative_url }}" alt="Golden retriever carrying a tennis ball at the beach">Carrying the ball</a>
+      <a href="{{ '/assets/demo/ball/jump.jpg' | relative_url }}"><img loading="lazy" src="{{ '/assets/demo/ball/jump.jpg' | relative_url }}" alt="Golden retriever jumping for the ball against a blue sky">Jumping for the ball</a>
+      <a href="{{ '/assets/demo/shore/beach-13.jpg' | relative_url }}"><img loading="lazy" src="{{ '/assets/demo/shore/beach-13.jpg' | relative_url }}" alt="Golden retriever running through the surf without a ball">Splashing in the waves</a>
+      <a href="{{ '/assets/demo/shore/beach-08.jpg' | relative_url }}"><img loading="lazy" src="{{ '/assets/demo/shore/beach-08.jpg' | relative_url }}" alt="Golden retriever asleep on a bed">Sleeping</a>
+    </div>
+    <div>
+      <p>After indexing, type each phrase and tap the matching suggestion. Each link shows our iPhone simulator results.</p>
+      <ol class="dog-searches">
+        <li><strong>a dog with a tennis ball</strong><br><a href="{{ '/assets/demo/ball/search-plain.png' | relative_url }}">The two ball photos ranked first and second</a>.</li>
+        <li><strong>a dog jumping for a tennis ball</strong><br><a href="{{ '/assets/demo/ball/search-jump.png' | relative_url }}">Only the jump appeared above “More results”</a>.</li>
+        <li><strong>a dog holding a tennis ball in its mouth</strong><br><a href="{{ '/assets/demo/ball/search-carry.png' | relative_url }}">The dog carrying the ball came first</a>. Both shots were close matches.</li>
+      </ol>
+      <p class="file-note">We tested PhotoSearcher 2.8.14 with four AI-generated samples. Your results may differ. <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20dog%20search">What came first on your second search?</a> No photos needed.</p>
+      <p class="file-note"><a href="{{ page.appstore_link | escape }}">Get PhotoSearcher on the App Store</a>. Search the newest 500 photos and videos you allow for free. A one-time purchase unlocks older items.</p>
     </div>
   </section>
   <section class="wildlife" id="bison-samples" aria-labelledby="bison-heading">
