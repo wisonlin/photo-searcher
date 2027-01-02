@@ -112,6 +112,15 @@ The reference photo is left out of its own results. If it’s the only item you�
 
 Once indexing finishes, reopen the reference photo from **Library** and tap **More Like This**. You can [practice with two sample photos]({{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}) without giving the app full access.
 
+## I see similar photos. Where’s the one I wanted?
+{: #similar-shot }
+
+1. In **More Like This**, tap **Show all** if you see it. This brings back [weaker matches]({{ '/guides/find-similar-photos-iphone/#try-closest' | relative_url }}). Other filters still apply. Tap the sliders and check **Any time** and **Media Type → All Media**.
+2. Look for the shot in Apple Photos. Check that you [gave the app access](#selected-photos) and [indexing has finished](#first-search).
+3. Free search covers the latest 500 photos and videos you allow, counted together by capture date. If you allow just 20 old photos, all 20 are included. A one-time Pro purchase adds older items beyond 500. It can’t change photo permissions.
+
+Did you find the exact shot in the app? [Email the developer](mailto:{{ site.email_address }}?subject=PhotoSearcher%20%E2%80%94%20More%20Like%20This). A sentence about what worked or where you stopped is enough. Please leave out photos, screenshots and private search terms.
+
 ## Why didn’t “last night” find a photo I took after midnight?
 {: #last-night }
 
