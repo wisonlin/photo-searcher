@@ -135,3 +135,33 @@
   #bridge .phone {--width: 210px; --width: clamp(180px, 25svh, 236px)}
   #bridge summary {text-align: center}
 }
+
+/* Readers following the Japanese bridge example can start with the same photo. */
+#bridge-ja:not(:target):not([data-start]) {display:none}
+#bridge-ja {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 252px;
+  align-content:center;
+  max-width:860px;
+  gap:12px 6%;
+  padding:32px 0;
+  border-bottom:1px solid var(--line);
+  scroll-margin-top:12px;
+}
+#bridge-ja>div:first-child {align-self:end}
+#bridge-ja h2 {margin:10px 0;font-size:clamp(24px,3vw,36px);line-height:1.4;letter-spacing:0}
+#bridge-ja p {margin:10px 0}
+#bridge-ja figure {grid-area:1/2/3;text-align:center;align-self:center}
+#bridge-ja .phone {display:block;--width:242px;margin:auto}
+#bridge-ja figcaption {font-size:14px;margin:14px 0 0}
+#bridge-ja summary {padding:10px 0;min-height:44px;cursor:pointer;font-weight:650;color:var(--rust)}
+#bridge-ja summary:focus-visible {outline:3px solid var(--rust);outline-offset:2px}
+#bridge-ja details a {display:inline-block;min-height:44px;color:var(--rust)}
+#bridge-ja .get {margin-top:14px;width:fit-content;min-height:44px}
+#bridge-ja>div:last-child>p {font-size:15px;color:var(--muted)}
+@media(max-width:760px) {
+  #bridge-ja {grid-template-columns:1fr;gap:4px;padding-top:6px}
+  #bridge-ja figure {grid-area:auto}
+  #bridge-ja .phone {--width:clamp(170px,23svh,225px)}
+  #bridge-ja summary {text-align:center}
+}

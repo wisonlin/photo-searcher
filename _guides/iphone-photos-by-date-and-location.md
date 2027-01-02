@@ -4,6 +4,7 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
 guide: 1
 title: How to find iPhone photos by date and location
 description: Search iPhone photos by city, shrink the search radius and find a missing shot by month. Try six sample photos, then combine a place, year and subject.
+bridge_ja: true
 place_practice:
   - key: city
     name: 35 km
@@ -70,6 +71,7 @@ share_card: summary
     <div class="bridge-store">
       <a href="{{ page.appstore_link | escape }}"><img src="{{ '/assets/appstore.png' | relative_url }}" width="158" height="54" alt="Download PhotoSearcher on the App Store"></a>
     </div>
+    <a href="#bridge-ja" lang="ja">橋の写真を日本語で見る</a>
     <a href="#radius">Try the Seattle exercise ↑</a>
   </div>
 </section>

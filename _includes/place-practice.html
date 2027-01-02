@@ -1,4 +1,5 @@
 {% assign samples = page.place_path | default: '/assets/seattle/' | relative_url %}
+{% if page.bridge_ja %}{% include bridge-ja.html %}{% endif %}
 <section{% if page.place_anchor %} id="{{ page.place_anchor | escape }}"{% endif %} class="wrap place-lab" aria-labelledby="place-title">
   <div class="copy"{% if page.place_el %} id="kafe"{% endif %}>
     <a class="eyebrow" href="{{ '/#guides' | relative_url }}">← PhotoSearcher guides</a>

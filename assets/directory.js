@@ -176,6 +176,7 @@
   campaigns.set('listed', 'ps_listed_web_20270101');
   campaigns.set('techtools', 'ps_techtools_web_20270101');
   campaigns.set('upfynd', 'ps_upfynd_web_20270102');
+  campaigns.set('devoch', 'ps_devoch_web_20270102');
   campaigns.set('cozit', 'ps_cozit_web_20270101');
   // These individual links do not represent all visits from their social networks.
   campaigns.set('pin_recorte', 'ps_pin_recorte_20261229');
@@ -232,6 +233,10 @@
     (document.referrer && sources.get(new URL(document.referrer).hostname.replace(/^www\./, '')));
   if (!name) return;
 
+  // Keep any explicit chapter link, including the original English exercise.
+  if (name === 'devoch' && !location.hash) {
+    document.getElementById('bridge-ja')?.setAttribute('data-start', '');
+  }
   const campaign = campaigns.get(name);
   const base = new URL(document.querySelector('link[rel=stylesheet]').href);
   const root = new URL('../', base).pathname;
