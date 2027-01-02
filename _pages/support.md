@@ -176,7 +176,16 @@ If you remember the thumbnail, you can also describe it in the search box. [See 
 
 Start with an object, then add a detail you can see. If **coffee** shows a barista, try **iced coffee** or **coffee by the water**. [Compare all three searches on the same six photos]({{ '/guides/search-camera-roll-with-ai/' | relative_url }}).
 
-If two photos show the same thing, describe the action. To find the dog in midair, try **a dog jumping for a tennis ball**. [See which photos came first with three different phrases]({{ '/press/#dog-photos' | relative_url }}).
+If you see the right subject in the wrong shot, describe where something is. In our [four sample photos]({{ '/press/#dog-photos' | relative_url }}), **dog with a yellow ball** put the jumping dog first. Adding **in its mouth** moved the photo of the dog carrying the ball from second to first.
+
+Still missing the shot? [Check which photos you’ve allowed](#selected-photos). When we left the jump out of the selection, **dog jumping for a yellow ball** still showed two close matches. We added the jump, waited for indexing and ran the same search. The jump came first.
+
+<details class="ranked-example" id="scene-phrases">
+  <summary>Try the same photos in German or Swedish</summary>
+  <p>Type one phrase at a time and tap it above the keyboard. In our test, the first phrase in each pair put the jump first. The second put the dog carrying the ball first. Both photos appeared in the closest group.</p>
+  <p lang="de"><strong>Deutsch</strong><br>ein Hund, der nach einem Tennisball springt<br>ein Hund mit einem Tennisball im Maul</p>
+  <p lang="sv"><strong>Svenska</strong><br>en hund som hoppar efter en tennisboll<br>en hund med en tennisboll i munnen</p>
+</details>
 
 ## Can I search for words printed in a picture?
 
