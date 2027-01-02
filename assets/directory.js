@@ -185,6 +185,8 @@
   campaigns.set('upfynd', 'ps_upfynd_web_20270102');
   campaigns.set('appkesfet', 'ps_appkesfet_web_20270102');
   // Only the route from the free-limit explanation to the timed clips exercise.
+  campaigns.set('scopehome', 'ps_scopehome_20270102');
+  campaigns.set('range500', 'ps_range500_web_20270102');
   campaigns.set('rangeclip', 'ps_rangeclip_web_20270102');
   campaigns.set('devoch', 'ps_devoch_web_20270102');
   campaigns.set('cozit', 'ps_cozit_web_20270101');

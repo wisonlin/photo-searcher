@@ -277,6 +277,13 @@ figcaption{max-width:285px;color:var(--muted);font-size:14px;margin:24px auto 0}
 #recent:checked~* .all,#all:checked~* .recent{visibility:hidden}
 .trip-help{padding:54px 0}
 .trip-help h2{margin-top:0}
+#free-check{scroll-margin-top:24px;padding-bottom:40px}
+#free-check details{background:var(--paper);border:1px solid var(--line);border-radius:16px;margin:10px 0}
+#free-check summary{padding:15px 18px;cursor:pointer;font-weight:620;line-height:1.4}
+#free-check summary::marker{color:var(--rust)}
+#free-check summary:focus-visible{outline:3px solid var(--rust);outline-offset:2px;border-radius:14px}
+#free-check details p{font-size:16px;margin:0 18px;padding:0 0 14px}
+.download a.free-explainer{display:inline-block;color:var(--rust);font-weight:600;padding-block:3px}
 @media(min-width:761px) and (max-width:980px){
  .trip{grid-template-columns:29% 29% 1fr}
 }

@@ -2,18 +2,18 @@
 layout: default
 guide: 6
 title: Searching older iPhone photos with Free and Pro
-description: Compare the same San Francisco search in a library of 565 photos. See what the free search covers and when a one-time Pro purchase helps you find an older trip.
+description: See when you can search an old trip for free, try two sample pictures with limited access and compare Free and Pro in a 565-photo library.
 thumbnail: bridge
 share_image: /assets/share.jpg
 share_alt: PhotoSearcher showing the 2020 San Francisco bridge pictures found with full library search
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_pro_demo_20261221&mt=8"
 ---
 <article>
-  <section class="wrap trip" aria-labelledby="trip-title">
+  <section class="wrap trip" id="compare-trip" aria-labelledby="trip-title">
     <header>
       <p class="eyebrow">Free vs. Pro · $1.99 once in the US</p>
       <h1 id="trip-title">Find a photo from <em>an old trip.</em></h1>
-      <p class="lead">Compare results for <strong>“bridge in San Francisco 2020”</strong> in the same 565-photo sample library.</p>
+      <p class="lead">Compare results for <strong>“bridge in San Francisco 2020”</strong> in the same 565-photo sample library. <a href="#free-check">Can I search old photos for free?</a></p>
     </header>
     <input type="radio" name="scope" id="recent" aria-describedby="recent-result">
     <label for="recent">Free · Latest 500</label>
@@ -36,9 +36,28 @@ appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&c
   </section>
   <section class="examples">
     <div class="wrap copy trip-help">
+      <section id="free-check" aria-labelledby="free-question">
+        {% include chapter-store.html %}
+        <h2 id="free-question">Can I search an old photo for free?</h2>
+        <p>Yes, if it’s among the newest 500 photos and videos you allow. PhotoSearcher counts them together by the date you took them.</p>
+        <details open>
+          <summary>I only allow 40 photos from one trip</summary>
+          <p>All 40 fit, even if the trip was in 2020. On first launch, choose limited access and select the trip photos. Let them finish indexing.</p>
+          <p><a href="{{ '/guides/private-photo-search-iphone/' | relative_url }}#two-photos">Try it with two sample photos</a> without sharing your own.</p>
+        </details>
+        <details>
+          <summary>I allow 500 newer items as well</summary>
+          <p>Those 500 take up the free spots. The 40 trip photos are still in Apple Photos. Pro is a one-time purchase if you want to search all 540 together.</p>
+          <p><a href="#compare-trip">Compare Free and Pro</a> in our separate 565-photo example.</p>
+        </details>
+        <details>
+          <summary>I left the photo out of my selection</summary>
+          <p>Even Pro can’t search it. With limited access, open <strong>Settings → Manage Selected Photos</strong> in PhotoSearcher and add it. The same 500-item limit applies on Free.</p>
+          <p><a href="{{ '/support/' | relative_url }}#selected-photos">See how to change your selection</a>.</p>
+        </details>
+      </section>
       <h2>When is Pro worth it?</h2>
-      <p>This sample library contains only photos. In your library, photos and videos count together toward the free limit of 500, ordered by capture date. For an older trip, first check that PhotoSearcher has access to the photos. Try the year and city to see how many older pictures fit.</p>
-      <p>Pro lets you search every photo you allow. Keep your search open after you buy or restore Pro. Results update as your iPhone indexes older pictures. Photos stored in iCloud may need time to download.</p>
+      <p>Pro lets you search all the photos and videos you allow. Keep your search open after you buy or restore Pro. Results update as your iPhone indexes older pictures. Photos stored in iCloud may need time to download.</p>
       <p>A date and place can narrow the search, but the scene can vary. Look at the last photo in our Pro example. It shows fog.</p>
       <p><a href="{{ '/assets/screens/older-offer.webp' | relative_url }}">See the one-time purchase screen</a> · No subscription. Your local price appears in the app.</p>
     </div>

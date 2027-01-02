@@ -13,7 +13,7 @@
   {% if include.cafe %}
   <p class="place-el" lang="el">Δωρεάν αναζήτηση στα 500 πιο πρόσφατα στοιχεία (φωτογραφίες και βίντεο) στα οποία επιτρέπετε την πρόσβαση. Εφάπαξ αγορά για τα παλαιότερα.</p>
   {% endif %}
-  <p{% if include.cafe %} class="place-en"{% endif %}>Free for the newest 500 photos and videos you allow.<br>Older items · $1.99 once&nbsp;(US).{% if include.scan %}<span class="scan-hint">Scan with your iPhone <span aria-hidden="true">→</span></span>{% endif %}</p>
+  <p{% if include.cafe %} class="place-en"{% endif %}>Free for the newest 500 photos and videos you allow.<br>Older items · $1.99 once&nbsp;(US).{% if include.scan %} <a class="free-explainer" href="{{ '/guides/search-older-iphone-photos/' | relative_url }}?ps_from=scopehome#free-check">What counts?</a><span class="scan-hint">Scan with your iPhone <span aria-hidden="true">→</span></span>{% endif %}</p>
   {% if include.scan %}
   <img class="store-code" src="{{ '/assets/home-app-store.svg' | relative_url }}" width="98" height="98" loading="lazy" alt="QR code for PhotoSearcher on the App Store">
   {% endif %}
