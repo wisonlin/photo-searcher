@@ -61,14 +61,14 @@ samples:
 ---
 <article class="month-guide wrap" lang="es">
   <header>
-    <p class="eyebrow">Fotos del iPhone · Búsqueda en español</p>
+    <p class="eyebrow">Fotos del iPhone · <a hreflang="en" lang="en" href="{{ '/guides/search-camera-roll-with-ai/' | relative_url }}">English</a></p>
     <div class="query-target">
       <h1>El café <em>en la playa</em></h1>
       <img src="{{ page.share_image | relative_url }}" alt="{{ page.share_alt | escape }}" width="108" height="108">
     </div>
-    <p class="lead">Recuerdas el hielo y el mar, pero se te olvidó la fecha. ¿Qué escribirías para encontrar esta foto entre las de la cafetería?</p>
+    <p class="lead">Recuerdas el hielo y el mar, pero se te olvidó la fecha. ¿Qué pista usarías para encontrar el vaso? Practica aquí con seis fotos de ejemplo, sin instalar nada ni subir fotos.</p>
   </header>
-  {% include query-comparison.html folder="cafe-es" title="Prueba otra pista" legend="Elige una frase para ver el resultado con las mismas seis fotos." caption="PhotoSearcher 2.8.13 · Simulador de iPhone" jump="Probar con estas seis fotos en mi iPhone ↓" %}
+  {% include query-comparison.html folder="cafe-es" title="Prueba otra pista" legend="¿Qué foto saldrá primero? Elige una frase para ver el resultado que obtuvimos." caption="PhotoSearcher 2.8.13 · Simulador de iPhone" jump="Probar con estas seis fotos en mi iPhone ↓" %}
   <div class="month-actions">{% include download.html %}</div>
   <section class="month-method">
     <h2>Si solo recuerdas la escena</h2>
@@ -78,6 +78,7 @@ samples:
       <li>Si aparece <strong lang="en">No clear match</strong>, revisa las miniaturas. Toca <strong lang="en">Edit Search</strong> y prueba con un detalle que distinga la foto de las demás. También puedes <a href="#idioma">probar la misma frase sin cambiar una letra</a>.</li>
     </ol>
     <p>Repetimos las dos búsquedas con «taza» en orden inverso y obtuvimos los mismos resultados. Con «cafe con hielo» y «café con hielo» el vaso quedó primero en ambos casos. La tilde por sí sola no garantiza un mejor resultado.</p>
+    <p>¿Practicas con alguien? Una persona puede elegir <strong>cafe con hielo</strong> aquí y la otra, <strong lang="en">iced coffee</strong> en el <a hreflang="en" href="{{ '/guides/search-camera-roll-with-ai/' | relative_url }}">ejercicio en inglés</a>. ¿En qué lugar aparece el vaso en cada búsqueda?</p>
     <div class="copy" id="girasoles">
       <h3>Ahora busca los girasoles</h3>
       <p>Entre las seis fotos hay dos ramos. ¿Qué color los distingue?</p>
