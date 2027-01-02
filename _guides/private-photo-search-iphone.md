@@ -2,6 +2,7 @@
 layout: page
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_privacy_web_20261227&mt=8"
 guide: 4
+index_example: true
 title: How to search iPhone photos without uploading your library
 description: Try a private search with two sample photos. See when PhotoSearcher may need iCloud downloads if you use Optimize iPhone Storage.
 thumbnail: tram
@@ -13,7 +14,7 @@ caption: The two photos look square in Library. Open the closer view of the tram
 ---
 PhotoSearcher builds a search index on your iPhone. You can search your camera roll without creating a PhotoSearcher account or sending your library to a photo search service.
 
-Have a large library? [See what you can search while the first scan runs](#first-search).
+Have a large library? [Start searching during the first scan](#first-search) or [see what happens when you add a video](#one-more).
 
 ## Try it with just two photos
 {: #two-photos }
@@ -37,6 +38,19 @@ In **Library**, tap the gear → **Search index status**. Suppose you allow 10,0
 - **500** is the free limit, counting photos and videos together by capture date, newest first. The other 9,500 appear under **Older items (Pro)**. Waiting longer won’t add them to free search.
 
 The time depends on your iPhone and which previews need downloading. Keep PhotoSearcher on screen while it works. Switching apps pauses the scan. For a small first test, [allow just the two tram photos](#two-photos).
+
+{% include one-more.html %}
+
+## Do I need to rebuild the index for new photos?
+{: #update-index }
+
+No. A regular update checks which items are in range and reuses the entries it already has. For the new video above, that leaves just one cover to index.
+
+1. If you use Limited Access, [include the new item in your selection]({{ '/support/#selected-photos' | relative_url }}).
+2. In **Library**, tap the gear. If **Automatic indexing** is off, tap **Update search index**. Otherwise, open **Search index status** to check progress.
+3. Keep PhotoSearcher open while it works. For a video, try a detail you see on [its cover]({{ '/guides/find-video-by-cover-iphone/' | relative_url }}).
+
+**Rebuild search index** clears the local index and starts over. It keeps the same access and free limit. A [one-time Pro purchase]({{ '/guides/search-older-iphone-photos/' | relative_url }}) includes older items you allow.
 
 ## Does PhotoSearcher need every full-size iCloud original?
 {: #icloud-indexing }

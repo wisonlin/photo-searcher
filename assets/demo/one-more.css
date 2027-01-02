@@ -1,0 +1,31 @@
+#one-more { margin-top: 40px; scroll-margin-top: 14px; }
+#one-more h2 { margin-top: 0; line-height: 1.16; text-wrap: balance; }
+#one-more fieldset { margin: 20px 0 12px; padding: 0; border: 0; min-width: 0; }
+#one-more legend { font-weight: 650; padding: 0 0 9px; }
+.index-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.index-choices input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.index-choices label {
+  display: grid; place-items: center; padding: 9px 12px; min-height: 48px; text-align: center;
+  font-size: 16px; font-weight: 600; line-height: 1.3; cursor: pointer;
+  border-radius: 12px; border: 1px solid var(--line); background: white;
+}
+.index-choices input:checked + label { background: var(--ink); color: white; border-color: var(--ink); }
+.index-choices input:focus-visible + label { outline: 3px solid var(--rust); outline-offset: 2px; }
+.index-effect {
+  grid-column: 1 / -1; display: flex; align-items: center; gap: 16px;
+  background: #f7eadf; padding: 14px; border-radius: 12px; font-size: 16px; line-height: 1.43;
+}
+.index-effect img { width: min(26%, 90px); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 8px; }
+.index-effect strong { display: block; margin-bottom: 3px; font-size: 18px; }
+#old-photo:checked ~ .index-effect { background: #e2efe3; }
+#new-clip:checked ~ .index-effect #photo-change, #old-photo:checked ~ .index-effect #clip-change { display: none; }
+@media (max-width: 480px) {
+  #one-more h2 { font-size: 25px; }
+  #one-more p { font-size: 16px; line-height: 1.4; }
+  #one-more fieldset { margin-top: 12px; }
+  .index-choices label { padding: 9px 6px; font-size: 15px; }
+  .index-effect { padding: 12px; gap: 12px; font-size: 15px; }
+}
+@media (forced-colors: active) {
+  .index-choices input:checked + label { border: 3px solid Highlight; }
+}

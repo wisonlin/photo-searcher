@@ -1,0 +1,20 @@
+<section id="one-more" aria-labelledby="one-more-heading">
+  {% include chapter-store.html %}
+  <h2 id="one-more-heading">Why did a photo drop out of free search?</h2>
+  <p>Imagine PhotoSearcher has indexed 500 items. This tram photo is the oldest. You allow one more item.</p>
+  <fieldset>
+    <legend>What did you add?</legend>
+    <div class="index-choices">
+      <input type="radio" id="new-clip" name="added-item" aria-describedby="clip-change" checked>
+      <label for="new-clip">A video you just shot</label>
+      <input type="radio" id="old-photo" name="added-item" aria-describedby="photo-change">
+      <label for="old-photo">A photo older than this one</label>
+      <div class="index-effect" aria-live="polite" aria-atomic="true">
+        <img src="{{ '/assets/photos/tram.webp' | relative_url }}" loading="lazy" alt="Yellow tram" width="90" height="90">
+        <span id="clip-change"><strong>Tram · 501st</strong>Outside free search. The new clip takes a spot. The tram stays in Apple Photos.</span>
+        <span id="photo-change"><strong>Tram · 500th</strong>Still searchable. The older photo comes last, even if you saved it today.</span>
+      </div>
+    </div>
+  </fieldset>
+  <p>Photos and videos share the same 500 spots. PhotoSearcher uses the capture date stored in Photos. <a href="#update-index">How to update your index</a></p>
+</section>
