@@ -44,6 +44,7 @@
     ['cameraclublwv.org', 'lwvclass', '20270102'],
     ['artmorph.org', 'artmorph', '20270102'],
     ['videoconsortium.org', 'vconsort', '20270102'],
+    ['guides.ire.org', 'ireguide', '20270102'],
     ['theumva.org', 'umva', '20270102'],
     ['appleworldhellas.com', 'awh_web', '20270101'],
     ['dovelyne.com', 'dov_web', '20270101'],

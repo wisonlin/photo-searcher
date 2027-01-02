@@ -66,3 +66,5 @@ Try **Search by Address** with the street and city. Check the map pin against th
 If only a photo from that session has a location, open it and tap the **calendar**. Check **± 30 min**, then **All Day**. Look for a duration on the thumbnail. An iCloud video may need to download before it plays.
 
 [See how a 06:12 photo led us to a 06:14 video with no map pin]({{ '/guides/find-iphone-video-without-location/' | relative_url }}).
+
+[Compare two silent clips and check the location before you caption one]({{ '/guides/find-iphone-video-without-location/#field' | relative_url }}).

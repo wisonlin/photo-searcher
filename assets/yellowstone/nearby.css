@@ -1,6 +1,33 @@
 /* This guide doubles as a one-page reference away from a computer. */
 .trip-handoff img{height:auto}
+#field{scroll-margin-top:12px;border-top:1px solid var(--line);margin-top:38px;padding-top:14px}
+#field h2{margin-top:7px}
+#field p{font-size:16px;line-height:1.48}
+#field figcaption{max-width:none;margin:0}
+#field+.download{margin-top:18px}
+.field-photo{display:flex;gap:5%;align-items:center}
+.field-photo img{width:50%;height:auto;border-radius:12px}
+.field-photo strong{display:block;color:var(--ink)}
+.field-photo figcaption{font-size:clamp(14px,2vw,17px);color:var(--muted)}
+.field-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.field-pair figcaption{font-weight:650;font-size:15px}
+.field-pair video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;margin:5px auto 1px;background:var(--ink)}
+.field-pair a{display:inline-block;font-size:14px;padding-block:8px}
+#field #field-note{color:var(--muted);font-size:13px;margin-top:0}
+#field details{background:#eff2ed;border-radius:12px;padding:0 16px}
+#field summary{cursor:pointer;font-weight:650;padding:12px 0;line-height:1.4}
+#field summary:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+#field details p{margin:0;padding-bottom:14px}
+#field details p:first-of-type{padding-top:6px}
+@media(max-width:370px){
+  .field-pair{gap:8px}
+  .field-pair figcaption,.field-pair a{font-size:13px}
+  #field h2{font-size:25px}
+  #field p{font-size:15px;line-height:1.4}
+  #field summary{font-size:15px}
+}
 @media print {
+  #field,.walkthrough header p:has(a[href="#field"]){display:none}
   @page{margin:13mm}
   body{background:white;color:#142724}
   body::before,.top nav,.trip-notes,.walkthrough .eyebrow,footer,.guides,.walk-steps label,.walk-steps input{display:none}

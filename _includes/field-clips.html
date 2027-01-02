@@ -1,0 +1,34 @@
+{% assign footage = '/assets/yellowstone/' | relative_url %}
+<section id="field" aria-labelledby="field-title">
+  <span class="eyebrow">Field exercise · No app needed</span>
+  <h2 id="field-title">Which clip goes with this photo?</h2>
+  <figure class="field-photo">
+    <img loading="lazy" width="1280" height="720" src="{{ footage }}graze.jpg" alt="Close-up of a bison grazing among tall green stems.">
+    <figcaption><strong>06:12 · Photo</strong>Pin near Bozeman<br>May 12, 2024</figcaption>
+  </figure>
+  <p>Find the close-up filmed just after this photo. Neither video has GPS. Can you use the photo’s location in your caption?</p>
+  <div class="field-pair">
+    <figure>
+      <figcaption id="early-clip">06:14 · 6 seconds</figcaption>
+      <video controls playsinline muted preload="none" width="960" height="540" poster="{{ footage }}graze-frame.webp" aria-labelledby="early-clip" aria-describedby="field-note">
+        <source src="{{ footage }}graze.mp4" type="video/mp4">
+      </video>
+      <a href="{{ footage }}graze.mp4">Open 06:14 clip</a>
+    </figure>
+    <figure>
+      <figcaption id="late-clip">08:40 · 10 seconds</figcaption>
+      <video controls playsinline muted preload="none" width="960" height="540" poster="{{ footage }}bison-frame.webp" aria-labelledby="late-clip" aria-describedby="field-note">
+        <source src="{{ footage }}bison.mp4" type="video/mp4">
+      </video>
+      <a href="{{ footage }}bison.mp4">Open 08:40 clip</a>
+    </figure>
+  </div>
+  <p id="field-note">Silent footage by NPS / Neal Herbert. We assigned the library times, date and map pin for this exercise.</p>
+  <details>
+    <summary>Check the shot and the source</summary>
+    <p><strong>06:14 is the close-up.</strong> It’s two minutes from the photo in this library. Look for the bison’s horn in the tall grass. The 08:40 clip shows the herd from a distance.</p>
+    <p><strong>Check the source before using the pin.</strong> The sample pin near Bozeman would give you the wrong caption. The National Park Service lists Lamar Valley in Yellowstone National Park for both <a href="https://www.nps.gov/media/video/view.htm?id=FDC8AC8C-155D-451F-6709D7392955B151">Bison grazing</a> and <a href="https://www.nps.gov/media/video/view.htm?id=FD5CDC9C-155D-451F-67CEF3254947F134">Bison herd</a>. The records give different creation dates, July 29 and July 31, 2014.</p>
+    <p>For your own footage, compare the clip with your notes or the original source before publishing a place or date. If you can’t confirm it, leave it out.</p>
+  </details>
+  <p><a href="#try-it-with-your-own-trip">Try the same search on your iPhone</a> with Apple Photos or PhotoSearcher.</p>
+</section>

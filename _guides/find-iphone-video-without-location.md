@@ -12,6 +12,8 @@ share_image: /assets/yellowstone/graze-still.webp
 share_alt: A bison grazes in tall grass at Yellowstone.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_nogps_web_20261231&mt=8"
 lead: The photo from your trip has a map pin. The video you took two minutes later doesn’t. Open the photo and use its time to find the clip.
+trial: Compare two clips and check the location
+trial_anchor: field
 credit: Duo cover display · Yellowstone footage · Dates and map pins set for this example
 steps:
   - label: City
@@ -66,3 +68,5 @@ If neither item has a pin, try [describing the video cover]({{ '/guides/find-vid
 We used three photos and three silent clips on iPhone Duo and iPhone 17 Pro simulators. The [public-domain footage and stills]({{ '/guides/find-video-by-cover-iphone/#bison-sources' | relative_url }}) come from Yellowstone National Park. We set example times on all six items and placed pins near Bozeman on just the photos. Those details exist only in the test library.
 
 </div>
+
+{% include field-clips.html %}
