@@ -1,0 +1,12 @@
+.calendar-query{border:0;min-inline-size:0;max-width:29rem;margin:24px 0;padding:0}
+.calendar-query legend{padding:0 0 10px;font-weight:600}
+.calendar-input,.calendar-result{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.calendar-query select,.calendar-query button{min-height:46px;font:inherit;border-radius:10px;cursor:pointer}
+.calendar-query select{flex:1;padding:4px 8px;border:1px solid #758982;color:var(--ink);background-color:white}
+.calendar-query:lang(en) select:first-child{flex:2}
+.calendar-result{margin-top:12px;background:#e8efeb;border-radius:14px;padding:10px 12px;justify-content:space-between}
+.calendar-query output{color:var(--ink);font-size:20px;font-weight:600;-webkit-user-select:all;user-select:all}
+.calendar-query button{border:0;padding:4px 16px;background:var(--ink);color:white;font-weight:600}
+.calendar-query button:disabled{opacity:.5;cursor:default}
+.calendar-query :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.calendar-query [role=status]{color:var(--muted);font-size:16px;margin-top:6px}

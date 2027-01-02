@@ -5,6 +5,7 @@ title: Find iPhone photos from the same date in different years
 description: "Remember the birthday but forgot the year? Search for December 22 to see photos and videos from that date across years. Add a year to check one day."
 thumbnail: bison
 query_practice: true
+calendar_query: true
 share_image: /assets/yellowstone/snow-frame.webp
 share_alt: A bison pushes snow aside with its head at Yellowstone.
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_samedate_web_20270102&mt=8"
@@ -34,12 +35,14 @@ searches:
   {% include query-comparison.html folder="same-date" title="Compare three searches" legend="Tap a search to switch screenshots. This page can’t see your photos." caption="PhotoSearcher 2.8.14 test build · iPhone simulator · Sample dates" jump="Try two clips on your iPhone ↓" %}
   <div class="month-actions">{% include download.html %}</div>
   <section class="month-method">
-    <h2>Find a birthday or anniversary</h2>
+    <h2 id="same-date">Find a birthday or anniversary</h2>
     <ol>
       <li>Open PhotoSearcher 2.8.14 or later. In the search field, type the month and day, like <strong>December 22</strong>. That brings up the same date in every year the app has indexed.</li>
       <li>Read the dates below the thumbnails. To narrow it down, add the year, like <strong>December 22 2025</strong>.</li>
       <li>Off by a day? Try <a href="{{ '/guides/iphone-photos-by-month/' | relative_url }}"><strong>in December</strong></a>. If you remember what was in the picture, try <strong>dog in December</strong>.</li>
     </ol>
+    <p>Does 3/4 mean March 4 or April 3? Pick your date and copy the words into PhotoSearcher.</p>
+    {% include calendar-query.html %}
     <p>If a photo is missing, check its date in Apple Photos. A saved copy may have a different date. Check <a href="{{ '/support/#selected-photos' | relative_url }}">which photos you allowed</a> and let indexing finish.</p>
     <p>Search runs on your iPhone. Free search covers your newest 500 allowed photos and videos combined, by capture date. Searching <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">older items</a> takes a one-time purchase.</p>
   </section>

@@ -1,0 +1,24 @@
+{% assign months = "January February March April May June July August September October November December" | split: " " %}
+{% assign japanese = false %}
+{% if page.lang == 'ja' %}{% assign japanese = true %}{% endif %}
+<fieldset class="calendar-query" hidden>
+  <legend>{% if japanese %}月日を選んで検索語をコピー{% else %}Pick a month and day{% endif %}</legend>
+  <div class="calendar-input">
+    <select aria-label="{% if japanese %}月{% else %}Month{% endif %}">
+      {% for month in months %}<option value="{{ month }}"{% if forloop.last %} selected{% endif %}>{% if japanese %}{{ forloop.index }}月{% else %}{{ month }}{% endif %}</option>{% endfor %}
+    </select>
+    <select aria-label="{% if japanese %}日{% else %}Day{% endif %}">
+      <option value="" disabled>{% if japanese %}日を選択{% else %}Day{% endif %}</option>
+      {% for day in (1..31) %}<option value="{{ day }}"{% if day == 22 %} selected{% endif %}>{{ day }}{% if japanese %}日{% endif %}</option>{% endfor %}
+    </select>
+  </div>
+  <div class="calendar-result">
+    <output lang="en" aria-label="{% if japanese %}英語の検索語{% else %}Search text{% endif %}">December 22</output>
+    <button type="button">{% if japanese %}コピー{% else %}Copy{% endif %}</button>
+  </div>
+  <div role="status"
+    data-copied="{% if japanese %}コピーしました。PhotoSearcherの検索欄に貼り付けてください。{% else %}Copied. Paste into the search field in PhotoSearcher.{% endif %}"
+    data-manual="{% if japanese %}上の英語を長押ししてコピーしてください。{% else %}Select the text above and copy it manually.{% endif %}"
+    data-missing="{% if japanese %}この月にある日を選び直してください。{% else %}Choose a day in this month.{% endif %}"></div>
+</fieldset>
+<script defer src="{{ '/assets/calendar-query.js' | relative_url }}"></script>
