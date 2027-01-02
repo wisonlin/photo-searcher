@@ -2,6 +2,7 @@
 
 Type [bridge in San Francisco 2020](https://wisonlin.github.io/photo-searcher/guides/iphone-photos-by-date-and-location/#bridge) to combine the scene, city and year. If you only remember a street, [look for photos taken near an address](https://wisonlin.github.io/photo-searcher/guides/find-job-photos-by-address/). PhotoSearcher searches the iPhone photos and videos you allow.
 
+- [Find the same date in different years](https://wisonlin.github.io/photo-searcher/guides/iphone-photos-same-date-across-years/) with two Yellowstone clips. The dates are for practice. Preserve the embedded UTC times when updating the downloads and check the local calendar dates in US time zones.
 - [Find similar photos](https://wisonlin.github.io/photo-searcher/guides/find-similar-photos-iphone/#closest) or [see what you took a few minutes earlier](https://wisonlin.github.io/photo-searcher/guides/find-photos-taken-minutes-apart-iphone/).
 - [Find a video by its cover](https://wisonlin.github.io/photo-searcher/guides/find-video-by-cover-iphone/) or [pick three travel photos to share](https://wisonlin.github.io/photo-searcher/guides/choose-photos-to-share-iphone/#choose-day).
 - [Compare a crop with the original](https://wisonlin.github.io/photo-searcher/guides/find-original-photo-from-crop-iphone/#try-the-tram) using two sample photos.

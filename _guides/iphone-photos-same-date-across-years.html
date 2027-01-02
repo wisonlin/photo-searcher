@@ -1,0 +1,63 @@
+---
+layout: default
+guide: 1.15
+title: Find iPhone photos from the same date in different years
+description: "Remember the birthday but forgot the year? Search for December 22 to see photos and videos from that date across years. Add a year to check one day."
+thumbnail: bison
+query_practice: true
+share_image: /assets/yellowstone/snow-frame.webp
+share_alt: A bison pushes snow aside with its head at Yellowstone.
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_samedate_web_20270102&mt=8"
+searches:
+  - key: day
+    query: December 22
+    result: Three years in one row
+    detail: One photo and two videos fall on December 22. Look under the eight-second video for the year.
+    alt: December 22 results include a photo from 2026, an eight-second video from 2025 and a six-second video from 2024.
+  - key: fixed
+    query: December 22 2025
+    result: Just the eight-second clip
+    detail: Adding 2025 leaves one video. The other two items are still in the library.
+    alt: The December 22 2025 search shows just the eight-second video of a bison in snow.
+  - key: month
+    query: in December
+    result: Five items across three years
+    detail: Two more photos appear. Try the whole month if the party might have been a day early or late.
+    alt: December results include photos from December 21 and 23 as well as the three items from December 22.
+---
+<article class="month-guide december-guide wrap">
+  <header>
+    <p class="eyebrow">Search by month and day · iPhone</p>
+    <h1>December 22. <em>Which year?</em></h1>
+    <p class="lead">For a birthday, start with just the month and day. Can you spot the year on the <strong>8-second bison video</strong>?</p>
+  </header>
+  {% include query-comparison.html folder="same-date" title="Compare three searches" legend="Tap a search to switch screenshots. This page can’t see your photos." caption="PhotoSearcher 2.8.14 test build · iPhone simulator · Sample dates" jump="Try two clips on your iPhone ↓" %}
+  <div class="month-actions">{% include download.html %}</div>
+  <section class="month-method">
+    <h2>Find a birthday or anniversary</h2>
+    <ol>
+      <li>Open PhotoSearcher 2.8.14 or later. In the search field, type the month and day, like <strong>December 22</strong>. That brings up the same date in every year the app has indexed.</li>
+      <li>Read the dates below the thumbnails. To narrow it down, add the year, like <strong>December 22 2025</strong>.</li>
+      <li>Off by a day? Try <a href="{{ '/guides/iphone-photos-by-month/' | relative_url }}"><strong>in December</strong></a>. If you remember what was in the picture, try <strong>dog in December</strong>.</li>
+    </ol>
+    <p>If a photo is missing, check its date in Apple Photos. A saved copy may have a different date. Check <a href="{{ '/support/#selected-photos' | relative_url }}">which photos you allowed</a> and let indexing finish.</p>
+    <p>Search runs on your iPhone. Free search covers your newest 500 allowed photos and videos combined, by capture date. Searching <a href="{{ '/guides/search-older-iphone-photos/' | relative_url }}">older items</a> takes a one-time purchase.</p>
+  </section>
+  <section class="month-practice" id="practice">
+    <h2>Try it with just two videos</h2>
+    <p>The screenshots use six items. For a smaller test, download these two silent MP4 clips. We set the dates for this exercise.</p>
+    <ul>
+      <li><a href="{{ '/assets/demo/same-date/snow-2025.mp4' | relative_url }}" download>Snow · 8 seconds · 812 KB</a></li>
+      <li><a href="{{ '/assets/demo/same-date/graze-2024.mp4' | relative_url }}" download>Grazing · 6 seconds · 1.2 MB</a></li>
+    </ul>
+    <ol>
+      <li>In Files, open each download, tap Share and choose Save Video. In Photos, swipe up on each clip. Check for <strong>Dec 22, 2025</strong> on Snow and <strong>Dec 22, 2024</strong> on Grazing. If the dates changed, adjust only the sample copies.</li>
+      <li>On first launch, give PhotoSearcher limited access to just these clips. Wait for both to finish indexing.</li>
+      <li>Search <strong>December 22</strong>. Expect both clips. Add <strong>2025</strong> and only Snow should remain.</li>
+    </ol>
+    <p>Got a different count? <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20two%20bison%20clips">Tell us which step and how many clips appeared</a>. Keep your photos private.</p>
+    <p><a href="{{ '/guides/find-video-by-cover-iphone/#bison-sources' | relative_url }}">Yellowstone footage</a> by Neal Herbert, National Park Service. Public domain.</p>
+    {% include download.html %}
+  </section>
+</article>
+{% include guides.html %}

@@ -8,6 +8,11 @@ description: Get help with PhotoSearcher indexing, iCloud Photos, missing locati
 
 For help, email [{{ site.email_address }}](mailto:{{ site.email_address }}). Include your iOS version, PhotoSearcher version and the steps that led to the issue. You don’t need to send personal photos, private searches or exact addresses.
 
+## What if I remember the birthday but not the year?
+{: #same-date }
+
+In PhotoSearcher 2.8.14 or later, type **December 22** to find that date across years. Type **December 22 2025** to see only that day. [Compare the results with two sample videos]({{ '/guides/iphone-photos-same-date-across-years/' | relative_url }}). If an older year is missing, check the date in Photos and [which items you allowed](#selected-photos). Free search covers the latest 500 allowed photos and videos combined.
+
 ## Can I search while my photos are still indexing?
 {: #first-search }
 

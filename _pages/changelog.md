@@ -1,8 +1,15 @@
 ---
 layout: page
 title: What’s new in PhotoSearcher
-description: Update to PhotoSearcher 2.8.13 to change which photos and videos you allow without giving access to your entire library.
+description: "PhotoSearcher 2.8.14 finds the same date across different years and shows capture times on older shots in the 30-minute view."
 ---
+## Version 2.8.14 · January 2, 2027
+
+- [Search December 22 across the years]({{ '/guides/iphone-photos-same-date-across-years/' | relative_url }}) to find photos and videos taken on that date. Add a year to narrow it down to one day.
+- In the **± 30 min** view, older shots now show the time too. When the window crosses midnight, each thumbnail shows its date.
+- **Add to album** now names the destination, making it easier to tell apart from **Save search**.
+- Video thumbnails fit the wider screen when you unfold an iPhone Duo.
+
 ## Version 2.8.13 · December 31, 2026
 
 Fixed a crash that could occur when you changed your selection with Limited Access. Open **Settings** → **Manage Selected Photos** in PhotoSearcher to [choose which photos and videos to include]({{ '/support/#selected-photos' | relative_url }}). Removing them from the selection keeps them in Apple Photos.

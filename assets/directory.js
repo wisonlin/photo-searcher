@@ -12,6 +12,7 @@
     ['macdailynews.com', 'macdaily', '20270101'],
     ['bilt.me', 'bilt_web', '20270102'],
     ['ecomstackai.com', 'ecomstack', '20270102'],
+    ['vikalp.net', 'vikalp_web', '20270102'],
     ['peplio.com', 'pepliohub', '20270102'],
     ['creatoraihub.io', 'caihub', '20270102'],
     ['creatorandtools.com', 'ctools', '20270101'],
