@@ -14,6 +14,7 @@
     ['ecomstackai.com', 'ecomstack', '20270102'],
     ['vikalp.net', 'vikalp_web', '20270102'],
     ['peplio.com', 'pepliohub', '20270102'],
+    ['idropnews.com', 'idrop', '20270102'],
     ['creatoraihub.io', 'caihub', '20270102'],
     ['creatorandtools.com', 'ctools', '20270101'],
     ['podwires.com', 'podwires', '20270101'],
