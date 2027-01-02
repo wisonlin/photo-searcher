@@ -87,7 +87,7 @@ On first launch, tap **Choose Photo Access**, then choose limited access or **Se
 {: #selected-photos }
 
 - **First time?** Tap **Choose Photo Access**, then choose limited access or **Select Photos**, depending on your iOS version. [Sort by Added](#sort-by-added) if available, select the pictures you need and confirm.
-- **Already using Limited Access?** In PhotoSearcher 2.8.13, open **Settings** → **Manage Selected Photos**. Keep the pictures you still need selected, add the others and confirm. If the library is empty, you can open the picker there too. [Still on 2.8.12?](#picker)
+- **Already using Limited Access?** In PhotoSearcher 2.8.13 or later, open **Settings** → **Manage Selected Photos**. Keep the pictures you still need selected, add the others and confirm. If the library is empty, you can open the picker there too. [Still on 2.8.12?](#picker)
 - **Photo access is off?** Tap **Open System Settings** in PhotoSearcher. You can also go to iPhone **Settings** → **Privacy & Security** → **Photos** → **PhotoSearcher** to change access.
 
 **What if I don’t know which photo to allow?** Start with a small group from the trip or event you remember. If you’re using a screenshot as a reference, include it too. A screenshot alone gives the app nothing else to compare it with. You can [try this with three sample images]({{ '/guides/find-original-photo-from-crop-iphone/#try-chat' | relative_url }}) and keep your own pictures private.

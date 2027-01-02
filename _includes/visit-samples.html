@@ -1,17 +1,21 @@
 <section class="wrap visit-kit" id="visit-samples" aria-labelledby="visit-title" data-exercise>
   <div class="copy">
     <h2 id="visit-title">Try the café search on your iPhone</h2>
-    <p>Try it for free with five AI-generated photos. We set the dates and added map pins to all but one. Can you find the pastries?</p>
+    <p>Save these five AI-generated photos. We set the dates. Only the pastries have no map pin.</p>
     <div class="visit-strip" data-samples>
       {% for photo in page.visit_samples %}
       <img src="{{ '/assets/demo/visit/visit-' | append: photo.file | append: '.jpg' | relative_url }}" width="306" height="306" loading="lazy" alt="{{ photo.alt | escape }}">
       {% endfor %}
     </div>
-    {% include save-samples.html count=5 hint="visit-save-hint" handoff="visit-qr" qr_size=159 %}
+    {% include save-samples.html count=5 button="Open the share sheet" hint="visit-save-hint" handoff="visit-qr" qr_size=159 %}
   </div>
   <div class="copy">
+    <div class="visit-store">
+      <a href="{{ page.appstore_link | escape }}"><img src="{{ '/assets/appstore.png' | relative_url }}" width="158" height="54" alt="Download PhotoSearcher on the App Store"></a>
+      <p>Search all five for free in PhotoSearcher.</p>
+    </div>
     <ol>
-      <li>Save all five images. In <a href="{{ page.appstore_link | escape }}">PhotoSearcher</a>, <a href="{{ '/support/#selected-photos' | relative_url }}">allow just these five</a>. You can leave your own photos unselected. Try <a href="{{ '/support/#sort-by-added' | relative_url }}">sorting by Added</a> in the picker. Wait for indexing to finish.</li>
+      <li>First time? In PhotoSearcher, tap <strong>Choose Photo Access</strong> and <a href="{{ '/support/#selected-photos' | relative_url }}">allow just these five</a>. Try <a href="{{ '/support/#sort-by-added' | relative_url }}">sorting by Added</a> if needed. Wait for indexing to finish.</li>
       <li>Tap the search field, choose <strong>Search by Address</strong> and enter this spot in Seattle. Tap the matching location.
         <div class="visit-pin">
           <code>47.60042, -122.31532</code>
