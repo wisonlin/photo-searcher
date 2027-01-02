@@ -1,0 +1,58 @@
+---
+layout: null
+permalink: /first-look/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>First impressions · Three iPhone screenshots</title>
+  <link rel="canonical" href="{{ site.canonical_root }}/first-look/">
+  <link rel="stylesheet" href="./look.css">
+  <script src="./look.js" defer></script>
+</head>
+<body>
+  <main>
+    <section id="intro" hidden>
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <p class="label">First impressions</p>
+      <h1 tabindex="-1">Three iPhone screenshots</h1>
+      <p>Take a quick look, then tell us what you remember. There’s no right answer.</p>
+      <div class="actions">
+        <button id="start">Show for 5 seconds</button>
+        <button id="browse" class="quiet">Take my time</button>
+      </div>
+      <p class="note" role="status">No install or sign-in. This page doesn’t record your answers.</p>
+    </section>
+    <section id="screens" aria-label="iPhone screenshots" tabindex="-1">
+      <div class="strip">
+        <img width="640" height="1387" src="./1.webp" alt="Find the original from a screenshot. A dog with a tennis ball on the beach.">
+        <img width="640" height="1387" src="./2.webp" alt="One photo. The whole day. Twelve photos of the coast, the dog and the beach.">
+        <img width="640" height="1387" src="./4.webp" alt="Find a video by its thumbnail. A six-second bison video and related clips.">
+      </div>
+      <button hidden id="done" class="quiet">I’m ready to answer</button>
+    </section>
+    <section id="recall">
+      <p class="label">Your first impression</p>
+      <h2 tabindex="-1">What would you try first?</h2>
+      <p>Where would you expect the results to come from? Was there a detail that gave you that impression?</p>
+      <p class="note">Reply to whoever shared this link or email us a sentence. Please leave out personal photos.</p>
+      <div class="actions">
+        <a id="email" class="button" href="mailto:{{ site.email_address }}?subject=First%20impression%20%28B%29">Email the team</a>
+        <button hidden id="again" class="quiet">Look again</button>
+      </div>
+      <details>
+        <summary>See what the app does</summary>
+        <p>PhotoSearcher looks in the photos and videos you let it access in Apple Photos. Pick a photo and tap <strong>View That Day</strong> to see what else you shot that day.</p>
+        <p id="example">To find a similar video, <strong>More Like This</strong> compares the cover image. It can miss an action halfway through a clip.</p>
+        <p>Search your newest 500 accessible photos and videos combined for free. A one-time purchase unlocks older items.</p>
+        <a id="store" href="{{ site.appstore_link | replace: 'ps_organic_web_20261116', 'ps_firstlook_20270102' | escape }}">View PhotoSearcher on the App Store ↗</a>
+        <p class="note">These are sample screens. The beach photos are AI-generated. <span id="credit">Bison footage by <a href="https://www.nps.gov/media/video/view.htm?id=FDC8AC8C-155D-451F-6709D7392955B151">NPS / Neal Herbert</a>.</span></p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

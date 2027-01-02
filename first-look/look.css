@@ -1,0 +1,31 @@
+:root { font: 100%/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; color: #102240; background: #f5f8ff; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+main { min-height: 100vh; min-height: 100svh; display: grid; align-content: center; padding: 18px 0; }
+section { margin: auto; width: min(86vw, 32rem); }
+h1, h2 { font-size: clamp(2rem, 7vw, 3.25rem); letter-spacing: -.05em; line-height: 1.04; text-wrap: balance; margin: .3em 0 .45em; }
+p { margin: 1em 0; font-size: 1.1rem; }
+.label { color: #1852c7; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; }
+.mark { display: flex; gap: 4px; margin-bottom: 26px; }
+.mark i { width: 22px; height: 43px; background: #1453df; border-radius: 5px; }
+.mark i:nth-child(2) { background: #8fbfff; }
+.mark i:last-child { background: #ffcf5b; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 1.65em 0 1em; }
+button, .button { display: inline-block; padding: 13px 20px; border: 0; border-radius: 14px; font: inherit; font-weight: 650; background: #174ecf; color: white; text-decoration: none; text-align: center; cursor: pointer; }
+.quiet { background: #e4edff; color: #12398c; }
+:is(button, .button):hover { filter: brightness(.95); }
+:is(button, a, summary):focus-visible { outline: 3px solid #284696; outline-offset: 3px; }
+[tabindex="-1"]:focus { outline: none; }
+.note { color: #51617c; font-size: .93rem; }
+#screens { width: min(96vw, 58rem, 119svh); text-align: center; }
+.strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4%; }
+img { width: 100%; height: auto; border-radius: min(3vw, 24px); box-shadow: 0 5px 20px #061d5421; }
+#done { margin-top: 18px; }
+details { border-top: 1px solid #cbd6ea; margin-top: 2rem; }
+summary { cursor: pointer; padding: 1em 0; font-weight: 600; }
+details p { margin: 0 0 1em; font-size: 1rem; }
+details .note { margin-top: 2em; }
+a { color: #1249c0; text-underline-offset: .2em; }
+@media (max-width: 460px) { .actions > * { width: 100%; } }
+@media (orientation: landscape) and (max-height: 550px) { #screens { width: min(96vw, 99svh); } }
