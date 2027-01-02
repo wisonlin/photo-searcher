@@ -27,6 +27,7 @@
   items:
     - find-video-by-cover-iphone
     - find-iphone-videos-by-month
+    - sort-iphone-videos-by-length
     - find-iphone-video-without-location
 - id: guide-share
   label: Pick & share

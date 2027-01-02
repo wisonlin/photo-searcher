@@ -67,6 +67,9 @@
  .december-guide>.month-demo input:checked+label+p+figure{order:1}
  .month-guide:is(:lang(fr),.description-guide) .month-demo input:checked+label+.month-note,
  .december-guide>.month-demo input:checked+label+.month-note{order:2}
+ .duration-guide>.month-demo input:checked+label+.month-note{order:1;margin:4px 0 10px}
+ .duration-guide>.month-demo input:checked+label+p+figure{order:2}
+ .duration-guide .month-note strong{font-variant-numeric:tabular-nums}
  .month-guide:is(:lang(fr),.description-guide) .month-demo label,
  .december-guide>.month-demo label{padding-inline:9px;font-size:14px}
  .december-guide header details{margin-bottom:2px}

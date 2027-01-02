@@ -1,0 +1,67 @@
+---
+layout: default
+guide: 0.63
+title: Sort iPhone videos by length
+description: "Put the longest or shortest video first in PhotoSearcher. Try three Yellowstone clips and see why the longest one can have the smallest file size."
+thumbnail: share
+query_practice: true
+share_image: /assets/yellowstone/bison-frame.webp
+share_alt: A herd of bison in a Yellowstone valley.
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_duration_web_20270102&mt=8"
+searches:
+  - key: longest
+    query: Longest first
+    result: 10s → 8s → 6s
+    detail: The herd comes first. Sorting by newest put snow first.
+    alt: Videos sorted longest first. The herd lasts 10 seconds, snow lasts 8 and grazing lasts 6.
+  - key: shortest
+    query: Shortest first
+    result: 6s → 8s → 10s
+    detail: Grazing comes first. Snow stays in the middle.
+    alt: Videos sorted shortest first. Grazing lasts 6 seconds, snow lasts 8 and the herd lasts 10.
+  - key: sort
+    query: Menu
+    result: Can’t see the two options?
+    detail: Choose Media Type → Videos. Reopen the sliders.
+    alt: The Videos menu shows Longest first and Shortest first below Oldest.
+---
+<article class="month-guide december-guide duration-guide wrap">
+  <header>
+    <p class="eyebrow">iPhone · Video length</p>
+    <h1>Which take <em>ran longest?</em></h1>
+    <p class="lead">In PhotoSearcher, choose <strong>Videos</strong>, tap the sliders and sort by length.</p>
+  </header>
+  {% include query-comparison.html folder="duration" extension=".png" width=266 height=580 title="Compare the same three clips" legend="Tap to switch screenshots. This page can’t see your library." caption="PhotoSearcher 2.8.14 test build · iPhone simulator · Sample dates" jump="Try all three clips on your iPhone ↓" %}
+  <div class="month-actions">{% include download.html %}</div>
+  <section class="month-method">
+    <h2 id="steps">Sort your iPhone videos by length</h2>
+    <ol>
+      <li>In PhotoSearcher 2.8.14 or later, tap the empty search field. Choose <strong>Media Type → Videos</strong>.</li>
+      <li>Tap the sliders at the top right. Choose <strong>Longest first</strong> to check a long take, or <strong>Shortest first</strong> for a quick clip.</li>
+      <li>Read the time on the thumbnail. Tap to play the recording and check where it starts and ends. <a href="{{ '/assets/demo/duration/playing.png' | relative_url }}">See the 10-second clip playing in the app</a>.</li>
+    </ol>
+    <p>Sorting keeps your current filters and orders the clips within each group. To narrow the results first, <a href="{{ '/guides/find-iphone-videos-by-month/' | relative_url }}">start with a month and year</a>.</p>
+    <p>Free search covers your newest 500 allowed photos and videos combined, by capture date. Older items require a one-time purchase. Check <a href="{{ '/support/#selected-photos' | relative_url }}">which items you’ve allowed</a> if a clip is missing.</p>
+    <h2>Does the longest file take up the most space?</h2>
+    <p>Here the 10-second clip is the smallest file. The 6-second clip takes up almost four times as many bytes. This menu sorts by playback time.</p>
+  </section>
+  <section class="month-practice" id="practice">
+    <h2>Try three clips</h2>
+    <p>Download these silent MP4 files. The exercise works even if your iPhone saves them with different dates.</p>
+    <ul>
+      <li><a href="{{ '/assets/yellowstone/timed-snow.mp4' | relative_url }}" download>Snow · 8 seconds · 832 KB</a></li>
+      <li><a href="{{ '/assets/yellowstone/timed-bison.mp4' | relative_url }}" download>Herd · 10 seconds · 327 KB</a></li>
+      <li><a href="{{ '/assets/yellowstone/timed-graze.mp4' | relative_url }}" download>Grazing · 6 seconds · 1.25 MB</a></li>
+    </ul>
+    <ol>
+      <li>In Files, open each download, tap Share and choose Save Video.</li>
+      <li>On first launch, give PhotoSearcher limited access to just these three clips. Wait for them to finish indexing.</li>
+      <li>Choose Videos. Switch from Longest first to Shortest first. Which clip stays in the middle?</li>
+    </ol>
+    <details><summary>Check your answer</summary><p>The 8-second snow clip stays in the middle. The herd and grazing clips trade places.</p></details>
+    <p>Something look different? <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20video%20order">Tell us the order you saw or where you got stuck</a>. Keep your videos private.</p>
+    <p><a href="{{ '/guides/find-video-by-cover-iphone/#bison-sources' | relative_url }}">Yellowstone footage</a> by Neal Herbert, National Park Service. Public domain.</p>
+    {% include download.html %}
+  </section>
+</article>
+{% include guides.html %}

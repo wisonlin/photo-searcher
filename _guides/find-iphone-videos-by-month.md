@@ -74,6 +74,8 @@ For an oldest-first list in PhotoSearcher, check that your [index covers the mon
 
 Search **December 2025** and choose **Videos**. Look for **0:06** on the two thumbnails below.
 
+Have more than two clips? In PhotoSearcher 2.8.14 or later, tap the sliders and choose **Shortest first**. [Compare both ways to sort by length]({{ '/guides/sort-iphone-videos-by-length/' | relative_url }}).
+
 <a href="{{ '/assets/screens/first-clip-videos.webp' | relative_url }}" style="display:block;width:min(100%,352px);border-radius:12px;overflow:hidden">
   <img src="{{ '/assets/screens/first-clip-videos.webp' | relative_url }}" alt="Open full results. December 26 shows 0:06 above the grass. December 7 shows 0:08 above the snow." style="display:block;width:150%;max-width:none;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:left 20.45%">
 </a>

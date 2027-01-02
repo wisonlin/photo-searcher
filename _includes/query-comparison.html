@@ -3,13 +3,15 @@
     <fieldset>
       <legend>{{ include.legend | escape }}</legend>
       {% assign options = include.options | default: page.searches %}
+      {% assign extension = include.extension | default: '.webp' %}
       {% for item in options %}
+      {% assign screen = '/assets/demo/' | append: include.folder | append: '/' | append: item.key | append: extension | relative_url %}
       <input type="radio" id="show-{{ item.key }}" name="{{ include.group | default: 'search' }}" aria-describedby="note-{{ item.key }}"{% if forloop.first %} checked{% endif %}>
       <label for="show-{{ item.key }}"{% if item.language %} lang="{{ item.language | escape }}"{% endif %}>{{ item.query | escape }}</label>
       <p id="note-{{ item.key }}" class="month-note"><strong>{{ item.result | escape }}</strong> {{ item.detail | escape }}</p>
       <figure>
-        <a class="phone" href="{{ '/assets/demo/' | append: include.folder | append: '/' | append: item.key | append: '.webp' | relative_url }}">
-          <img width="768" height="1670" {% if forloop.first and include.group == nil %}fetchpriority="high"{% else %}loading="lazy"{% endif %} src="{{ '/assets/demo/' | append: include.folder | append: '/' | append: item.key | append: '.webp' | relative_url }}" alt="{{ item.alt | escape }}">
+        <a class="phone" href="{{ screen }}">
+          <img width="{{ include.width | default: 768 }}" height="{{ include.height | default: 1670 }}" {% if forloop.first and include.group == nil %}fetchpriority="high"{% else %}loading="lazy"{% endif %} src="{{ screen }}" alt="{{ item.alt | escape }}">
         </a>
         <figcaption>{{ include.caption | escape }}</figcaption>
       </figure>

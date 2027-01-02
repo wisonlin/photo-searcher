@@ -153,6 +153,8 @@ Yes. Open a photo from the same scene, tap **More Like This**, then use the slid
 
 If you remember the month, enter it with the year, choose **Videos**, then tap the sliders again and choose **Oldest**. [See which December clip comes first]({{ '/guides/find-iphone-videos-by-month/' | relative_url }}).
 
+To [sort videos by length]({{ '/guides/sort-iphone-videos-by-length/' | relative_url }}), choose **Videos** under **Media Type**, then reopen the sliders. **Longest first** and **Shortest first** use playback time.
+
 If you remember the thumbnail, you can also describe it in the search box. [See the 12-second coffee example]({{ '/guides/find-video-by-cover-iphone/#coffee' | relative_url }}).
 
 ## What should I type if I only remember the scene? {#description}

@@ -8,6 +8,7 @@ description: "PhotoSearcher 2.8.14 finds the same date across different years an
 - [Search December 22 across the years]({{ '/guides/iphone-photos-same-date-across-years/' | relative_url }}) to find photos and videos taken on that date. Add a year to narrow it down to one day.
 - In the **± 30 min** view, older shots now show the time too. When the window crosses midnight, each thumbnail shows its date.
 - **Add to album** now names the destination, making it easier to tell apart from **Save search**.
+- [Sort videos by length]({{ '/guides/sort-iphone-videos-by-length/' | relative_url }}). Choose **Videos**, tap the sliders, then choose **Longest first** or **Shortest first**.
 - Video thumbnails fit the wider screen when you unfold an iPhone Duo.
 
 ## Version 2.8.13 · December 31, 2026
