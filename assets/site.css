@@ -60,6 +60,12 @@ h2{font-size:clamp(36px,4.1vw,55px);font-weight:630}
  .scan-hint{display:block;color:var(--ink);font-weight:600;margin-top:4px}
 }
 .explore .lead{margin:20px 0 24px;text-wrap:pretty}
+.listing-link{text-decoration:none}
+.listing-link>span:last-child{text-decoration:underline}
+.listing-pair{display:flex;align-items:center;gap:15px;margin:12px 0 6px;color:var(--ink);font-size:14px;font-weight:600;text-align:center}
+.listing-pair img{display:block;border-radius:12px;margin:0 auto 4px;width:clamp(82px,28vw,108px);height:auto}
+.listing-pair span[aria-hidden]{font-size:22px;color:var(--rust)}
+@media(max-width:760px){.listing-pair{justify-content:center}}
 .explore .stage{margin-bottom:30px}
 .explore h1{font-size:clamp(45px,5.65vw,76px)}
 .explore .phone video{object-fit:contain;background:#101010}
@@ -393,6 +399,8 @@ html:lang(ja) .get{white-space:nowrap}
 .walk-steps{grid-area:1/2/3/3;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;text-align:center;position:sticky;top:16px}
 .walk-steps input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
 .walk-steps label{padding:10px 14px;border-radius:28px;border:1px solid var(--line);font-size:14px;font-weight:590;cursor:pointer}
+.walkthrough:has(#try-the-bags) .walk-steps{gap:5px}
+.walkthrough:has(#try-the-bags) .walk-steps label{padding:11px clamp(6px,2vw,9px)}
 .walk-steps input:focus-visible+label{outline:3px solid var(--rust);outline-offset:3px}
 .walk-steps input:checked+label{background:var(--ink);border-color:var(--ink);color:white}
 .walk-steps figure{display:none;order:1;width:100%;margin:14px 0 0}

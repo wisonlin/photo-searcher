@@ -7,6 +7,7 @@
   if (!panel) return;
   const base = new URL('demo/', document.currentScript.src);
   const groups = [
+    ['bags/blue-front.jpg', 'bags/blue-back.jpg', 'bags/green-front.jpg', 'bags/green-back.jpg'],
     ['tram-crop.jpg', 'tram-street.jpg'],
     ['ball/catch.jpg', 'ball/jump.jpg'],
     ['ball/message.jpg'],

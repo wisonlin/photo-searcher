@@ -83,6 +83,13 @@ description: Describe a scene, add a place or year, or find photos like one you 
   <p>Visual matching and indexing run on your device. For some places, PhotoSearcher asks Apple Maps to locate a name or address. <a href="{{ '/privacypolicy/' | relative_url }}">How privacy works</a></p>
   {% include download.html %}
 </section>
+<template id="listing-pair">
+  <span class="listing-pair">
+    <span><img width="108" height="108" src="{{ '/assets/demo/bags/blue-front.jpg' | relative_url }}" alt="Blue backpack with an orange front pocket.">10:12 · Front</span>
+    <span aria-hidden="true">→</span>
+    <span><img width="108" height="108" src="{{ '/assets/demo/bags/blue-back.jpg' | relative_url }}" alt="Matching orange straps on the back.">10:16 · Back</span>
+  </span>
+</template>
 <script>
   const watch = document.getElementById('watch');
   const video = document.getElementById('original-demo');
@@ -113,7 +120,7 @@ description: Describe a scene, add a place or year, or find photos like one you 
     const summary = document.getElementById('example-summary');
     const links = Array.from(document.querySelectorAll('[data-example]'));
     const source = new URL(guide.href).searchParams.get('ps_from');
-    // The chat walkthrough can also open in the preview without adding a seventh button.
+    // A guide can also open in the preview without adding a seventh button.
     const entry = !location.hash && source && Array.from(document.querySelectorAll('a[data-entry]'))
       .find(link => link.dataset.entry.split(' ').includes(source));
 
@@ -151,6 +158,13 @@ description: Describe a scene, add a place or year, or find photos like one you 
       prompt.href = entry.href;
       prompt.textContent = entry.dataset.prompt;
       document.querySelector('.explore .lead').replaceChildren(entry.dataset.intro + ' ', prompt, '.');
+      if (source === 'upfynd') {
+        const pair = document.getElementById('listing-pair');
+        const caption = document.createElement('span');
+        caption.textContent = entry.dataset.prompt;
+        prompt.className = 'listing-link';
+        prompt.replaceChildren(pair.content.cloneNode(true), caption);
+      }
       show(entry);
     }
   });

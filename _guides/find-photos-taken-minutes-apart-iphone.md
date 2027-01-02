@@ -39,6 +39,8 @@ Open the **lighthouse**. Tap the calendar (**View That Day** in VoiceOver) again
 
 {% include midnight-window.html %}
 
+Looking for the back of an item you listed? [Try the same steps on four backpack photos]({{ '/guides/find-product-photos-iphone/' | relative_url }}).
+
 The window moves with the photo you open. On a longer night out, you can use another shot to go further back. The pictures need to be in the part of your library PhotoSearcher can search.
 
 [Watch the 31-second demo]({{ '/watch/before-midnight/' | relative_url }}) to see the first jump. The video uses 2.8.10, which shows only the starting date in the heading. The screens here show both dates in 2.8.12.
