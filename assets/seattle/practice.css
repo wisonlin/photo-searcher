@@ -77,6 +77,8 @@
 #radius input:checked + label {color: white; background: var(--ink); border-color: var(--ink)}
 #radius input:focus-visible + label {outline: 3px solid var(--rust); outline-offset: 2px}
 .place-views > div {display: none}
+#pick-barista:checked ~ .place-views .view-barista,
+#pick-pastries:checked ~ .place-views .view-pastries,
 #pick-distance:checked ~ .place-views .view-distance,
 #pick-oldest:checked ~ .place-views .view-oldest,
 #pick-allday:checked ~ .place-views .view-allday,
@@ -94,6 +96,8 @@
 }
 .place-views p {min-height: 5.25em; margin-top: 22px}
 .place-views strong {display: block; color: var(--ink)}
+#photo-map .place-views p {min-height: 0}
+.place-try {display: inline-block; min-height: 44px; padding: 10px 0; font-weight: 600; color: var(--rust)}
 @media(max-width: 760px) {
   .place-lab {padding: 20px 0 38px; min-height: 0}
   .place-lab .copy h1 {font-size: clamp(31px, 8vw, 38px); margin: 12px 0}
@@ -117,6 +121,11 @@
     box-shadow: 0 0 0 1px var(--line), 0 4px 12px #14272410;
   }
   .place-views .phone img {border-radius: 0}
+  /* Both location controls sit below the photo. Keep them visible on a phone. */
+  #photo-map {padding-top: 0}
+  #photo-map .eyebrow {display: none}
+  #photo-map .place-views .phone {width: min(100%, 294px); aspect-ratio: 1 / 1.32; max-height: max(218px, 100svh - 380px)}
+  #photo-map .place-views .phone img {height: 100%; object-fit: cover; object-position: 50% 76%}
   .place-views p {margin-top: 12px; min-height: 0}
 }
 @media(max-width: 360px) {

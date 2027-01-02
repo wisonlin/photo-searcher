@@ -79,6 +79,8 @@ Tap **More Like This** on the photo to look for [visually similar shots]({{ '/gu
 
 ## If the shoot is missing
 
+**Have a photo but forgot the address?** Open it in PhotoSearcher and look for the folded map beside the calendar. [Compare two photos to see when the map appears]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}).
+
 **No pin to start from?** Try a scene and a year, such as **coffee 2024**. If you remember the month, [search by date]({{ '/guides/iphone-photos-by-date-and-location/#radius' | relative_url }}). A photo needs a location to turn up near a pin, but it only needs a timestamp to show up [near another shot in time]({{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}).
 
 **Check access and dates.** The photos must still be in your library and [available to PhotoSearcher]({{ '/support/#selected-photos' | relative_url }}). Free search covers the 500 most recent photos and videos you allow, combined. A one-time Pro purchase unlocks older items. Allow time for indexing.

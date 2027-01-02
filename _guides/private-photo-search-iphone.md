@@ -65,7 +65,7 @@ The one-time Pro purchase includes older items within the access you grant. [Che
 
 - **Viewing a result.** Opening a full photo or playing a video can require another download from iCloud.
 - **Looking up a place.** Many city names work locally. If a place needs an Apple Maps lookup, the app sends the place name. Address searches can send the address you type.
-- **Checking an address.** Choosing **View Address** sends the selected photo’s capture coordinates to Apple Maps to look up a street address.
+- **Checking an address.** Tapping the [folded map beside the calendar]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}) sends that photo’s coordinates to Apple Maps for an address. VoiceOver calls the button **View Address**.
 
 Your photo index and the comparison of each photo’s coordinates with the chosen area stay on your iPhone.
 

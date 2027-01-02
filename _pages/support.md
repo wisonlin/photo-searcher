@@ -129,6 +129,10 @@ Try adding a year or place to your search. If PhotoSearcher shows a count of old
 
 Yes. In version 2.8.5 or later, keep scrolling to see every match in your indexed photos. If a shot is missing, clear the date or location filter and try again. A photo without GPS data won’t appear in a place search. [Learn about searching by place]({{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}).
 
+### Why does one photo have a map and another only a calendar?
+
+The folded map (**View Address** in VoiceOver) appears when a photo has a location. If you only see the calendar, tap it and choose **±30 min** to check other shots from that time. [Compare two photos taken three minutes apart]({{ '/guides/iphone-photos-near-an-address/' | relative_url }}).
+
 ## How do I find another shot like one I have?
 
 Tap **Search by Photo** in your library, then pick a picture. If you already have the picture open in PhotoSearcher, tap **More Like This**. [Watch the nine-second demo]({{ '/guides/find-similar-photos-iphone/' | relative_url }}).

@@ -27,9 +27,11 @@
       {% endfor %}
       <div class="place-views" aria-live="polite" aria-atomic="true">
         {% for option in page.place_practice %}
+        {% assign shot = samples | append: option.key | append: '.webp' %}
+        {% if option.screen %}{% assign shot = option.screen | relative_url %}{% endif %}
         <div class="view-{{ option.key }}">
-          <a href="{{ samples }}{{ option.key }}.webp" class="phone" aria-label="Open full screenshot. {{ option.alt | escape }}">
-            <img width="768" height="1670" src="{{ samples }}{{ option.key }}.webp" alt="{{ option.alt | escape }}">
+          <a href="{{ shot }}" class="phone" aria-label="Open full screenshot. {{ option.alt | escape }}">
+            <img width="768" height="1670" src="{{ shot }}" alt="{{ option.alt | escape }}">
           </a>
           <p{% if page.place_el %} class="place-en"{% endif %}><strong>{{ option.title }}</strong> {{ option.detail }}{% if page.visit_samples and option.key == 'neighbor' %} <a href="#visit-samples">Try these photos on your iPhone</a>{% endif %}</p>
           {% if page.place_el %}
@@ -39,6 +41,9 @@
         {% endfor %}
       </div>
     </fieldset>
+    {% if page.place_sample_link %}
+    <a class="place-try" href="{{ page.place_sample_link | relative_url }}">Try the five café photos on your iPhone</a>
+    {% endif %}
     {% if page.place_el %}
     {% include download.html cafe=true %}
     <p class="place-note place-el" lang="el">PhotoSearcher 2.8.12 σε προσομοιωτή iPhone. Εικόνες από τεχνητή νοημοσύνη με ενδεικτικές ημερομηνίες και τοποθεσίες. Η άσκηση δεν έχει πρόσβαση στις φωτογραφίες σου.</p>
