@@ -4,6 +4,7 @@
   <summary>{% if scope_ja %}「近い候補」が表示されないのはなぜ？{% else %}Why don’t I see a Closest button?{% endif %}</summary>
   <div id="why-no-closest">
     {% if scope_ja %}
+    <p><strong>犬の写真3枚と電車の写真1枚</strong>を保存しましょう。この4枚だけを選べば、ほかの写真へのアクセスを許可せずに無料で試せます。</p>
     <p>候補がすべて似ていると、「<strong>近い候補</strong>」は表示されません。<a href="#try-three">犬の写真3枚</a>で試すと、<a href="{{ '/assets/screens/shore-all3.webp' | relative_url }}">残りの2枚</a>はどちらも犬です。</p>
     <p><strong>電車だけを隠してみましょう。</strong> 犬の写真を保存済みなら、<a href="{{ '/assets/demo/tram-street.jpg' | relative_url }}">電車の写真だけ</a>を追加してください。</p>
     {% else %}
@@ -30,13 +31,20 @@
       <li>Tap <strong>Closest · 2</strong> to hide the tram. Tap <strong>Show all · 3</strong> to bring it back. Nothing is deleted.</li>
     </ol>
     {% endif %}
+    {% if scope_ja -%}
+      {% assign broad_screen = '/assets/screens/order-ja-all.webp' -%}
+      {% assign narrow_screen = '/assets/screens/order-ja-pair.webp' -%}
+    {% else -%}
+      {% assign broad_screen = '/assets/screens/shore-all4.webp' -%}
+      {% assign narrow_screen = '/assets/screens/shore-closest.webp' -%}
+    {% endif -%}
     <figure class="tram-proof">
-      <a href="{{ '/assets/screens/shore-all4.webp' | relative_url }}">
-        <img src="{{ '/assets/screens/shore-all4.webp' | relative_url }}" loading="lazy" width="1206" height="2622" alt="{% if scope_ja %}犬の写真2枚と、その下に電車の写真。右上に Closest · 2。{% else %}Two dog photos above a tram photo, with Closest · 2 at the top right.{% endif %}">
+      <a href="{{ broad_screen | relative_url }}">
+        <img src="{{ broad_screen | relative_url }}" loading="lazy" width="1206" height="2622" alt="{% if scope_ja %}犬の写真2枚と、その下に電車の写真。右上に「近い候補・2件」。{% else %}Two dog photos above a tram photo, with Closest · 2 at the top right.{% endif %}">
         {% if scope_ja %}候補は3枚{% else %}Three results{% endif %}
       </a>
-      <a href="{{ '/assets/screens/shore-closest.webp' | relative_url }}">
-        <img src="{{ '/assets/screens/shore-closest.webp' | relative_url }}" loading="lazy" width="1206" height="2622" alt="{% if scope_ja %}犬の写真2枚だけが残り、右上のボタンが Show all · 3 に変化。{% else %}The same two dog photos and a Show all · 3 button. The tram is hidden.{% endif %}">
+      <a href="{{ narrow_screen | relative_url }}">
+        <img src="{{ narrow_screen | relative_url }}" loading="lazy" width="1206" height="2622" alt="{% if scope_ja %}犬の写真2枚だけが残り、右上のボタンが「全3件を表示」に変化。{% else %}The same two dog photos and a Show all · 3 button. The tram is hidden.{% endif %}">
         {% if scope_ja %}2枚に絞った後{% else %}Two close matches{% endif %}
       </a>
       <figcaption>{% if scope_ja %}AIで作成した写真4枚を使い、iPhoneシミュレータで試しました。候補の数は検索ごとに変わります。{% else %}Four AI-generated photos on an iPhone simulator. Your counts can vary.{% endif %}</figcaption>
