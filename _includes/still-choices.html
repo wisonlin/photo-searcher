@@ -1,0 +1,23 @@
+<div class="still-choices" role="group" aria-labelledby="still-prompt">
+  {% for scene in site.data.from_still %}
+  <input type="radio" id="still-{{ scene.id }}" name="scene" aria-controls="found-{{ scene.id }}"{% if forloop.first %} checked{% endif %}>
+  <label for="still-{{ scene.id }}">
+    <img loading="lazy" width="620" height="349" src="{{ park }}{{ scene.id }}-still.webp" alt="">
+    {{ scene[language] }}
+  </label>
+  <div id="found-{{ scene.id }}" class="still-match">
+    <a class="still-play" data-frame="{{ park }}{{ scene.id }}-frame.webp"
+       data-title="{% if language == 'ja' %}{{ scene.ja }} · {{ scene.seconds }}秒{% elsif language == 'tr' %}{{ scene.tr }} · {{ scene.seconds }} saniye{% else %}{{ scene[language] }} · {{ scene.seconds }} seconds{% endif %}" href="{{ park }}{{ scene.id }}.mp4">
+      <span aria-hidden="true">▶</span>
+      {% if language == 'ja' %}最初の候補を再生（{{ scene.seconds }}秒・音声なし）{% elsif language == 'tr' %}İlk sonucu oynat · {{ scene.seconds }} sn, sessiz{% else %}Play the first match · {{ scene.seconds }} seconds, silent{% endif %}
+    </a>
+    <figure>
+      <a class="phone" href="{{ shots }}{{ scene.id }}.webp">
+        <img loading="lazy" width="603" height="1311" src="{{ shots }}{{ scene.id }}.webp"
+          alt="{% if language == 'ja' %}「{{ scene.ja }}」の写真で探した結果。動画3本のうち、最初の候補は{{ scene.seconds }}秒。{% elsif language == 'tr' %}{{ scene.tr }}. Üç video arasında ilk sırada {{ scene.seconds }} saniyelik kayıt var.{% else %}{{ scene[language] }}. The {{ scene.seconds }}-second clip appears first among three videos.{% endif %}">
+      </a>
+      <figcaption>{% if language == 'ja' %}iPhoneシミュレータでの検索結果{% elsif language == 'tr' %}iPhone simülatöründe arama sonucu{% else %}Search results on an iPhone simulator{% endif %}</figcaption>
+    </figure>
+  </div>
+  {% endfor %}
+</div>

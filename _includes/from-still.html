@@ -12,31 +12,10 @@
     <h2 id="still-title">I have the photo. Where’s the video?</h2>
     <p id="still-prompt">Pick a trip photo. Play the closest match from three video covers in our test.</p>
     <p>Does the cover look different? <a href="#clip-time">Try the 30 minutes before and after the photo</a>.</p>
+    <a class="trip-language" lang="tr" hreflang="tr" href="{{ '/guides/iphone-fotograftan-video-bulma/' | relative_url }}">Türkçe dene →</a>
     {% endif %}
   </div>
-  <div class="still-choices" role="group" aria-labelledby="still-prompt">
-    {% for scene in site.data.from_still %}
-    <input type="radio" id="still-{{ scene.id }}" name="scene" aria-controls="found-{{ scene.id }}"{% if forloop.first %} checked{% endif %}>
-    <label for="still-{{ scene.id }}">
-      <img loading="lazy" width="620" height="349" src="{{ park }}{{ scene.id }}-still.webp" alt="">
-      {{ scene[language] }}
-    </label>
-    <div id="found-{{ scene.id }}" class="still-match">
-      <a class="still-play" data-frame="{{ park }}{{ scene.id }}-frame.webp"
-         data-title="{% if language == 'ja' %}{{ scene.ja }} · {{ scene.seconds }}秒{% else %}{{ scene[language] }} · {{ scene.seconds }} seconds{% endif %}" href="{{ park }}{{ scene.id }}.mp4">
-        <span aria-hidden="true">▶</span>
-        {% if language == 'ja' %}最初の候補を再生（{{ scene.seconds }}秒・音声なし）{% else %}Play the first match · {{ scene.seconds }} seconds, silent{% endif %}
-      </a>
-      <figure>
-        <a class="phone" href="{{ shots }}{{ scene.id }}.webp">
-          <img loading="lazy" width="603" height="1311" src="{{ shots }}{{ scene.id }}.webp"
-            alt="{% if language == 'ja' %}「{{ scene.ja }}」の写真で探した結果。動画3本のうち、最初の候補は{{ scene.seconds }}秒。{% else %}{{ scene[language] }}. The {{ scene.seconds }}-second clip appears first among three videos.{% endif %}">
-        </a>
-        <figcaption>{% if language == 'ja' %}iPhoneシミュレータでの検索結果{% else %}Search results on an iPhone simulator{% endif %}</figcaption>
-      </figure>
-    </div>
-    {% endfor %}
-  </div>
+  {% include still-choices.html %}
   {% include download.html %}
   <div class="copy still-steps">
     {% if language == 'ja' %}

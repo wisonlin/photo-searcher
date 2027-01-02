@@ -1,10 +1,14 @@
 <details class="still-files">
-  <summary>{% if language == 'ja' %}写真3枚と動画3本で試す{% else %}Try the three photos and three clips{% endif %}</summary>
+  <summary>{% if language == 'ja' %}写真3枚と動画3本で試す{% elsif language == 'tr' %}Üç fotoğraf ve üç videoyu kaydet{% else %}Try the three photos and three clips{% endif %}</summary>
   <div data-wildlife-files>
     {% if language == 'ja' %}
     <p>6点を「写真」に保存します。PhotoSearcherにはこの6点だけアクセスを許可できます。準備が終わったら、上で選んだ写真を開きます。</p>
     <button type="button" hidden>6点の共有メニューを開く</button>
     <p role="status" data-ready="共有メニューで保存するか、下のリンクから1点ずつ保存できます。">写真や動画を1点ずつ開いて、共有メニューから保存できます。</p>
+    {% elsif language == 'tr' %}
+    <p>Altı dosyayı Fotoğraflar’a kaydedin. PhotoSearcher’a yalnızca bu altı öğeye erişim izni verebilirsiniz. Hazırlık bitince yukarıda seçtiğiniz fotoğrafı açın.</p>
+    <button type="button" hidden>Altı dosya için paylaş menüsünü aç</button>
+    <p role="status" data-ready="Paylaş menüsünden kaydedin veya dosyaları tek tek açın.">Her dosyayı açıp paylaş menüsünden Fotoğraflar’a kaydedin.</p>
     {% else %}
     <p>Save the six files to Photos. You can give PhotoSearcher access to just these six. Once indexing finishes, start with the photo you picked above.</p>
     <button type="button" hidden>Open share sheet for all six</button>

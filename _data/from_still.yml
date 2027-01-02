@@ -1,12 +1,21 @@
 - id: graze
+  time: "10:05"
+  time_en: "10:05 am"
   seconds: 6
   en: Tall grass
   ja: 草むら
+  tr: Otlar
 - id: bison
+  time: "10:22"
+  time_en: "10:22 am"
   seconds: 10
   en: The herd
   ja: 群れ
+  tr: Sürü
 - id: snow
+  time: "15:45"
+  time_en: "3:45 pm"
   seconds: 8
   en: Snow
   ja: 雪の中
+  tr: Kar

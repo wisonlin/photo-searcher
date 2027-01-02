@@ -1,0 +1,48 @@
+---
+layout: default
+lang: tr
+guide: 0.65
+still_video: true
+title: iPhone’da bir fotoğraftan yola çıkarak video bulma
+description: Yellowstone’da çekilmiş üç fotoğraftan birini seçin. Benzer kapaklı videoyu oynatın. Kapak farklıysa çekim saatine göre aramayı deneyin.
+thumbnail: bison
+share_image: /assets/yellowstone/mixed.webp
+share_alt: Karda bizon aramasında bir fotoğrafla sekiz saniyelik video yan yana görünüyor.
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_cover_tr_web_20270102&mt=8"
+---
+{% assign language = page.lang %}
+{% assign shots = '/assets/from-still/en-' | relative_url %}
+{% assign park = '/assets/yellowstone/' | relative_url %}
+<section class="wrap article" id="from-still" aria-labelledby="still-title">
+  <div class="copy still-intro">
+    <span class="eyebrow">Yellowstone · PhotoSearcher 2.8.12</span>
+    <h1 id="still-title">Fotoğrafı buldum. Peki video nerede?</h1>
+    <p id="still-prompt">Bir fotoğraf seçin. Kapağı en çok benzeyen videoyu oynatın.</p>
+    <p>Kapak farklı mı? <a href="#clip-time">Saate göre arayın</a>.</p>
+  </div>
+  {% include still-choices.html %}
+  <div class="download">
+    <a class="get" href="{{ page.appstore_link | escape }}">App Store <span aria-hidden="true">↗</span></a>
+    <p>İzin verdiğiniz en yeni 500 fotoğraf ve video ücretsiz. Eskiler için tek seferlik ödeme.<br>Arayüz İngilizce, Japonca ve Çince.</p>
+  </div>
+  <div class="copy still-steps">
+    <h2>iPhone’unuzda deneyin</h2>
+    <p>Burada iPhone simülatöründe aldığımız sonuçları görüyorsunuz. Denemede yalnızca bu altı dosya vardı. Kendi arşivinizde sıralama değişebilir.</p>
+    {% include still-samples.html %}
+    <ol>
+      <li>PhotoSearcher’da bir fotoğraf açın. <a href="{{ shots }}start.webp" lang="en">More Like This</a> seçeneğine dokunun.</li>
+      <li>Ayar çubuklarına dokunun. <a href="{{ shots }}filter.webp" lang="en">Media Type → Videos</a> seçeneğini kullanın.</li>
+      <li>Süresi görünen bir sonucu açıp oynatın. Uygulama yalnızca video kapaklarını karşılaştırır. Videonun ilerleyen kısmındaki sahneleri taramaz.</li>
+    </ol>
+    <a class="trip-language" href="{{ '/guides/find-video-by-cover-iphone/#from-still' | relative_url }}" hreflang="en" lang="en">Try it in English →</a>
+  </div>
+  {% include clip-player.html %}
+</section>
+<section class="wrap copy trip-time" aria-labelledby="time-title">
+  <h2 id="time-title">Aynı yerde bir yakın plan da çekmiştim</h2>
+  <p>Diyelim ki sürüyü saat 10.22’de çektiniz. Biraz önce çektiğiniz yakın planı bulmak için fotoğrafın yanındaki takvime dokunun ve <strong lang="en">± 30 min</strong> seçeneğini deneyin.</p>
+  {% include clip-time.html example_only=true %}
+  <p>Saat 10.05’te çekilen altı saniyelik video listede kaldı. Saat 15.45’te çekilen karlı sahneyi tekrar görmek için <strong>Tüm güne dön</strong> seçeneğine dokunun.</p>
+  <p><a href="#from-still">Başka bir fotoğraf seçin</a> veya <a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20video">deneyiminizi paylaşın</a>. Örnekte mi yoksa kendi iPhone’unuzda mı denediniz? Hangi adımda takıldınız? Lütfen fotoğraf, video veya kişisel bilgi göndermeyin.</p>
+  <p class="still-note">NPS / Neal Herbert tarafından çekilen bu görüntüler kamu malıdır. Fotoğraflar aynı kayıtlardan, kısa kliplerin dışında kalan anlardan alınmıştır. Saatler bu alıştırma için ayarlanmıştır.</p>
+</section>

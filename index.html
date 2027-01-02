@@ -86,7 +86,7 @@ description: Describe a scene, add a place or year, or find photos like one you 
 <template id="trip-tr">
   <span data-slot=".eyebrow">Arayüz dilleri · İngilizce, Japonca, Çince</span>
   <span data-slot="#headline">O video<br><em>nerede?</em></span>
-  <span data-slot=".lead">Bir tatil fotoğrafı seçin. PhotoSearcher, iPhone arşivinizde benzer kapaklı videoları arar. <a hreflang="en">Üç örnekten birini deneyin</a> (İngilizce).</span>
+  <span data-slot=".lead">Bir tatil fotoğrafı seçin. PhotoSearcher, iPhone arşivinizde benzer kapaklı videoları arar. <a hreflang="tr" href="{{ '/guides/iphone-fotograftan-video-bulma/' | relative_url }}">Üç örnekten birini deneyin</a>.</span>
   <span data-slot=".download p">İzin verdiğiniz en yeni 500 fotoğraf ve videoda arama ücretsiz. Daha eskiler için tek seferlik ödeme.<span class="scan-hint">iPhone ile tarayın →</span></span>
 </template>
 <template id="listing-pair">
@@ -173,9 +173,10 @@ description: Describe a scene, add a place or year, or find photos like one you 
       }
       if (source === 'appkesfet' || source === 'teknoblog_web') {
         const trip = document.getElementById('trip-tr').content.cloneNode(true);
-        const exercise = new URL(entry.href);
-        exercise.hash = 'from-still';
-        trip.querySelector('a').href = exercise.href;
+        const link = trip.querySelector('a');
+        const exercise = new URL(link.getAttribute('href'), location.href);
+        exercise.searchParams.set('ps_from', source);
+        link.href = exercise.href;
         for (const slot of trip.querySelectorAll('[data-slot]')) {
           const target = document.querySelector('.explore ' + slot.dataset.slot);
           target.lang = 'tr';
