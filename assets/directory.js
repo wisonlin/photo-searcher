@@ -181,6 +181,8 @@
   campaigns.set('techtools', 'ps_techtools_web_20270101');
   campaigns.set('upfynd', 'ps_upfynd_web_20270102');
   campaigns.set('appkesfet', 'ps_appkesfet_web_20270102');
+  // Only the route from the free-limit explanation to the timed clips exercise.
+  campaigns.set('rangeclip', 'ps_rangeclip_web_20270102');
   campaigns.set('devoch', 'ps_devoch_web_20270102');
   campaigns.set('cozit', 'ps_cozit_web_20270101');
   // These individual links do not represent all visits from their social networks.
