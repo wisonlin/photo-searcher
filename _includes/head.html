@@ -20,7 +20,7 @@
   {% endif %}
   {% if page.retired %}
   <meta name="robots" content="noindex">
-  {% elsif page.url == '/' or page.guide or page.video or page.tool %}
+  {% elsif page.url == '/' or page.guide or page.museum or page.video or page.tool %}
   <meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}, affiliate-data={{ site.safari_banner_campaign | escape }}">
   {% else %}
   <meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}">
@@ -45,6 +45,7 @@
   {% endif %}{% if page.place_practice %}<link rel="stylesheet" href="{{ '/assets/seattle/practice.css' | relative_url }}">{% endif %}
   {% if page.index_example %}<link rel="stylesheet" href="{{ '/assets/demo/one-more.css' | relative_url }}">{% endif %}{% if page.pixel_check %}<link rel="stylesheet" href="{{ '/assets/teton/check.css' | relative_url }}">{% endif %}
   {% if page.pixel_pair %}<link rel="stylesheet" href="{{ '/assets/teton/pair.css' | relative_url }}">{% endif %}
+  {% if page.museum %}<link rel="stylesheet" href="{{ '/assets/museum/visit.css' | relative_url }}">{% endif %}
   {% if page.clip_check %}<link rel="stylesheet" href="{{ '/assets/yellowstone/compare.css' | relative_url }}">{% endif %}
   {% if page.jpeg_checker %}<link rel="stylesheet" href="{{ '/assets/teton/jpeg.css' | relative_url }}">
   {% endif %}{% if page.query_practice %}<link rel="stylesheet" href="{{ '/assets/demo/month/guide.css' | relative_url }}">{% endif %}

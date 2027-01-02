@@ -149,6 +149,7 @@
     ['appkesfet.com', 'appkesfet', '20261227'],
     ['redsharknews.com', 'redshark_web', '20270102'],
     ['cined.com', 'cined_web', '20270102'],
+    ['multimediatechnologyreviews.arlisna.hcommons.org', 'arlismtr', '20270102'],
     ['barkytech.com', 'barkytech', '20270102'],
     ['teknoblog.com', 'teknoblog_web', '20270102'],
     ['fuel.ia.br', 'fuelbr', '20261228'],

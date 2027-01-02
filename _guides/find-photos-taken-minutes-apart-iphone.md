@@ -39,6 +39,8 @@ Open the **lighthouse**. Tap the calendar (**View That Day** in VoiceOver) again
 
 {% include midnight-window.html %}
 
+Came home with separate photos of artworks and wall labels? [Match a Monet painting to its label]({{ '/match-museum-photos/' | relative_url }}). The closest shot in time can be the wrong one.
+
 Looking for the back of an item you listed? [Try the same steps on four backpack photos]({{ '/guides/find-product-photos-iphone/' | relative_url }}).
 
 The window moves with the photo you open. On a longer night out, you can use another shot to go further back. The pictures need to be in the part of your library PhotoSearcher can search.

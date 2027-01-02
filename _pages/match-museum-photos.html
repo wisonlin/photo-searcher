@@ -1,0 +1,106 @@
+---
+layout: default
+title: Match a museum label to a photo on iPhone
+description: "Try three paintings by Claude Monet. Use the time on the label photo to narrow your choices, then check the image against the museum record."
+museum: true
+steps:
+  - [label, "1. Open the 10:10 label.", "The calendar button is to the right of the date below the Haystacks label."]
+  - [all, "2. Tap the calendar.", "All Day displays paintings at 9:34, 10:04 and 10:09, in time order."]
+  - [near, "3. Choose ± 30 min.", "The 10:04 haystacks and 10:09 trees remain. The poppy field is outside this time range."]
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_museum_web_20270102&mt=8"
+share_image: /assets/museum/trees.jpg
+share_alt: Four tall poplars reflected in a river, painted by Claude Monet.
+---
+<article class="visit wrap">
+  <header class="visit-intro">
+    <p class="eyebrow">Museum visit · A one-minute exercise</p>
+    <h1>Which photo goes with <em>this label?</em></h1>
+    <p>You photographed three paintings, then went back for the label at <strong>10:10 am</strong>. Pick the one that fits.</p>
+  </header>
+  <div class="visit-case">
+    <section class="visit-print" aria-labelledby="clue-title">
+      <p class="visit-time">10:10 am · Sample label</p>
+      <div class="visit-label" id="label">
+        <p>Claude Monet</p>
+        <h2 id="clue-title">Haystacks<br><span>(Effect of Snow and Sun)</span></h2>
+        <p>1891 <span aria-hidden="true">·</span> Oil on canvas</p>
+        <p>The Metropolitan Museum of Art<br> 29.100.109</p>
+      </div>
+    </section>
+    <section class="visit-grid" aria-label="Compare three paintings">
+      <div class="visit-menu" hidden>
+        <div role="group" aria-label="Time around the label photo">
+          <button type="button" aria-pressed="true" data-min="all">All Day</button>
+          <button type="button" aria-pressed="false" data-min="30">10:10 ± 30 min</button>
+        </div>
+        <p id="visit-count" aria-live="polite" aria-atomic="true">3 photos</p>
+      </div>
+      <div class="visit-cards">
+        <figure data-minute="574" data-report="poppies">
+          <img src="{{ '/assets/museum/poppies.jpg' | relative_url }}" alt="Small red flowers in a green field. A figure stands under a cloudy sky." width="599" height="443">
+          <figcaption>9:34 am</figcaption>
+        </figure>
+        <figure data-minute="604" data-report="stacks">
+          <img src="{{ '/assets/museum/stacks.jpg' | relative_url }}" alt="Two pointed golden-brown forms cast long blue shadows on white ground." width="599" height="433">
+          <figcaption>10:04 am</figcaption>
+        </figure>
+        <figure data-minute="609" data-report="trees">
+          <img src="{{ '/assets/museum/trees.jpg' | relative_url }}" alt="Four tall trees reflected in still water." width="599" height="594">
+          <figcaption>10:09 am</figcaption>
+        </figure>
+      </div>
+      <div class="visit-response" role="status" aria-atomic="true">
+        <p id="visit-tip" hidden>Try the half hour around the label. Is the closest picture the right one?</p>
+      </div>
+      <noscript><p>Compare 9:40 through 10:40 am. Decide which picture matches, then open the answer below.</p></noscript>
+    </section>
+  </div>
+  <p class="visit-small">The paintings and collection numbers are real. The label is an exercise based on the museum record. All four times are examples.</p>
+  <details class="visit-answer" id="answer">
+    <summary>Check your answer against The Met’s records</summary>
+    <p id="stacks"><strong>10:04 am is the match.</strong> Two haystacks cast blue shadows on the snow. Compare the shapes and the number 29.100.109 with <a href="https://www.metmuseum.org/art/collection/search/437122">Haystacks (Effect of Snow and Sun)</a>.</p>
+    <p id="trees"><strong>10:09 am is closer in time.</strong> Count the trunks above the water. <a href="https://www.metmuseum.org/art/collection/search/437121">The Four Trees</a> is also a Monet from 1891, but its number ends in 110.</p>
+    <p id="poppies"><strong>9:34 am is 36 minutes earlier.</strong> A half-hour window leaves out <a href="https://www.metmuseum.org/art/collection/search/438004">Poppy Fields near Argenteuil</a>, painted in 1875.</p>
+    <p>With a partner, cover the times. Which clue still works if two paintings have the same artist and year?</p>
+  </details>
+  <details class="visit-answer" id="teaching">
+    <summary>Use this in a class or a library workshop</summary>
+    <p>Work in pairs. One person describes the picture they expect from the label. The other picks a photo using only the times. Now compare your choices. What could explain a gap of six minutes?</p>
+    <p>Open the museum records above. Find a pair with the same artist, year and donor. Write a caption for each that includes its collection number. Trade captions and see if your partner can find the right image.</p>
+    <p>Print the page for a paper copy of the question. This exercise works without an account, an app or access to anyone’s camera roll.</p>
+  </details>
+  <section class="visit-help">
+    <h2>Try it with your own museum photos</h2>
+    <ol>
+      <li>In Apple Photos, open your label photo and swipe up to see the time. In the library, <a href="https://support.apple.com/guide/iphone/iph2e66e2f2c/ios">choose Sort by Date Captured</a> to check what you shot nearby.</li>
+      <li>For a shorter list in PhotoSearcher, open the label photo and tap the calendar beside the time. Choose <strong>± 30 min</strong>. Switch back to <strong>All Day</strong> if you returned to the label later.</li>
+      <li>Check the shapes and colors against the museum entry before you put the two photos in an album. PhotoSearcher shows nearby shots. You make the match.</li>
+    </ol>
+    <details class="visit-shots" id="screens">
+      <summary>See the three steps in PhotoSearcher</summary>
+      <p>iPhone Simulator, version 2.8.14. We used the three paintings and a screenshot of the sample label. Tap any screen to enlarge.</p>
+      <div>
+        {% for step in page.steps %}
+        {% assign file = step[0] | prepend: '/assets/museum/' | append: '.webp' | relative_url %}
+        <figure>
+          <figcaption>{{ step[1] }}</figcaption>
+          <a href="{{ file }}"><img src="{{ file }}" alt="{{ step[2] }}" loading="lazy" width="1206" height="2622"></a>
+        </figure>
+        {% endfor %}
+      </div>
+    </details>
+    <p>Both pictures must be in the library you allow PhotoSearcher to search. The newest 500 photos and videos combined are free, counted by capture date. A one-time purchase includes older items.</p>
+    <div class="visit-actions">
+      <a href="{{ '/guides/find-photos-taken-minutes-apart-iphone/' | relative_url }}">See how the calendar works</a>
+      <a class="visit-app" href="{{ page.appstore_link | escape }}">PhotoSearcher on the App Store <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <aside class="visit-credit">
+    <h2>Sources and authorship</h2>
+    <p>The PhotoSearcher team created this independent exercise. The museum supplies the open collection records and images.</p>
+    <p>Claude Monet. Public domain images and data from <a href="https://www.metmuseum.org/about-the-met/policies-and-documents/open-access">The Metropolitan Museum of Art, Open Access</a>.</p>
+    <p>Haystacks and The Four Trees — H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929.</p>
+    <p>Poppy Fields near Argenteuil — The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 2001, Bequest of Walter H. Annenberg, 2002.</p>
+  </aside>
+</article>
+<script defer src="{{ '/assets/museum/visit.js' | relative_url }}"></script>
