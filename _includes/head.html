@@ -20,7 +20,7 @@
   {% endif %}
   {% if page.retired %}
   <meta name="robots" content="noindex">
-  {% elsif page.url == '/' or page.guide or page.video %}
+  {% elsif page.url == '/' or page.guide or page.video or page.tool %}
   <meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}, affiliate-data={{ site.safari_banner_campaign | escape }}">
   {% else %}
   <meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}">

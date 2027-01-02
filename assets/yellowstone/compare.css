@@ -44,6 +44,9 @@
 #clip-credit,.clip-more p,.clip-more .download{margin-top:16px}
 .clip-more{border-top:1px solid var(--line);padding-top:22px}
 .clip-more p{color:var(--muted)}
+.clip-more details{margin-top:16px}
+.clip-more summary{cursor:pointer;color:var(--ink);font-weight:600;padding:10px 0}
+.clip-more details p{margin-top:4px}
 .clip-more .download p{margin:0}
 .clip-more a{color:var(--ink);font-weight:550}
 @media(max-width:860px){

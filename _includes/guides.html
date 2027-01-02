@@ -1,5 +1,6 @@
 {% assign available = site.guides | where_exp: "item", "item.retired != true" | where_exp: "item", "item.url != page.url" %}
 {% assign listed = site.data.guide_topics | map: "items" | join: "|" | split: "|" %}
+{% assign tools = site.documents | where_exp: "doc", "doc.tool" | sort: "url" %}
 {% capture extra %}
   {% for item in available %}
     {% unless listed contains item.slug %}{% include guide-link.html %}{% endunless %}
@@ -14,6 +15,7 @@
       {% if matches.size > 0 %}<a href="#{{ topic.id }}">{{ topic.label | escape }}</a>{% endif %}
     {% endfor %}
     {% if extra != empty %}<a href="#guide-other">More</a>{% endif %}
+    {% if tools.size > 0 %}<a href="#guide-tools">Free tools</a>{% endif %}
   </nav>
   {% for topic in site.data.guide_topics %}
     {% assign matches = available | where_exp: "item", "topic.items contains item.slug" %}
@@ -28,12 +30,6 @@
           {% assign item = matches | where: "slug", slug | first %}
           {% if item %}{% include guide-link.html %}{% endif %}
         {% endfor %}
-        {% if topic.id == 'guide-share' %}
-          <a href="{{ '/photo-size-calculator/' | relative_url }}">
-            <img src="{{ '/assets/teton/road.webp' | relative_url }}" width="72" height="72" loading="lazy" alt="">
-            <span>Free photo size calculator</span><span aria-hidden="true">↗</span>
-          </a>
-        {% endif %}
       </div>
     </section>
     {% endif %}
@@ -45,6 +41,22 @@
         <a href="#guides">Topics <span aria-hidden="true">↑</span></a>
       </div>
       <div class="guide-list">{{ extra }}</div>
+    </section>
+  {% endif %}
+  {% if tools.size > 0 %}
+    <section id="guide-tools" class="guide-group" aria-labelledby="guide-tools-title">
+      <div class="guide-heading">
+        <h3 id="guide-tools-title">Free photo and video tools</h3>
+        <a href="#guides">Topics <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="guide-list">
+        {% for item in tools %}
+          <a href="{{ item.url | relative_url }}">
+            <img src="{{ item.tool.thumb | relative_url }}" width="72" height="72" loading="lazy" alt="">
+            <span>{{ item.tool.label | escape }}</span><span aria-hidden="true">↗</span>
+          </a>
+        {% endfor %}
+      </div>
     </section>
   {% endif %}
 </section>
