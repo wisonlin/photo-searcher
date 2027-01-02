@@ -163,7 +163,9 @@ Start with an object, then add a detail you can see. If **coffee** shows a baris
 
 ## Can I search for words printed in a picture?
 
-PhotoSearcher matches visual content. It can’t look up the exact text in a picture. Try describing the scene in your language.
+Yes. Tap the empty search field, choose **Text in Photos**, type a word you see in the picture and tap **Search**. Choose **Screenshots** for iPhone screenshots. Keep **All Photos** for photos of signs or images you saved from a chat. [Compare two searches on sample screenshots]({{ '/guides/search-iphone-screenshots-by-text/' | relative_url }}).
+
+This tool reads local previews on your device. It skips images it can’t read and won’t fetch originals from iCloud. Free search covers the newest 500 photos and videos you allow, by capture date. Only still images are checked for text. A one-time purchase includes older items.
 
 ## What if the app reads my search as English? {#my-language}
 

@@ -21,6 +21,7 @@
     - find-similar-photos-iphone
     - find-original-photo-from-crop-iphone
     - search-iphone-photos-with-copied-image
+    - search-iphone-screenshots-by-text
 - id: guide-videos
   label: Videos
   title: Find a video

@@ -1,0 +1,66 @@
+---
+layout: default
+guide: 0.53
+title: Search iPhone screenshots by text
+description: "Find a screenshot by a word you remember. Compare two searches in PhotoSearcher and see when to switch from Screenshots to All Photos."
+thumbnail: retriever
+query_practice: true
+share_image: /assets/demo/ball/message.jpg
+share_alt: A sample message says Beach day above a dog carrying a tennis ball.
+appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_words_web_20270102&mt=8"
+searches:
+  - key: sample
+    source: /assets/demo/ball/message.jpg
+    width: 600
+    height: 1060
+    query: Sample
+    result: Which phrase finds just the dog?
+    detail: Both appear in the chat. Tap each phrase to check the results.
+    alt: A mock chat says “Beach day!” and “Got the full photo?” above and below a dog at the beach.
+    caption: Sample chat with an AI-generated beach photo.
+  - key: photo
+    width: 483
+    height: 1050
+    query: photo
+    result: Both screenshots matched.
+    detail: The chat says “full photo”. The second match is a screenshot of a teddy bear.
+    alt: The search for photo checked two screenshots and returned the dog and the teddy bear.
+    caption: PhotoSearcher 2.8.11 · iPhone 17 Pro simulator
+  - key: beach
+    width: 721
+    height: 1050
+    query: Beach day
+    result: Just the beach chat matched.
+    detail: The two words in the first bubble were enough to narrow the results to one screenshot.
+    alt: The search for Beach day checked two screenshots and found the one with the dog.
+    caption: PhotoSearcher 2.8.11 · iPhone Duo simulator
+---
+<article class="month-guide december-guide duration-guide wrap">
+  <header>
+    <p class="eyebrow">iPhone · Text in Photos</p>
+    <h1>Find a screenshot <em>by its words</em></h1>
+    <p class="lead">Tap PhotoSearcher’s search field, choose <strong>Text in Photos</strong> and type a phrase.</p>
+  </header>
+  {% include query-comparison.html folder="words" extension=".jpg" title="Try two searches" legend="Compare two searches on the same pair." jump="Try the beach chat on your iPhone ↓" %}
+  <div class="month-actions">{% include download.html %}</div>
+  <section class="month-method" id="practice">
+    <h2>Try the beach chat</h2>
+    <ol>
+      <li><a href="{{ '/assets/demo/ball/message.jpg' | relative_url }}">Open the sample chat</a> and take an iPhone screenshot with both bubbles visible. Save the screenshot to Photos.</li>
+      <li>Give PhotoSearcher <a href="{{ '/support/#selected-photos' | relative_url }}">access to that screenshot</a>. You can select just that one.</li>
+      <li>Tap the empty search field, then <strong>Text in Photos</strong>. Select <strong>Screenshots</strong>, type <strong>Beach day</strong> and tap <strong>Search</strong>.</li>
+      <li>Check the match. Try <strong>photo</strong> next. Other images with that word may show up too.</li>
+    </ol>
+    <p>We ran the two searches with the same pair of sample screenshots on two iPhone simulators. Your results depend on the images you allow and how clearly the words appear.</p>
+    <p><a href="mailto:{{ site.email_address }}?subject=PhotoSearcher%20beach%20text%20test">Did the beach chat appear?</a> Tell us which search worked and whether you saw a skipped count. Please keep your pictures and personal details private.</p>
+  </section>
+  <section class="month-practice">
+    <h2>Missing a result?</h2>
+    <p><strong>Saved the picture instead?</strong> Choose <strong>All Photos</strong>. A downloaded image might be missing from the Screenshots group. All Photos checks screenshots first and then other still images.</p>
+    <p><strong>Seeing “skipped”?</strong> PhotoSearcher reads text on your device from local previews. Some images may be unreadable. This search won’t download originals from iCloud. It can’t read your chats or look inside videos.</p>
+    <p><strong>Looking further back?</strong> Free search starts with the newest 500 photos and videos you allow, by capture date. Only photos in that set are checked for text. Older items require a one-time purchase.</p>
+    <p><small>The teddy bear thumbnail is a crop of a <a href="https://huggingface.co/datasets/google/dreambooth/blob/main/dataset/references_and_licenses.txt">photo by Nataniel Ruiz</a> from <a href="https://huggingface.co/datasets/google/dreambooth">DreamBooth</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</small></p>
+    <p>If you remember the dog and the ball but none of the words, <a href="{{ '/guides/search-camera-roll-with-ai/' | relative_url }}">describe the scene in the main search field</a>.</p>
+  </section>
+</article>
+{% include guides.html %}
