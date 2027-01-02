@@ -213,6 +213,7 @@
   campaigns.set('senden_help', 'ps_senden_help_20261230');
   campaigns.set('helpmarq', 'ps_helpmarq_20261230');
   // Keep a recognized external source in preference to these links between guides.
+  campaigns.set('size_preview', 'ps_size_preview_20270102');
   campaigns.set('similar_book', 'ps_similar_book_20270102');
   campaigns.set('home_chat', 'ps_home_chat_20261231');
   campaigns.set('home_picks', 'ps_home_picks_20261231');

@@ -141,15 +141,17 @@ Tap **Search by Photo** in your library, then pick a picture. If you already hav
 
 By default, **More Like This** ranks the other indexed items by visual similarity. Even weak matches can appear. [See where the dog photos stop in a sample search]({{ '/guides/find-similar-photos-iphone/#ranked' | relative_url }}).
 
-In **2.8.11**, tap **Closest** at the top right to narrow the list. Tap **Show all** to bring the other results back. Your photos stay in your library. [See the two views]({{ '/guides/find-similar-photos-iphone/#closest' | relative_url }}) or [check why the button may be missing]({{ '/guides/find-similar-photos-iphone/#why-no-closest' | relative_url }}).
+If **Closest** appears at the top right, tap it before selecting photos. Tap **Show all** to bring the other results back. Your photos stay in your library. [See the two views]({{ '/guides/find-similar-photos-iphone/#closest' | relative_url }}) or [check why the button may be missing]({{ '/guides/find-similar-photos-iphone/#why-no-closest' | relative_url }}).
 
 For another shot taken a few minutes apart, open a photo from that moment and tap the calendar beside the date (**View That Day**). Choose **± 30 min** to see the half hour on either side of the shot, or **All Day** for the full day. When the 30-minute window crosses midnight, you’ll see both dates.
 
-<h2 id="why-is-the-app-about-670-mb">Why does PhotoSearcher take up this much space?</h2>
+<h2 id="why-is-the-app-about-670-mb">How much space does PhotoSearcher need on iPhone?</h2>
 
-Apple estimates that PhotoSearcher **2.8.11** takes about **622 MB** to download and **679 MB** once installed on an iPhone. For 2.8.10, the estimates are **616 MB** and **669 MB**. These are two stages of the same installation. The estimates vary slightly by device.
+For **2.8.14**, Apple estimates a **622 MB download** and **679 MB installed**. These are two stages of the same installation. Sizes vary slightly by iPhone.
 
-Most of that space goes to the models and data that compare images and interpret search terms on your iPhone. They account for about 658 MB in the uncompressed app bundle. Your local photo index takes additional space. [How PhotoSearcher handles your library]({{ '/privacypolicy/' | relative_url }}).
+Of that 679 MB, about **658 MB** goes to the models and data that match photos to images and words on your iPhone. Your [local search index]({{ '/privacypolicy/' | relative_url }}) takes extra space as you add photos and videos.
+
+**Want to try it before installing?** [Narrow 15 matches down to six dog photos]({{ '/guides/find-similar-photos-iphone/' | relative_url }}?ps_from=size_preview#try-closest), then tap **Show all** to bring the other nine back. The preview uses sample images and never opens your photo library.
 
 ## Can I search videos?
 

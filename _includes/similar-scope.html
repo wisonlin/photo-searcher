@@ -7,8 +7,8 @@
   </figcaption>
   <details>
     <summary>
-      <span class="scope-narrow">Closest · 6<span class="scope-hint">{% if japanese %}6枚に絞る{% else %}Show just the dog photos{% endif %}</span></span>
-      <span class="scope-restore">Show all · 15<span class="scope-hint">{% if japanese %}15枚に戻す{% else %}Bring all 15 back{% endif %}</span></span>
+      <span class="scope-narrow">Closest · 6<span class="scope-hint">{% if japanese %}15枚から犬の写真だけに絞る{% else %}Show 6 dog photos out of 15{% endif %}</span></span>
+      <span class="scope-restore">Show all · 15<span class="scope-hint">{% if japanese %}残りの9枚をもう一度表示{% else %}Bring back the other 9 photos{% endif %}</span></span>
     </summary>
     <a href="{{ '/assets/screens/similar-closest.webp' | relative_url }}"><img src="{{ '/assets/screens/similar-closest.webp' | relative_url }}" loading="lazy" width="720" height="1566" alt="{% if japanese %}犬の写真6枚だけが表示され、右上が Show all · 15 に変わります。{% else %}Six dog photos remain. The button above them now reads Show all · 15.{% endif %}"></a>
   </details>
