@@ -1,0 +1,26 @@
+.match-credit .after-ball, .match-answer.found ~ .match-credit .before-ball { display: none; }
+.match-answer.found ~ .match-credit .after-ball { display: inline-block; font-weight: 650; padding: 5px 0; }
+.shore-time { margin-top: 42px; scroll-margin-top: 12px; }
+.shore-time h2 { line-height: 1.18; text-wrap: balance; margin-top: 0; }
+.shore-time fieldset { min-width: 0; padding: 0; margin: 18px 0; border: 0; }
+.shore-time legend { font-weight: 650; padding: 0 0 8px; }
+.shore-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.shore-options input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.shore-options label { display: block; text-align: center; font-size: clamp(15px, 3.6vw, 17px); font-weight: 600; cursor: pointer; border-radius: 14px; border: 2px solid var(--line); padding: 5px; }
+.shore-options label img { border-radius: 8px; margin-bottom: 4px; }
+.shore-options input:checked + label { background: var(--ink); color: white; border-color: var(--ink); }
+.shore-options input:focus-visible + label { outline: 3px solid var(--rust); outline-offset: 3px; }
+.shore-answer { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; padding: 12px; font-size: 16px; line-height: 1.4; border-radius: 14px; background: #f5eade; }
+.shore-options .shore-answer img { width: min(28%, 92px); border-radius: 9px; }
+.shore-answer strong { display: block; margin-bottom: 2px; }
+#from-ball:checked ~ .shore-answer #wave-time, #from-wave:checked ~ .shore-answer #ball-time { display: none; }
+#from-wave:checked ~ .shore-answer { background: #e1eee3; }
+.shore-time small { display: block; color: var(--muted); line-height: 1.45; }
+.shore-time details { margin: 16px 0 10px; }
+.shore-time summary { font-weight: 600; padding: 10px 0; cursor: pointer; }
+@media (max-width: 360px) {
+  .shore-time h2 { font-size: 23px; margin-bottom: 8px; }
+  .shore-time p { font-size: 16px; line-height: 1.4; margin: 8px 0; }
+  .shore-options { gap: 8px; }
+  .shore-answer { font-size: 15px; }
+}

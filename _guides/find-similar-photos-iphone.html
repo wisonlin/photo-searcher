@@ -8,6 +8,7 @@ share_image: /assets/demo/dog-results.jpg
 share_alt: Six dog photos returned by PhotoSearcher in a sample library, including the shot with the tennis ball
 appstore_link: "https://apps.apple.com/app/apple-store/id6450878015?pt=1551320&ct=ps_similar_web_20261221&mt=8"
 shore_language: English
+shore_time: true
 task: Tap the shot with the tennis ball.
 initial: The first six matches, in the order they appeared.
 fallback: The first six matches
@@ -25,7 +26,7 @@ solution: The photo with the tennis ball came second.
     </div>
     <figure class="match-sample">
       {% include shore-matches.html %}
-      <p class="match-credit">16 AI-generated sample photos. Your library stays closed. <a href="#closest">Hide weak matches</a> · <a href="#recent-match">Find the newest match</a></p>
+      <p class="match-credit">16 AI-generated sample photos. Your library stays closed. <span class="before-ball"><a href="#closest">Hide weak matches</a> · <a href="#recent-match">Find the newest match</a></span><a class="after-ball" href="#same-outing">Now find the puppy by time →</a></p>
     </figure>
     <div class="match-next">
       {% include download.html %}
@@ -143,9 +144,8 @@ solution: The photo with the tennis ball came second.
         {% include similar-date.html %}
         <h2>Can a photo help me find a video?</h2>
         <p>Yes. Tap <strong>More Like This</strong>, open the sliders and select <strong>Media Type → Videos</strong>. The app compares your photo with video covers. <a href="{{ '/guides/find-video-by-cover-iphone/#from-still' | relative_url }}">Try three photos from Yellowstone</a>.</p>
-        <h2>What if I want a photo from the same outing?</h2>
-        <p>Looking for another shot from a few minutes later? Open a photo from that moment. Tap the calendar beside the date (<strong>View That Day</strong>), then <strong>± 30 min</strong>.</p>
-        <p><a href="#try-three">Try the dog photos yourself</a>. If you only have a crop, <a href="{{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}">find the full picture with two tram photos</a>.</p>
+        {% include shore-time.html %}
+        <p>Have a crop instead? <a href="{{ '/guides/find-original-photo-from-crop-iphone/#try-the-tram' | relative_url }}">Find the full picture with two tram photos</a>.</p>
         <h2>Looking for an older photo?</h2>
         <p>Free search covers the 500 most recent photos and videos you allow, counted together. If the trip was further back, unlock or restore Pro right from the results. Keep the search open as older photos finish indexing. You can also <a href="{{ '/guides/iphone-photos-by-date-and-location/' | relative_url }}">search by date and place</a>.</p>
         {% include download.html %}

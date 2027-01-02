@@ -1,0 +1,33 @@
+<section class="shore-time" id="same-outing" aria-labelledby="outing-title" data-exercise>
+  {% include chapter-store.html %}
+  <h2 id="outing-title">Find the puppy by time</h2>
+  <p>The puppy in the <a href="#try">six matches</a> was photographed at 11:55 a.m. Which shot is within 30 minutes?</p>
+  <fieldset>
+    <legend>Choose a starting photo</legend>
+    <div class="shore-options" data-samples>
+      <input type="radio" id="from-ball" name="start-shot" aria-describedby="ball-time" checked>
+      <label for="from-ball">
+        <img src="{{ '/assets/demo/shore/beach-03.jpg' | relative_url }}" alt="Retriever carrying a ball" loading="lazy" width="306" height="306">
+        Ball · 12:27
+      </label>
+      <input type="radio" id="from-wave" name="start-shot" aria-describedby="wave-time">
+      <label for="from-wave">
+        <img src="{{ '/assets/demo/shore/beach-13.jpg' | relative_url }}" alt="Retriever splashing in the surf" loading="lazy" width="306" height="306">
+        Wave · 12:24
+      </label>
+      <div class="shore-answer" aria-live="polite">
+        <img src="{{ '/assets/demo/shore/beach-15.jpg' | relative_url }}" alt="The puppy sitting on grass" loading="lazy" width="306" height="306">
+        <span id="ball-time"><strong>32 minutes earlier</strong>The puppy falls outside the window by two minutes. Try the wave.</span>
+        <span id="wave-time"><strong>29 minutes earlier</strong>The puppy is in range. The ball is too, just three minutes later.</span>
+      </div>
+    </div>
+  </fieldset>
+  <p>In PhotoSearcher, open the ball photo, tap the calendar (<strong>View That Day</strong>) and choose <strong>±&nbsp;30&nbsp;min</strong>. Open the wave and repeat to move the window back three minutes. This also works <a href="{{ '/guides/find-photos-taken-minutes-apart-iphone/#how-far-back-can-you-go' | relative_url }}">across midnight</a>.</p>
+  <details>
+    <summary>Try these three photos on your iPhone</summary>
+    {% include save-samples.html count=3 hint="outing-save-hint" button="Open the ball, wave and puppy photos" %}
+    <p>If you already saved the ball photo, just save the other two. In Photos, swipe up to check that the times match the ones above. If they changed, try three of your own shots instead.</p>
+    <p>Allow PhotoSearcher to see all three and wait for indexing. The newest 500 accessible photos and videos combined are free. Older items need a one-time unlock.</p>
+  </details>
+  <small>Web example using the capture times of three AI-generated samples.</small>
+</section>

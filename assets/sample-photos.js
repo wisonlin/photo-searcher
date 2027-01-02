@@ -13,6 +13,7 @@
     ['ball/message.jpg', 'ball/catch.jpg', 'ball/jump.jpg'],
     ['shore/six-photos.png', 'shore/beach-13.jpg', 'shore/beach-05.jpg'],
     ['shore/beach-00.jpg', 'shore/beach-03.jpg', 'shore/beach-08.jpg'],
+    ['shore/beach-03.jpg', 'shore/beach-13.jpg', 'shore/beach-15.jpg'],
     ['shore/beach-00.jpg', 'shore/beach-03.jpg', 'shore/beach-08.jpg', 'tram-street.jpg'],
     ['shore/beach-03.jpg', 'shore/beach-08.jpg', 'shore/beach-15.jpg'],
     ['midnight/cocoa.jpg', 'midnight/lighthouse.jpg', 'shore/beach-15.jpg', 'shore/beach-08.jpg', 'shore/beach-03.jpg'],
