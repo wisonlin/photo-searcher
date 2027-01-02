@@ -117,7 +117,7 @@ Once indexing finishes, reopen the reference photo from **Library** and tap **Mo
 
 1. In **More Like This**, tap **Show all** if you see it. This brings back [weaker matches]({{ '/guides/find-similar-photos-iphone/#try-closest' | relative_url }}). Other filters still apply. Tap the sliders and check **Any time** and **Media Type → All Media**.
 2. Look for the shot in Apple Photos. Check that you [gave the app access](#selected-photos) and [indexing has finished](#first-search).
-3. Free search covers the latest 500 photos and videos you allow, counted together by capture date. If you allow just 20 old photos, all 20 are included. A one-time Pro purchase adds older items beyond 500. It can’t change photo permissions.
+3. Free search covers the latest 500 photos and videos you allow, counted together by capture date. If you allow just 20 old photos, all 20 are included. A one-time Pro purchase adds older items beyond 500. It can’t change photo permissions. [Already paid? Check your Pro status](#how-do-i-restore-pro).
 
 Did you find the exact shot in the app? [Email the developer](mailto:{{ site.email_address }}?subject=PhotoSearcher%20%E2%80%94%20More%20Like%20This). A sentence about what worked or where you stopped is enough. Please leave out photos, screenshots and private search terms.
 
@@ -208,7 +208,12 @@ No. The wand suggests up to nine photos. Compare similar shots, replace a sugges
 
 ## How do I restore Pro?
 
-Use the same Apple Account that purchased Pro. Open PhotoSearcher settings and choose **Restore Purchase**. Allow time for any remaining photos to be indexed.
+Open **Settings** in PhotoSearcher and look at the first row.
+
+- **Pro version unlocked** means Pro is already active. The restore button is hidden. If an older photo is missing, check [which items you allowed](#selected-photos) and [whether indexing has finished](#first-search).
+- **Unlock Full Library (Pro)** means Pro isn’t active in the app. If you’ve already paid, make sure you’re signed in with the Apple Account you used to buy **Photo Search Pro**. Connect to the internet and tap **Restore Purchase** in PhotoSearcher settings. [Apple’s instructions for restoring purchases](https://support.apple.com/en-us/108096) explain what to do if that doesn’t work.
+
+Trying two old photos? If those are the only items you allow, both are free to search. [Compare Free and Pro with a larger selection]({{ '/guides/search-older-iphone-photos/#free-question' | relative_url }}).
 
 ## Does search need a connection?
 
